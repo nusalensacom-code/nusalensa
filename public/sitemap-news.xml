@@ -3,6 +3,231 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/samsung-is-testing-a-feature-that-changes-the-angle-of-photos-youve-already-taken</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T18:54:58Z</news:publication_date>
+      <news:title>Samsung is testing a feature that changes the angle of photos you’ve already taken</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Samsung is testing a feature that changes the angle of photos you’ve already taken</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/you-can-save-20-on-nimbles-splittable-10000mah-power-bank-right-now</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T18:15:00Z</news:publication_date>
+      <news:title>You can save $20 on Nimble’s splittable 10,000mAh power bank right now</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/nimble-sharepower-charger.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>You can save $20 on Nimble’s splittable 10,000mAh power bank right now</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/you-can-get-a-pixel-11-pro-for-what-flagship-phones-used-to-cost</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T17:15:00Z</news:publication_date>
+      <news:title>You can get a Pixel 11 Pro for what flagship phones used to cost</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>You can get a Pixel 11 Pro for what flagship phones used to cost</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/this-29-ugreen-10000mah-magnetic-power-bank-is-the-biggest-no-brainer-deal-today</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T17:12:56Z</news:publication_date>
+      <news:title>This $29 UGREEN 10,000mAh magnetic power bank is the biggest no-brainer deal today</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/11/ugreen-10000mah-magnetic-power-bank.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>This $29 UGREEN 10,000mAh magnetic power bank is the biggest no-brainer deal today</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/samsung-galaxy-s26-ultra-512gb-drops-by-450-on-amazon</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T16:43:25Z</news:publication_date>
+      <news:title>Samsung Galaxy S26 Ultra 512GB drops by $450 on Amazon</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/10/Samsung-Galaxy-S26-Ultras-design-and-camera-module.jpg</image:loc>
+      <image:title>Samsung Galaxy S26 Ultra 512GB drops by $450 on Amazon</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/i-took-two-watches-through-a-spartan-10k-and-now-i-understand-the-appeal-of-an-ultralight-smartwatch</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T16:37:14Z</news:publication_date>
+      <news:title>I took two watches through a Spartan 10K, and now I understand the appeal of an ultralight smartwatch</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/11/IMG_20261122_122932773_HDR.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>I took two watches through a Spartan 10K, and now I understand the appeal of an ultralight smartwatch</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/heres-what-other-verge-readers-bought-during-black-friday</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T16:17:05Z</news:publication_date>
+      <news:title>Here’s what other Verge readers bought during Black Friday</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/xteink3_1.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Here’s what other Verge readers bought during Black Friday</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices-in-india</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T16:04:47Z</news:publication_date>
+      <news:title>Police reportedly turn water cannons on protesters outside Meta offices in India</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/STK043_VRG_Illo_N_Barclay_5_Meta.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Police reportedly turn water cannons on protesters outside Meta offices in India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/save-420-on-the-roomba-plus-415x-combo-for-black-friday</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T15:33:43Z</news:publication_date>
+      <news:title>Save $420 on the Roomba Plus 415X Combo for Black Friday</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/11/Roomba-Plus-415X-Featured.jpg</image:loc>
+      <image:title>Save $420 on the Roomba Plus 415X Combo for Black Friday</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/almost-every-great-black-friday-deal-is-still-happening-this-weekend</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T15:17:57Z</news:publication_date>
+      <news:title>Almost every great Black Friday deal is still happening this weekend</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Almost every great Black Friday deal is still happening this weekend</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/reviews/kodaks-adorable-charmera-keychain-camera-is-on-sale-for-just-30</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T15:13:51Z</news:publication_date>
+      <news:title>Kodak’s adorable Charmera keychain camera is on sale for just $30</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/kodakcharmera.jpeg?w=300</image:loc>
+      <image:title>Kodak’s adorable Charmera keychain camera is on sale for just $30</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/tablets/with-the-way-things-are-going-you8217ll-probably-never-get-this-699-samsung-tab-s11-deal-again</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T14:17:41Z</news:publication_date>
+      <news:title>With the way things are going, you&amp;#8217;ll probably never get this $699 Samsung Tab S11 deal again</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2025/09/galaxy-tab-s11-4.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>With the way things are going, you&amp;#8217;ll probably never get this $699 Samsung Tab S11 deal again</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/nebula-p1-projector-with-detachable-speakers-gets-250-markdown</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T13:21:21Z</news:publication_date>
+      <news:title>Nebula P1 projector with detachable speakers gets $250 markdown</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/10/Anker-Nebula-P1-Portable-Projector-Press-Image-1.jpg</image:loc>
+      <image:title>Nebula P1 projector with detachable speakers gets $250 markdown</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/reviews/narwal-freo-20-is-my-favorite-robot-vacuum-mop-and-its-sale-price-makes-it-even-better</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T13:00:00Z</news:publication_date>
+      <news:title>Narwal Freo 20 is my favorite robot vacuum + mop, and its sale price makes it even better</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/11/narwal-freo-20-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Narwal Freo 20 is my favorite robot vacuum + mop, and its sale price makes it even better</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/reviews/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T12:00:20Z</news:publication_date>
+      <news:title>2026 Kindle Paperwhite review: Page-turn buttons are back, for a price</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/11/IMG_9931-1152x648-1795408102.jpeg</image:loc>
+      <image:title>2026 Kindle Paperwhite review: Page-turn buttons are back, for a price</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/homepod-mini-2-in-red-seemingly-spotted-ahead-of-announcement</loc>
     <news:news>
       <news:publication>
@@ -795,426 +1020,6 @@
     <image:image>
       <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24483620/236554_Garmin_Forerunner_265S_AKrales_0072.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
       <image:title>The Garmin Forerunner 265S is down to $300, its best price of the year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/pixel-users-report-broken-always-on-display-in-android-auto-after-november-update</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T18:55:33Z</news:publication_date>
-      <news:title>Pixel users report broken always-on display in Android Auto after November update</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/06/android-auto-third-party-apps-6.jpg</image:loc>
-      <image:title>Pixel users report broken always-on display in Android Auto after November update</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/thanksgiving-android-app-deals-and-freebies-bioweaver-deus-ex-go-seoul-exorcist-1111-hitman-go-more</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T18:18:40Z</news:publication_date>
-      <news:title>Thanksgiving Android app deals and freebies: Bioweaver, Deus Ex GO, Seoul Exorcist 1111, Hitman GO, more</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/11/Google-Play-collage-f806db.webp?w=1600</image:loc>
-      <image:title>Thanksgiving Android app deals and freebies: Bioweaver, Deus Ex GO, Seoul Exorcist 1111, Hitman GO, more</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T18:00:29Z</news:publication_date>
-      <news:title>Ford unveils the GT41 as it hopes to win Le Mans again</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/11/Ford-GT41-and-GT40_06-1152x648.jpg</image:loc>
-      <image:title>Ford unveils the GT41 as it hopes to win Le Mans again</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/game-anywhere-with-92-off-sony8217s-inzone-buds-gaming-earbuds</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T17:59:58Z</news:publication_date>
-      <news:title>Game anywhere with $92 off Sony&amp;#8217;s INZONE Buds gaming earbuds</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/05/Sony-INZONE-Buds-SoundGuys.jpg</image:loc>
-      <image:title>Game anywhere with $92 off Sony&amp;#8217;s INZONE Buds gaming earbuds</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/unihertz-shows-off-titan-2-elite-in-new-white-color-and-you-can-pre-order-now</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T17:40:09Z</news:publication_date>
-      <news:title>Unihertz shows off Titan 2 Elite in new white color, and you can pre-order now</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/11/titan-2-elite-white.jpg</image:loc>
-      <image:title>Unihertz shows off Titan 2 Elite in new white color, and you can pre-order now</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/amazfit-bip-max-smartwatch-drops-to-a-record-low-of-8999</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T17:27:54Z</news:publication_date>
-      <news:title>Amazfit Bip Max smartwatch drops to a record low of $89.99</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/11/Amazfit-Bip-Max.jpg</image:loc>
-      <image:title>Amazfit Bip Max smartwatch drops to a record low of $89.99</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/xteinks-pocket-sized-x4-pro-e-reader-is-an-easy-stocking-stuffer-at-84</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T17:07:10Z</news:publication_date>
-      <news:title>XTEINK’s pocket-sized X4 Pro e-reader is an easy stocking stuffer at $84</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/11/xteink-x4-pro.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>XTEINK’s pocket-sized X4 Pro e-reader is an easy stocking stuffer at $84</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-macbook-neo-is-receiving-a-rare-100-discount-for-black-friday</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T17:07:00Z</news:publication_date>
-      <news:title>The MacBook Neo is receiving a rare $100 discount for Black Friday</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268387_Apple_MacBook_Neo_AKrales_0543.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The MacBook Neo is receiving a rare $100 discount for Black Friday</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/android-app-developers-will-soon-have-to-share-their-address-publicly</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T17:06:24Z</news:publication_date>
-      <news:title>Android app developers will soon have to share their address publicly</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24007893/acastro_STK112_android_02.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Android app developers will soon have to share their address publicly</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/black-friday-week-deals-pixel-watch-5-now-285-pixelsnap-ring-stand-android-alexa-tablet-12-pro-lenovo-tabs-more</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T16:51:28Z</news:publication_date>
-      <news:title>Black Friday Week deals: Pixel Watch 5 now $285, Pixelsnap Ring Stand, Android Alexa Tablet 12 Pro, Lenovo tabs, more</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/11/9to5Google-Nov-26-4.webp?w=1600</image:loc>
-      <image:title>Black Friday Week deals: Pixel Watch 5 now $285, Pixelsnap Ring Stand, Android Alexa Tablet 12 Pro, Lenovo tabs, more</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/soundcore-liberty-5-earbuds-hit-a-record-low-at-42-off</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T16:39:03Z</news:publication_date>
-      <news:title>Soundcore Liberty 5 earbuds hit a record low at 42% off</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/10/Anker-Soundcore-Liberty-5-SoundGuys.jpg</image:loc>
-      <image:title>Soundcore Liberty 5 earbuds hit a record low at 42% off</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/reviews/federal-judge-blocks-the-fcc-from-reviewing-abcs-licenses-early</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T16:38:00Z</news:publication_date>
-      <news:title>Federal judge blocks the FCC from reviewing ABC’s licenses early</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25840497/STKP211_BRENDAN_CARR_B.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Federal judge blocks the FCC from reviewing ABC’s licenses early</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/apple039s-official-2026-black-friday-offer-starts-rolling-out</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T16:37:38Z</news:publication_date>
-      <news:title>Apple&amp;#039;s Official 2026 Black Friday Offer Starts Rolling Out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2026/11/Apple-2026-Black-Friday-Event-Hero.jpg</image:loc>
-      <image:title>Apple&amp;#039;s Official 2026 Black Friday Offer Starts Rolling Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/halide-adds-fill-light-feature-for-iphone-duo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T16:17:32Z</news:publication_date>
-      <news:title>Halide Adds Fill Light Feature for iPhone Duo</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2026/11/halide-iphone-duo.jpg</image:loc>
-      <image:title>Halide Adds Fill Light Feature for iPhone Duo</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/disney-plus-hulu-and-hbo-max-are-all-over-50-percent-off-for-black-friday</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T16:00:00Z</news:publication_date>
-      <news:title>Disney Plus, Hulu, and HBO Max are all over 50 percent off for Black Friday</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/peter-claffey-dexter-sol-ansell.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,92.21171875,100</image:loc>
-      <image:title>Disney Plus, Hulu, and HBO Max are all over 50 percent off for Black Friday</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/gta-vi-developers-vote-against-unionization</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T15:55:24Z</news:publication_date>
-      <news:title>GTA VI developers vote against unionization</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/Jason_and_Lucia_01.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>GTA VI developers vote against unionization</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/the-motorola-signature-278217s-haptics-finally-feel-more-like-a-pixel-and-it8217s-about-time</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T15:36:19Z</news:publication_date>
-      <news:title>The Motorola Signature 27&amp;#8217;s haptics finally feel more like a Pixel, and it&amp;#8217;s about time</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/11/motorola-signature-27-back-texture-olive-02-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>The Motorola Signature 27&amp;#8217;s haptics finally feel more like a Pixel, and it&amp;#8217;s about time</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/macbook-air-black-friday-deals-now-live-with-massive-36399-savings</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T15:31:15Z</news:publication_date>
-      <news:title>MacBook Air Black Friday Deals Now Live With Massive &amp;#36;399 Savings</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2026/11/m5-macbook-air-red.jpeg</image:loc>
-      <image:title>MacBook Air Black Friday Deals Now Live With Massive &amp;#36;399 Savings</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/amazon-discounts-all-macbook-neo-models-by-3699-for-black-friday</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T15:05:01Z</news:publication_date>
-      <news:title>Amazon Discounts All MacBook Neo Models by &amp;#36;99 for Black Friday</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2026/11/macbook-neo-red.jpeg</image:loc>
-      <image:title>Amazon Discounts All MacBook Neo Models by &amp;#36;99 for Black Friday</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/why-gta-vis-version-of-florida-feels-so-real</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T15:00:00Z</news:publication_date>
-      <news:title>Why GTA VI’s version of Florida feels so real</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/1a20dbee8d365-screenshotUrl.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Why GTA VI’s version of Florida feels so real</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/best-thanksgiving-deals-google-pixel-watch-5-pixel-11-fold-8-accessories-tvs-more</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T14:09:02Z</news:publication_date>
-      <news:title>Best Thanksgiving deals: Google Pixel Watch 5, Pixel 11, Fold 8, accessories, TVs, more</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/11/Best-Black-Friday-Apple-deals-2026-Google.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Best Thanksgiving deals: Google Pixel Watch 5, Pixel 11, Fold 8, accessories, TVs, more</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/kodak-launches-unique-airtag-rival-with-e-ink-display</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T14:00:32Z</news:publication_date>
-      <news:title>Kodak Launches Unique AirTag Rival With E-Ink Display</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2026/11/kodak-slidetag.jpg</image:loc>
-      <image:title>Kodak Launches Unique AirTag Rival With E-Ink Display</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/heres-where-you-can-save-a-little-on-the-ocarina-of-time-remake</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T14:00:00Z</news:publication_date>
-      <news:title>Here’s where you can save (a little) on the Ocarina of Time remake</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/NS2_TheLegendofZeldaOcarinaofTime_scrn_15_dce060.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Here’s where you can save (a little) on the Ocarina of Time remake</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/here039s-why-the-apple-store-is-going-down</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T13:50:09Z</news:publication_date>
-      <news:title>Here&amp;#039;s Why the Apple Store is Going Down</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2021/04/apple-store-down-feature.jpg</image:loc>
-      <image:title>Here&amp;#039;s Why the Apple Store is Going Down</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/apple-still-working-on-giant-foldable-ipad-that-could-cost-365000</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T13:08:39Z</news:publication_date>
-      <news:title>Apple Still Working on Giant Foldable iPad That Could Cost &amp;#36;5,000</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2024/05/m4-iPad-Pro-Horizontal-Feature-Orange-and-Blue.jpg</image:loc>
-      <image:title>Apple Still Working on Giant Foldable iPad That Could Cost &amp;#36;5,000</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T12:15:42Z</news:publication_date>
-      <news:title>Draining peatlands is responsible for a few percent of our global warming</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1296653735-1152x648.jpg</image:loc>
-      <image:title>Draining peatlands is responsible for a few percent of our global warming</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/youtube8217s-black-friday-sale-could-save-you-as-much-as-66-on-streaming-services</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T12:15:00Z</news:publication_date>
-      <news:title>YouTube&amp;#8217;s Black Friday sale could save you as much as $66 on streaming services</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/09/YouTube-app-icon-on-iPhone-18-Pro.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>YouTube&amp;#8217;s Black Friday sale could save you as much as $66 on streaming services</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/from-minimalist-to-maximalist-ars-staffers-show-off-their-home-offices</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T12:00:14Z</news:publication_date>
-      <news:title>From minimalist to maximalist: Ars staffers show off their home offices</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/11/ars-office-collage-2026-1152x648.jpg</image:loc>
-      <image:title>From minimalist to maximalist: Ars staffers show off their home offices</image:title>
     </image:image>
   </url>
 </urlset>
