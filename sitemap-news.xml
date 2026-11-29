@@ -3,6 +3,141 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/jensen-huang-scheduled-to-testify-before-congress-this-week</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T21:43:48Z</news:publication_date>
+      <news:title>Jensen Huang scheduled to testify before Congress this week</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Jensen Huang scheduled to testify before Congress this week</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/motorola-edge-70-neo-honor-700-series-arrive-week-48-in-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T21:01:02Z</news:publication_date>
+      <news:title>Motorola Edge 70 Neo, Honor 700 series arrive, Week 48 in review</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/11/week-48-in-review/gsmarena_00.jpg</image:loc>
+      <image:title>Motorola Edge 70 Neo, Honor 700 series arrive, Week 48 in review</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/lip-critics-theft-world-is-a-thrilling-blast-of-electro-punk</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T21:01:01Z</news:publication_date>
+      <news:title>Lip Critic’s Theft World is a thrilling blast of electro-punk</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/a0908375874_10.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Lip Critic’s Theft World is a thrilling blast of electro-punk</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/my-frame-tv-died-on-black-friday-so-i-bought-a-hisense-instead</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T20:30:00Z</news:publication_date>
+      <news:title>My Frame TV died on Black Friday, so I bought a Hisense instead</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B7018.jpeg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>My Frame TV died on Black Friday, so I bought a Hisense instead</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/runescape-breached-dev-says-change-your-password-asap</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T20:02:26Z</news:publication_date>
+      <news:title>RuneScape breached, dev says change your password ASAP</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lgrheader.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>RuneScape breached, dev says change your password ASAP</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/reviews/qobuz-is-my-streaming-service-of-choice-and-its-on-sale-during-cyber-monday</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T20:00:00Z</news:publication_date>
+      <news:title>Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/qobuz-player-redesign.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/reviews/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T18:23:27Z</news:publication_date>
+      <news:title>Review: VisionQuest is a satisfying end to WandaVision trilogy</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/11/visionTOP-1152x648.jpg</image:loc>
+      <image:title>Review: VisionQuest is a satisfying end to WandaVision trilogy</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/ipod-nano-can-finally-run-ios</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T18:10:38Z</news:publication_date>
+      <news:title>iPod Nano Can Finally Run iOS</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/11/ipod-nano-7-ios-project-scaled.jpeg</image:loc>
+      <image:title>iPod Nano Can Finally Run iOS</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/what-was-the-best-phone-of-2026-vote-for-your-favorites</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T18:02:02Z</news:publication_date>
+      <news:title>What was the best phone of 2026? Vote for your favorites</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/11/weekly-phone-best-phone-users-choice/gsmarena_000.jpg</image:loc>
+      <image:title>What was the best phone of 2026? Vote for your favorites</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/the-shokz-openrun-pro-2-are-nearly-60-off-ahead-of-cyber-monday</loc>
     <news:news>
       <news:publication>
@@ -33,6 +168,36 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/tablets/best-apple-cyber-monday-deals-record-low-prices-on-airpods-macs-and-more</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T15:50:32Z</news:publication_date>
+      <news:title>Best Apple Cyber Monday Deals: Record Low Prices on AirPods, Macs, and More</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/11/Cyber-Monday-Deals-26-2.jpg</image:loc>
+      <image:title>Best Apple Cyber Monday Deals: Record Low Prices on AirPods, Macs, and More</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/apple-gift-card-purchases-over-36100-on-amazon-include-3615-credit</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T15:39:35Z</news:publication_date>
+      <news:title>Apple Gift Card Purchases Over &amp;#36;100 on Amazon Include &amp;#36;15 Credit</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/11/apple-gift-card-cyber.jpeg</image:loc>
+      <image:title>Apple Gift Card Purchases Over &amp;#36;100 on Amazon Include &amp;#36;15 Credit</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/the-best-cyber-monday-deals-you-can-already-shop</loc>
     <news:news>
       <news:publication>
@@ -48,6 +213,21 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/deal-save-big-on-the-google-pixel-11-pro-fold-during-black-friday-at-amazon-uk</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T15:03:02Z</news:publication_date>
+      <news:title>Deal: Save big on the Google Pixel 11 Pro Fold during Black Friday at Amazon UK</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/11/deals-uk-pixel-11-pro-fold/gsmarena_000.jpg</image:loc>
+      <image:title>Deal: Save big on the Google Pixel 11 Pro Fold during Black Friday at Amazon UK</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/roku8217s-first-oled-tv-is-400-off-for-black-friday</loc>
     <news:news>
       <news:publication>
@@ -60,6 +240,21 @@
     <image:image>
       <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/11/Roku-65-Inch-Pro-Series-Smart-TV-Featured.jpg</image:loc>
       <image:title>Roku&amp;#8217;s first OLED TV is $400 off for Black Friday</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/airpods-max-2-drop-to-record-low-36399-price-for-cyber-monday</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T14:38:20Z</news:publication_date>
+      <news:title>AirPods Max 2 Drop to Record Low &amp;#36;399 Price for Cyber Monday</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/11/airpods-max-2-new-cyber.jpeg</image:loc>
+      <image:title>AirPods Max 2 Drop to Record Low &amp;#36;399 Price for Cyber Monday</image:title>
     </image:image>
   </url>
   <url>
@@ -183,6 +378,21 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/samsung-galaxy-a58s-chipset-leaks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T12:02:02Z</news:publication_date>
+      <news:title>Samsung Galaxy A58&apos;s chipset leaks</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/11/samsung-galaxy-a58-chipset/gsmarena_000.jpg</image:loc>
+      <image:title>Samsung Galaxy A58&apos;s chipset leaks</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/star-wars-galactic-racer-is-the-game-i-couldn8217t-stop-playing-this-year-how-to-get-it-for-free</loc>
     <news:news>
       <news:publication>
@@ -225,6 +435,21 @@
     <image:image>
       <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/01/Woman-enjoying-XGIMI-Elfin-Flip-Plus.jpg</image:loc>
       <image:title>XGIMI&amp;#8217;s book-sized Elfin Flip Plus projector falls to $293</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/these-are-the-best-new-emulators-for-android-in-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T11:00:53Z</news:publication_date>
+      <news:title>These are the best new emulators for Android in 2026</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/07/ARMSX2-PS2-emulator-on-Retroid-handheld.jpg</image:loc>
+      <image:title>These are the best new emulators for Android in 2026</image:title>
     </image:image>
   </url>
   <url>
@@ -750,306 +975,6 @@
     <image:image>
       <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/9349173/BR-TRL-059_2040.0.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
       <image:title>Many of our favorite Blu-ray movies are over 50 percent off for Black Friday</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/ayaneos-latest-konkr-pocket-advance-color-nails-that-classic-translucent-gba-look</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T22:07:14Z</news:publication_date>
-      <news:title>AYANEO’s latest KONKR Pocket Advance color nails that classic translucent GBA look</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/11/pocket-advance-ice-1a.jpg</image:loc>
-      <image:title>AYANEO’s latest KONKR Pocket Advance color nails that classic translucent GBA look</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-still-doesn8217t-have-a-new-nest-hub-to-sell-me-and-i8217m-pretty-tempted-by-amazon8217s-echo-show-deals</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T22:05:00Z</news:publication_date>
-      <news:title>Google still doesn&amp;#8217;t have a new Nest Hub to sell me, and I&amp;#8217;m pretty tempted by Amazon&amp;#8217;s Echo Show deals</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2025/09/amazon-echo-show-2025.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1320</image:loc>
-      <image:title>Google still doesn&amp;#8217;t have a new Nest Hub to sell me, and I&amp;#8217;m pretty tempted by Amazon&amp;#8217;s Echo Show deals</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/sandisk8217s-new-2tb-portable-ssd-is-33-cheaper-right-now</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T21:46:26Z</news:publication_date>
-      <news:title>SanDisk&amp;#8217;s new 2TB Portable SSD is 33% cheaper right now</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/11/SanDisk-2TB-Portable-SSD-Featured.jpg</image:loc>
-      <image:title>SanDisk&amp;#8217;s new 2TB Portable SSD is 33% cheaper right now</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/garmin8217s-fenix-8-pro-smartwatch-drops-to-a-record-low-84999</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T21:30:50Z</news:publication_date>
-      <news:title>Garmin&amp;#8217;s fenix 8 Pro smartwatch drops to a record-low $849.99</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/11/Garmin-Fenix-8-Pro-Featured.jpg</image:loc>
-      <image:title>Garmin&amp;#8217;s fenix 8 Pro smartwatch drops to a record-low $849.99</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/pixelated-127-nobody-reads-nobody-writes</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T21:30:00Z</news:publication_date>
-      <news:title>Pixelated 127: Nobody reads, nobody writes</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2024/03/Pixelated-cover.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Pixelated 127: Nobody reads, nobody writes</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/which-waterdrop-water-filters-are-actually-worth-buying-this-black-friday</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T21:17:44Z</news:publication_date>
-      <news:title>Which Waterdrop water filters are actually worth buying this Black Friday?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/11/WD-X16-7-crop.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1200</image:loc>
-      <image:title>Which Waterdrop water filters are actually worth buying this Black Friday?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-best-black-friday-deals-on-smart-home-gear</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T19:30:00Z</news:publication_date>
-      <news:title>The best Black Friday deals on smart home gear</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/257805_Govee_Table_Lamp_2_Pro_JTuohy_0005.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The best Black Friday deals on smart home gear</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-play-black-friday-deals-loads-of-android-games-and-apps-on-sale-today</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T19:29:59Z</news:publication_date>
-      <news:title>Google Play Black Friday deals: Loads of Android games and apps on sale today</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/11/Google-Play-collage-8fefe7.webp?w=1600</image:loc>
-      <image:title>Google Play Black Friday deals: Loads of Android games and apps on sale today</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/the-oneplus-coloros-17-update-is-proving-to-be-a-disappointment-for-fans</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T19:27:57Z</news:publication_date>
-      <news:title>The OnePlus ColorOS 17 update is proving to be a disappointment for fans</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2025/11/oneplus-15-review-05.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>The OnePlus ColorOS 17 update is proving to be a disappointment for fans</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/lineageos-24-pc-port-brings-android-17-to-your-spare-laptop</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T19:26:29Z</news:publication_date>
-      <news:title>LineageOS 24 PC port brings Android 17 to your spare laptop</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/11/lineageos-pc-googlebook-1.jpg</image:loc>
-      <image:title>LineageOS 24 PC port brings Android 17 to your spare laptop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/reviews/i8217m-so-glad-i-didn8217t-give-up-on-the-galaxy-z-fold-8</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T19:15:00Z</news:publication_date>
-      <news:title>I&amp;#8217;m so glad I didn&amp;#8217;t give up on the Galaxy Z Fold 8</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/10/Galaxy-Z-Fold-8-lavender-2.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>I&amp;#8217;m so glad I didn&amp;#8217;t give up on the Galaxy Z Fold 8</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/tablets/review-the-alexa-tablet-12-pro-is-amazon8217s-first-ipad-alternative-i-actually-want-to-use</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T19:00:00Z</news:publication_date>
-      <news:title>Review: The Alexa Tablet 12 Pro is Amazon&amp;#8217;s first iPad alternative I actually want to use</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/11/alexa-tablet-12-pro-03.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Review: The Alexa Tablet 12 Pro is Amazon&amp;#8217;s first iPad alternative I actually want to use</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/youtubes-latest-mobile-redesign-lets-you-like-videos-without-opening-them</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T18:38:49Z</news:publication_date>
-      <news:title>YouTube’s latest mobile redesign lets you like videos without opening them</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/11/YouTube-new-home-feed-hero.jpg</image:loc>
-      <image:title>YouTube’s latest mobile redesign lets you like videos without opening them</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/what-new-google-messages-features-are-rolling-out-november-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T18:38:00Z</news:publication_date>
-      <news:title>What new Google Messages features are rolling out [November 2026]</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2023/03/google-messages-logo-circle-2.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>What new Google Messages features are rolling out [November 2026]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/ankers-100w-universal-travel-charger-is-down-to-60-its-lowest-price-yet</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T18:30:00Z</news:publication_date>
-      <news:title>Anker’s 100W universal travel charger is down to $60, its lowest price yet</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/anker-nano-100w-universal-travel-adapter.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Anker’s 100W universal travel charger is down to $60, its lowest price yet</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/the-pixel-watch-5-just-hit-a-new-low-of-284-on-black-friday</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T18:18:50Z</news:publication_date>
-      <news:title>The Pixel Watch 5 just hit a new low of $284 on Black Friday</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-Watch-5-Steph-Curry-.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>The Pixel Watch 5 just hit a new low of $284 on Black Friday</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/soundcore-nebula-p1i-projector-drops-to-a-record-low-279</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T17:53:25Z</news:publication_date>
-      <news:title>Soundcore Nebula P1i projector drops to a record-low $279</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/03/soundcore-nebula-P1i-hero3-1-scaled.jpg</image:loc>
-      <image:title>Soundcore Nebula P1i projector drops to a record-low $279</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/here-are-the-best-black-friday-deals-you-can-grab-for-30-or-less</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T17:30:00Z</news:publication_date>
-      <news:title>Here are the best Black Friday deals you can grab for $30 or less</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/268280_AirTags_2_AKrales_0003.webp?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Here are the best Black Friday deals you can grab for $30 or less</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/apple039s-m6-and-proled-macbook-pro-reach-new-low-prices-for-black-friday</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T17:27:01Z</news:publication_date>
-      <news:title>Apple&amp;#039;s M6 and PROLED MacBook Pro Reach New Low Prices for Black Friday</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2026/11/m6-macbook-pro-blue-snow.jpeg</image:loc>
-      <image:title>Apple&amp;#039;s M6 and PROLED MacBook Pro Reach New Low Prices for Black Friday</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-best-black-friday-deals-ars-could-find</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T17:05:37Z</news:publication_date>
-      <news:title>The best Black Friday deals Ars could find</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/11/black_friday_matrix-1152x648-1795796083.jpg</image:loc>
-      <image:title>The best Black Friday deals Ars could find</image:title>
     </image:image>
   </url>
 </urlset>
