@@ -3,6 +3,201 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/google-significantly-expanding-sms-verification-to-reduce-google-account-suspensions</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T03:47:49Z</news:publication_date>
+      <news:title>Google ‘significantly expanding’ SMS verification to reduce Google Account suspensions</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2021/12/Google-Account-screen.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Google ‘significantly expanding’ SMS verification to reduce Google Account suspensions</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/a-google-account-ban-just-went-viral-and-now-the-company-is-promising-to-make-things-right</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T03:39:30Z</news:publication_date>
+      <news:title>A Google account ban just went viral and now the company is promising to make things right</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/10/IMG_0027-scaled.jpg</image:loc>
+      <image:title>A Google account ban just went viral and now the company is promising to make things right</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/more-details-about-whatsapps-travel-esim-feature-surface</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T03:02:02Z</news:publication_date>
+      <news:title>More details about WhatsApp&apos;s Travel eSIM feature surface</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/11/whatsapp-travel-esim-feature-detailed/gsmarena_001.jpg</image:loc>
+      <image:title>More details about WhatsApp&apos;s Travel eSIM feature surface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/grapheneos-says-motorola-jumped-the-gun-with-the-signature-27-launch</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T02:38:07Z</news:publication_date>
+      <news:title>GrapheneOS says Motorola jumped the gun with the Signature 27 launch</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-entire-back-view-scaled.jpg</image:loc>
+      <image:title>GrapheneOS says Motorola jumped the gun with the Signature 27 launch</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/how-to-find-your-roku-remote-using-its-built-in-finder</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T01:30:00Z</news:publication_date>
+      <news:title>How to find your Roku remote using its built-in finder</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/how-to-find-your-roku-remote-using-its-built-in-finder/l-intro-1795640960.jpg</image:loc>
+      <image:title>How to find your Roku remote using its built-in finder</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/what-the-little-speedometer-icon-means-on-your-samsung-galaxy</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T01:00:00Z</news:publication_date>
+      <news:title>What the little speedometer icon means on your Samsung Galaxy</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/what-the-little-speedometer-icon-means-on-your-samsung-galaxy/l-intro-1795628638.jpg</image:loc>
+      <image:title>What the little speedometer icon means on your Samsung Galaxy</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/6-common-issues-with-smart-home-hubs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T00:45:00Z</news:publication_date>
+      <news:title>6 common issues with smart home hubs</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/6-common-issues-with-smart-home-hubs/l-intro-1795551833.jpg</image:loc>
+      <image:title>6 common issues with smart home hubs</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/how-to-use-safaris-distraction-control-feature-to-get-rid-of-annoying-pop-ups-and-ads</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T00:30:00Z</news:publication_date>
+      <news:title>How to use Safari&apos;s Distraction Control feature to get rid of annoying pop-ups and ads</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/how-to-use-safaris-distraction-control-feature-to-get-rid-of-annoying-pop-ups-and-ads/l-intro-1795550867.jpg</image:loc>
+      <image:title>How to use Safari&apos;s Distraction Control feature to get rid of annoying pop-ups and ads</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/10-cool-3d-printer-projects-that-could-upgrade-your-home</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T00:15:00Z</news:publication_date>
+      <news:title>10 cool 3D printer projects that could upgrade your home</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/10-cool-3d-printer-projects-that-could-upgrade-your-home/l-intro-1794586262.jpg</image:loc>
+      <image:title>10 cool 3D printer projects that could upgrade your home</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/samsung-galaxy-s25-series-faces-a-sales-ban-in-the-us</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T00:02:02Z</news:publication_date>
+      <news:title>Samsung Galaxy S25 series faces a sales ban in the US</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/02/galaxy-s25-family-outsold-galaxy-s24-series/gsmarena_000.jpg</image:loc>
+      <image:title>Samsung Galaxy S25 series faces a sales ban in the US</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/how-to-clean-your-xbox-series-x-without-damaging-it</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T00:00:00Z</news:publication_date>
+      <news:title>How to clean your Xbox Series X without damaging it</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/how-to-clean-your-xbox-series-x-without-damaging-it/l-intro-1795548641.jpg</image:loc>
+      <image:title>How to clean your Xbox Series X without damaging it</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/dont-fall-for-a-scam-heres-what-apples-threat-notifications-actually-look-like</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T23:45:00Z</news:publication_date>
+      <news:title>Don&apos;t fall for a scam — Here&apos;s what Apple&apos;s Threat Notifications actually look like</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/dont-fall-for-a-scam-heres-what-apples-threat-notifications-actually-look-like/l-intro-1795546919.jpg</image:loc>
+      <image:title>Don&apos;t fall for a scam — Here&apos;s what Apple&apos;s Threat Notifications actually look like</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/the-pros-and-cons-of-using-bose-headphones</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T23:30:00Z</news:publication_date>
+      <news:title>The pros and cons of using Bose headphones</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-bose-headphones/l-intro-1795546278.jpg</image:loc>
+      <image:title>The pros and cons of using Bose headphones</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/jensen-huang-scheduled-to-testify-before-congress-this-week</loc>
     <news:news>
       <news:publication>
@@ -453,6 +648,36 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/weekly-poll-results-xiaomi-18-pro-support-surges-xiaomi-18-pro-max-loses-ground</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T09:04:02Z</news:publication_date>
+      <news:title>Weekly poll results: Xiaomi 18 Pro support surges, Xiaomi 18 Pro Max loses ground</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/11/weekly-poll-results-xiaomi-18-pro-xiaomi-18-pro-max/gsmarena_000.jpg</image:loc>
+      <image:title>Weekly poll results: Xiaomi 18 Pro support surges, Xiaomi 18 Pro Max loses ground</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/deal-galaxy-s26-receives-a-big-price-cut-on-amazon-uk-for-black-friday</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T06:02:02Z</news:publication_date>
+      <news:title>Deal: Galaxy S26+ receives a big price cut on Amazon UK for Black Friday</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/11/deals-uk-galaxy-s26-plus/gsmarena_000.jpg</image:loc>
+      <image:title>Deal: Galaxy S26+ receives a big price cut on Amazon UK for Black Friday</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/i-love-my-govee-permanent-outdoor-lights-and-now-they8217re-down-to-125</loc>
     <news:news>
       <news:publication>
@@ -855,126 +1080,6 @@
     <image:image>
       <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/11/TCL-55-Inch-QM7L-Featured.jpg</image:loc>
       <image:title>TCL&amp;#8217;s 55-inch QM7L Mini-LED TV drops to a record-low $697.99</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/homepod-mini-2-in-red-seemingly-spotted-ahead-of-announcement</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T03:50:47Z</news:publication_date>
-      <news:title>HomePod Mini 2 in (RED) Seemingly Spotted Ahead of Announcement</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2026/11/HomePod-Mini-2-RED-Photos.jpg</image:loc>
-      <image:title>HomePod Mini 2 in (RED) Seemingly Spotted Ahead of Announcement</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-m5-macbook-air-just-got-its-biggest-discount-since-apple-raised-the-price</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T03:30:00Z</news:publication_date>
-      <news:title>The M5 MacBook Air just got its biggest discount since Apple raised the price</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0010.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The M5 MacBook Air just got its biggest discount since Apple raised the price</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/we-found-60-odd-black-friday-deals-we-love-for-100-or-less</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T01:30:00Z</news:publication_date>
-      <news:title>We found 60-odd Black Friday deals we love for $100 or less</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24662269/DSCF0790_Enhanced_NR_2.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>We found 60-odd Black Friday deals we love for $100 or less</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T00:02:49Z</news:publication_date>
-      <news:title>This purple electric Chinese minivan can go up to 559 miles on a charge</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/img_20261127171000_s224i5s0.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>This purple electric Chinese minivan can go up to 559 miles on a charge</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/reviews/the-best-robot-vacuums-weve-tested-are-up-to-60-percent-off-for-black-friday</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T23:32:17Z</news:publication_date>
-      <news:title>The best robot vacuums we’ve tested are up to 60 percent off for Black Friday</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/8A0A6240.jpeg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The best robot vacuums we’ve tested are up to 60 percent off for Black Friday</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/sonys-1000xm4c-headphones-are-a-black-friday-bargain-at-198</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T23:32:00Z</news:publication_date>
-      <news:title>Sony’s 1000XM4C headphones are a Black Friday bargain at $198</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268823_Sony_XM4C_JHiggins_0006.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Sony’s 1000XM4C headphones are a Black Friday bargain at $198</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/yooka-laylees-free-upgrade-is-skipping-xbox</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T23:30:32Z</news:publication_date>
-      <news:title>Yooka-Laylee’s free upgrade is skipping Xbox</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/V1-scaled-1.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Yooka-Laylee’s free upgrade is skipping Xbox</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/many-of-our-favorite-blu-ray-movies-are-over-50-percent-off-for-black-friday</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T23:30:00Z</news:publication_date>
-      <news:title>Many of our favorite Blu-ray movies are over 50 percent off for Black Friday</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/9349173/BR-TRL-059_2040.0.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Many of our favorite Blu-ray movies are over 50 percent off for Black Friday</image:title>
     </image:image>
   </url>
 </urlset>
