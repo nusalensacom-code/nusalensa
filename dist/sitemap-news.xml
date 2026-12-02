@@ -3,6 +3,231 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/technology/congress-passed-a-giant-infrastructure-bill</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T22:59:01Z</news:publication_date>
+      <news:title>Congress passed a giant infrastructure bill</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307117838.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Congress passed a giant infrastructure bill</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/jensen-huangs-congressional-gauntlet-is-just-getting-started</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T22:53:54Z</news:publication_date>
+      <news:title>Jensen Huang’s congressional gauntlet is just getting started</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194825.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Jensen Huang’s congressional gauntlet is just getting started</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/faa039s-root-cause-analysis-of-nationwide-ground-stop-may-neglect-bigger-problem</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T22:51:08Z</news:publication_date>
+      <news:title>FAA&amp;#039;s root cause analysis of nationwide ground stop may neglect bigger problem</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Bryan-Bedford-FAA-1152x648.jpg</image:loc>
+      <image:title>FAA&amp;#039;s root cause analysis of nationwide ground stop may neglect bigger problem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/itchio-announces-indie-game-festival-after-steam-cancellation</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T22:30:58Z</news:publication_date>
+      <news:title>Itch.io announces indie game festival after Steam cancellation</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STKB361_ITCH_IO__A.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Itch.io announces indie game festival after Steam cancellation</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/google-will-allow-you-to-opt-out-of-ai-training-without-losing-your-search-history</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T22:15:33Z</news:publication_date>
+      <news:title>Google will allow you to opt out of AI training without losing your search history</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Google will allow you to opt out of AI training without losing your search history</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/best-buy-is-selling-physical-movies-in-stores-again</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T21:33:49Z</news:publication_date>
+      <news:title>Best Buy is selling physical movies in stores again</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306556584.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Best Buy is selling physical movies in stores again</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/german-company-sets-its-sights-on-super-heavy-rocket-after-historic-launch</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T21:21:33Z</news:publication_date>
+      <news:title>German company sets its sights on super heavy rocket after historic launch</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Spectrum-Super-Heavy-2-C-Isar-Aerospace-1152x648-1796158205.jpg</image:loc>
+      <image:title>German company sets its sights on super heavy rocket after historic launch</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/xerox-printers-qr-codes-send-uk-users-to-chinese-porn</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T21:10:04Z</news:publication_date>
+      <news:title>Xerox printers’ QR codes send UK users to Chinese porn</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/05/GettyImages-137777046-1024x648.jpg</image:loc>
+      <image:title>Xerox printers’ QR codes send UK users to Chinese porn</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T21:07:43Z</news:publication_date>
+      <news:title>Anthropic seemed poised to end privacy — then its research dropped</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Anthropic seemed poised to end privacy — then its research dropped</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/making-cement-in-seconds-just-needs-a-really-big-microwave</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T21:01:18Z</news:publication_date>
+      <news:title>Making cement in seconds just needs a really big microwave</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1298550205-1152x648.jpg</image:loc>
+      <image:title>Making cement in seconds just needs a really big microwave</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/google-reportedly-plans-to-fundamentally-shift-search-with-ai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T20:45:10Z</news:publication_date>
+      <news:title>Google reportedly plans to ‘fundamentally shift’ Search with AI</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK093_Google_05.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Google reportedly plans to ‘fundamentally shift’ Search with AI</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/meta-is-launching-a-new-app-to-help-you-find-local-events</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T20:18:03Z</news:publication_date>
+      <news:title>Meta is launching a new app to help you find local events</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-01-at-12.10.10-PM.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Meta is launching a new app to help you find local events</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/forget-the-hyperbole-here039s-what-anthropic039s-encryption-paper-really-means</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T19:17:08Z</news:publication_date>
+      <news:title>Forget the hyperbole. Here&amp;#039;s what Anthropic&amp;#039;s encryption paper really means.</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg</image:loc>
+      <image:title>Forget the hyperbole. Here&amp;#039;s what Anthropic&amp;#039;s encryption paper really means.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/new-android-drop-makes-it-easier-to-multitask-share-photos-and-keep-up-with-email</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T19:00:41Z</news:publication_date>
+      <news:title>New Android drop makes it easier to multitask, share photos, and keep up with email</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/0.-Header-1152x648.jpg</image:loc>
+      <image:title>New Android drop makes it easier to multitask, share photos, and keep up with email</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/jensen-huang-i-do-not-believe-that-i-ever-provided-secret-info-to-alice-huang</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T18:40:54Z</news:publication_date>
+      <news:title>Jensen Huang: &quot;I do not believe that I ever provided&quot; secret info to Alice Huang</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/jensen-huang-1152x648-1796147272.jpg</image:loc>
+      <image:title>Jensen Huang: &quot;I do not believe that I ever provided&quot; secret info to Alice Huang</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/some-of-the-best-sony-lg-and-tcl-tvs-are-still-over-50-percent-off-for-cyber-monday</loc>
     <news:news>
       <news:publication>
@@ -450,666 +675,6 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/11/PXL_20261103_153645526.PORTRAIT.ORIGINAL-1152x648.jpg</image:loc>
       <image:title>After 15 months with GrapheneOS, I won&amp;#039;t go back to stock Android</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-significantly-expanding-sms-verification-to-reduce-google-account-suspensions</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T03:47:49Z</news:publication_date>
-      <news:title>Google ‘significantly expanding’ SMS verification to reduce Google Account suspensions</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2021/12/Google-Account-screen.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Google ‘significantly expanding’ SMS verification to reduce Google Account suspensions</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/a-google-account-ban-just-went-viral-and-now-the-company-is-promising-to-make-things-right</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T03:39:30Z</news:publication_date>
-      <news:title>A Google account ban just went viral and now the company is promising to make things right</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/10/IMG_0027-scaled.jpg</image:loc>
-      <image:title>A Google account ban just went viral and now the company is promising to make things right</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/more-details-about-whatsapps-travel-esim-feature-surface</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T03:02:02Z</news:publication_date>
-      <news:title>More details about WhatsApp&apos;s Travel eSIM feature surface</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/11/whatsapp-travel-esim-feature-detailed/gsmarena_001.jpg</image:loc>
-      <image:title>More details about WhatsApp&apos;s Travel eSIM feature surface</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/grapheneos-says-motorola-jumped-the-gun-with-the-signature-27-launch</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T02:38:07Z</news:publication_date>
-      <news:title>GrapheneOS says Motorola jumped the gun with the Signature 27 launch</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-entire-back-view-scaled.jpg</image:loc>
-      <image:title>GrapheneOS says Motorola jumped the gun with the Signature 27 launch</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/how-to-find-your-roku-remote-using-its-built-in-finder</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T01:30:00Z</news:publication_date>
-      <news:title>How to find your Roku remote using its built-in finder</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/how-to-find-your-roku-remote-using-its-built-in-finder/l-intro-1795640960.jpg</image:loc>
-      <image:title>How to find your Roku remote using its built-in finder</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/what-the-little-speedometer-icon-means-on-your-samsung-galaxy</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T01:00:00Z</news:publication_date>
-      <news:title>What the little speedometer icon means on your Samsung Galaxy</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/what-the-little-speedometer-icon-means-on-your-samsung-galaxy/l-intro-1795628638.jpg</image:loc>
-      <image:title>What the little speedometer icon means on your Samsung Galaxy</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/6-common-issues-with-smart-home-hubs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T00:45:00Z</news:publication_date>
-      <news:title>6 common issues with smart home hubs</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/6-common-issues-with-smart-home-hubs/l-intro-1795551833.jpg</image:loc>
-      <image:title>6 common issues with smart home hubs</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/how-to-use-safaris-distraction-control-feature-to-get-rid-of-annoying-pop-ups-and-ads</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T00:30:00Z</news:publication_date>
-      <news:title>How to use Safari&apos;s Distraction Control feature to get rid of annoying pop-ups and ads</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/how-to-use-safaris-distraction-control-feature-to-get-rid-of-annoying-pop-ups-and-ads/l-intro-1795550867.jpg</image:loc>
-      <image:title>How to use Safari&apos;s Distraction Control feature to get rid of annoying pop-ups and ads</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/10-cool-3d-printer-projects-that-could-upgrade-your-home</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T00:15:00Z</news:publication_date>
-      <news:title>10 cool 3D printer projects that could upgrade your home</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/10-cool-3d-printer-projects-that-could-upgrade-your-home/l-intro-1794586262.jpg</image:loc>
-      <image:title>10 cool 3D printer projects that could upgrade your home</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/samsung-galaxy-s25-series-faces-a-sales-ban-in-the-us</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T00:02:02Z</news:publication_date>
-      <news:title>Samsung Galaxy S25 series faces a sales ban in the US</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/02/galaxy-s25-family-outsold-galaxy-s24-series/gsmarena_000.jpg</image:loc>
-      <image:title>Samsung Galaxy S25 series faces a sales ban in the US</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/how-to-clean-your-xbox-series-x-without-damaging-it</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T00:00:00Z</news:publication_date>
-      <news:title>How to clean your Xbox Series X without damaging it</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/how-to-clean-your-xbox-series-x-without-damaging-it/l-intro-1795548641.jpg</image:loc>
-      <image:title>How to clean your Xbox Series X without damaging it</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/dont-fall-for-a-scam-heres-what-apples-threat-notifications-actually-look-like</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T23:45:00Z</news:publication_date>
-      <news:title>Don&apos;t fall for a scam — Here&apos;s what Apple&apos;s Threat Notifications actually look like</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/dont-fall-for-a-scam-heres-what-apples-threat-notifications-actually-look-like/l-intro-1795546919.jpg</image:loc>
-      <image:title>Don&apos;t fall for a scam — Here&apos;s what Apple&apos;s Threat Notifications actually look like</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-pros-and-cons-of-using-bose-headphones</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T23:30:00Z</news:publication_date>
-      <news:title>The pros and cons of using Bose headphones</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-bose-headphones/l-intro-1795546278.jpg</image:loc>
-      <image:title>The pros and cons of using Bose headphones</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/jensen-huang-scheduled-to-testify-before-congress-this-week</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T21:43:48Z</news:publication_date>
-      <news:title>Jensen Huang scheduled to testify before Congress this week</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Jensen Huang scheduled to testify before Congress this week</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/motorola-edge-70-neo-honor-700-series-arrive-week-48-in-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T21:01:02Z</news:publication_date>
-      <news:title>Motorola Edge 70 Neo, Honor 700 series arrive, Week 48 in review</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/11/week-48-in-review/gsmarena_00.jpg</image:loc>
-      <image:title>Motorola Edge 70 Neo, Honor 700 series arrive, Week 48 in review</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/lip-critics-theft-world-is-a-thrilling-blast-of-electro-punk</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T21:01:01Z</news:publication_date>
-      <news:title>Lip Critic’s Theft World is a thrilling blast of electro-punk</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/a0908375874_10.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Lip Critic’s Theft World is a thrilling blast of electro-punk</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/my-frame-tv-died-on-black-friday-so-i-bought-a-hisense-instead</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T20:30:00Z</news:publication_date>
-      <news:title>My Frame TV died on Black Friday, so I bought a Hisense instead</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B7018.jpeg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>My Frame TV died on Black Friday, so I bought a Hisense instead</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/runescape-breached-dev-says-change-your-password-asap</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T20:02:26Z</news:publication_date>
-      <news:title>RuneScape breached, dev says change your password ASAP</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lgrheader.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>RuneScape breached, dev says change your password ASAP</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/reviews/qobuz-is-my-streaming-service-of-choice-and-its-on-sale-during-cyber-monday</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T20:00:00Z</news:publication_date>
-      <news:title>Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/qobuz-player-redesign.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/reviews/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T18:23:27Z</news:publication_date>
-      <news:title>Review: VisionQuest is a satisfying end to WandaVision trilogy</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/11/visionTOP-1152x648.jpg</image:loc>
-      <image:title>Review: VisionQuest is a satisfying end to WandaVision trilogy</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/ipod-nano-can-finally-run-ios</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T18:10:38Z</news:publication_date>
-      <news:title>iPod Nano Can Finally Run iOS</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2026/11/ipod-nano-7-ios-project-scaled.jpeg</image:loc>
-      <image:title>iPod Nano Can Finally Run iOS</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/what-was-the-best-phone-of-2026-vote-for-your-favorites</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T18:02:02Z</news:publication_date>
-      <news:title>What was the best phone of 2026? Vote for your favorites</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/11/weekly-phone-best-phone-users-choice/gsmarena_000.jpg</image:loc>
-      <image:title>What was the best phone of 2026? Vote for your favorites</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-shokz-openrun-pro-2-are-nearly-60-off-ahead-of-cyber-monday</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T16:30:00Z</news:publication_date>
-      <news:title>The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25591692/shokzopenrunpro2_2.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/iran-reportedly-used-starlink-in-war-with-us</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T16:07:29Z</news:publication_date>
-      <news:title>Iran reportedly used Starlink in war with US</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258152_Starlink_CVirginia.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Iran reportedly used Starlink in war with US</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/tablets/best-apple-cyber-monday-deals-record-low-prices-on-airpods-macs-and-more</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T15:50:32Z</news:publication_date>
-      <news:title>Best Apple Cyber Monday Deals: Record Low Prices on AirPods, Macs, and More</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2026/11/Cyber-Monday-Deals-26-2.jpg</image:loc>
-      <image:title>Best Apple Cyber Monday Deals: Record Low Prices on AirPods, Macs, and More</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/apple-gift-card-purchases-over-36100-on-amazon-include-3615-credit</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T15:39:35Z</news:publication_date>
-      <news:title>Apple Gift Card Purchases Over &amp;#36;100 on Amazon Include &amp;#36;15 Credit</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2026/11/apple-gift-card-cyber.jpeg</image:loc>
-      <image:title>Apple Gift Card Purchases Over &amp;#36;100 on Amazon Include &amp;#36;15 Credit</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-best-cyber-monday-deals-you-can-already-shop</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T15:14:23Z</news:publication_date>
-      <news:title>The best Cyber Monday deals you can already shop</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SUNDAY_Headers_CVirginia.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The best Cyber Monday deals you can already shop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/deal-save-big-on-the-google-pixel-11-pro-fold-during-black-friday-at-amazon-uk</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T15:03:02Z</news:publication_date>
-      <news:title>Deal: Save big on the Google Pixel 11 Pro Fold during Black Friday at Amazon UK</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/11/deals-uk-pixel-11-pro-fold/gsmarena_000.jpg</image:loc>
-      <image:title>Deal: Save big on the Google Pixel 11 Pro Fold during Black Friday at Amazon UK</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/roku8217s-first-oled-tv-is-400-off-for-black-friday</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T14:42:30Z</news:publication_date>
-      <news:title>Roku&amp;#8217;s first OLED TV is $400 off for Black Friday</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/11/Roku-65-Inch-Pro-Series-Smart-TV-Featured.jpg</image:loc>
-      <image:title>Roku&amp;#8217;s first OLED TV is $400 off for Black Friday</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/airpods-max-2-drop-to-record-low-36399-price-for-cyber-monday</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T14:38:20Z</news:publication_date>
-      <news:title>AirPods Max 2 Drop to Record Low &amp;#36;399 Price for Cyber Monday</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2026/11/airpods-max-2-new-cyber.jpeg</image:loc>
-      <image:title>AirPods Max 2 Drop to Record Low &amp;#36;399 Price for Cyber Monday</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-tech-bloggers-portable-espresso-grinder-of-choice-is-on-sale</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T14:15:00Z</news:publication_date>
-      <news:title>The tech blogger’s portable espresso grinder of choice is on sale</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/OutIn-Fino-Portable-Electric-Coffee-Grinder-Lifestyle-Image.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The tech blogger’s portable espresso grinder of choice is on sale</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/android-phones-just-can8217t-stop-copying-ios-as-motorola-is-the-latest-to-succumb</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T14:00:00Z</news:publication_date>
-      <news:title>Android phones just can&amp;#8217;t stop copying iOS as Motorola is the latest to succumb</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/11/motorola-signature-27-display-home-screen-01.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Android phones just can&amp;#8217;t stop copying iOS as Motorola is the latest to succumb</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/gta-vis-instagram-clone-is-a-time-waster-thats-worth-your-time</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T14:00:00Z</news:publication_date>
-      <news:title>GTA VI’s Instagram clone is a time waster that’s worth your time</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/1a21754fed650-screenshotUrl.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>GTA VI’s Instagram clone is a time waster that’s worth your time</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/tablets/samsung8217s-131-inch-galaxy-tab-s10-fe-plus-is-200-off-until-tomorrow</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T13:44:32Z</news:publication_date>
-      <news:title>Samsung&amp;#8217;s 13.1-inch Galaxy Tab S10 FE Plus is $200 off until tomorrow</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/03/Galaxy-Tab-S10-FE-Plus-2.jpg</image:loc>
-      <image:title>Samsung&amp;#8217;s 13.1-inch Galaxy Tab S10 FE Plus is $200 off until tomorrow</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/tablets/amazons-alexa-tablets-are-the-biggest-android-surprise-of-2026-and-the-deals-are-phenomenal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T13:30:00Z</news:publication_date>
-      <news:title>Amazon’s Alexa Tablets are the biggest Android surprise of 2026, and the deals are phenomenal</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/11/alexa-tablet-12-pro-07.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Amazon’s Alexa Tablets are the biggest Android surprise of 2026, and the deals are phenomenal</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/save-35-on-the-512gb-sandisk-extreme-microsd-card</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T13:07:49Z</news:publication_date>
-      <news:title>Save 35% on the 512GB SanDisk Extreme microSD card</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2024/04/SanDisk-1TB-Extreme-microSD-Promo-Image.jpg</image:loc>
-      <image:title>Save 35% on the 512GB SanDisk Extreme microSD card</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-ao3-outage-that-threw-the-fanfic-world-into-chaos</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T13:00:00Z</news:publication_date>
-      <news:title>The AO3 outage that threw the fanfic world into chaos</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Stepback_ao3.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The AO3 outage that threw the fanfic world into chaos</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/tablets/amazon8217s-alexa-tablet-11-drops-to-a-new-low-of-21999</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T12:18:02Z</news:publication_date>
-      <news:title>Amazon&amp;#8217;s Alexa Tablet 11 drops to a new low of $219.99</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/10/Alexa-Tablet-11-2-scaled.jpeg</image:loc>
-      <image:title>Amazon&amp;#8217;s Alexa Tablet 11 drops to a new low of $219.99</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/samsung-galaxy-a58s-chipset-leaks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T12:02:02Z</news:publication_date>
-      <news:title>Samsung Galaxy A58&apos;s chipset leaks</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/11/samsung-galaxy-a58-chipset/gsmarena_000.jpg</image:loc>
-      <image:title>Samsung Galaxy A58&apos;s chipset leaks</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/star-wars-galactic-racer-is-the-game-i-couldn8217t-stop-playing-this-year-how-to-get-it-for-free</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T12:00:00Z</news:publication_date>
-      <news:title>Star Wars: Galactic Racer is the game I couldn&amp;#8217;t stop playing this year – how to get it for free</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/11/galactic-racer-luna-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Star Wars: Galactic Racer is the game I couldn&amp;#8217;t stop playing this year – how to get it for free</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/black-friday-drops-eufy8217s-c28-robot-vacuum-by-53</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T11:35:45Z</news:publication_date>
-      <news:title>Black Friday drops eufy&amp;#8217;s C28 robot vacuum by 53%</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/11/Eufy-C28-Robot-Vacuum-And-Mop-Featured.jpg</image:loc>
-      <image:title>Black Friday drops eufy&amp;#8217;s C28 robot vacuum by 53%</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/xgimi8217s-book-sized-elfin-flip-plus-projector-falls-to-293</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T11:35:08Z</news:publication_date>
-      <news:title>XGIMI&amp;#8217;s book-sized Elfin Flip Plus projector falls to $293</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/01/Woman-enjoying-XGIMI-Elfin-Flip-Plus.jpg</image:loc>
-      <image:title>XGIMI&amp;#8217;s book-sized Elfin Flip Plus projector falls to $293</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/these-are-the-best-new-emulators-for-android-in-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T11:00:53Z</news:publication_date>
-      <news:title>These are the best new emulators for Android in 2026</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/07/ARMSX2-PS2-emulator-on-Retroid-handheld.jpg</image:loc>
-      <image:title>These are the best new emulators for Android in 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/weekly-poll-results-xiaomi-18-pro-support-surges-xiaomi-18-pro-max-loses-ground</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T09:04:02Z</news:publication_date>
-      <news:title>Weekly poll results: Xiaomi 18 Pro support surges, Xiaomi 18 Pro Max loses ground</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/11/weekly-poll-results-xiaomi-18-pro-xiaomi-18-pro-max/gsmarena_000.jpg</image:loc>
-      <image:title>Weekly poll results: Xiaomi 18 Pro support surges, Xiaomi 18 Pro Max loses ground</image:title>
     </image:image>
   </url>
 </urlset>
