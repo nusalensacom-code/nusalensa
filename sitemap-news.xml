@@ -3,6 +3,141 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/technology/the-kindle-is-finally-a-great-gadget</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T14:00:00Z</news:publication_date>
+      <news:title>The Kindle is finally a great gadget</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0031.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>The Kindle is finally a great gadget</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/doordash-systems-were-hacked-using-automated-ai-tools</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T13:57:34Z</news:publication_date>
+      <news:title>DoorDash systems were hacked using ‘automated AI tools’</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>DoorDash systems were hacked using ‘automated AI tools’</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/android-17-breaks-ray-ban-meta-calls-on-some-phones</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T13:29:08Z</news:publication_date>
+      <news:title>Android 17 breaks Ray-Ban Meta calls on some phones</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/10/ray-ban-meta-logo-scaled.jpg</image:loc>
+      <image:title>Android 17 breaks Ray-Ban Meta calls on some phones</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/valves-canceled-indie-showcase-has-left-some-developers-scrambling</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T13:00:00Z</news:publication_date>
+      <news:title>Valve’s canceled indie showcase has left some developers scrambling</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_b932bafa13abb017ca4f82191ab5e56e0377e078.1920x1080.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Valve’s canceled indie showcase has left some developers scrambling</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T12:00:10Z</news:publication_date>
+      <news:title>Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/charity-1152x648.jpg</image:loc>
+      <image:title>Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/ai-video-can-now-reframe-reality-making-it-harder-than-ever-to-tell-whats-real</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T12:00:00Z</news:publication_date>
+      <news:title>AI video can now reframe reality, making it harder than ever to tell what’s real</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>AI video can now reframe reality, making it harder than ever to tell what’s real</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/googlebooks-now-let-you-remap-caps-lock</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T11:02:49Z</news:publication_date>
+      <news:title>Googlebooks now let you remap Caps Lock</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268755_HP_Googlebook_14_laptop_review_ADiBenedetto_0005.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Googlebooks now let you remap Caps Lock</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/gemini-4-neon-now-available-for-ai-mode-in-google-search</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T11:00:00Z</news:publication_date>
+      <news:title>Gemini 4 Neon now available for AI Mode in Google Search</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-4-neon-ai-mode.png?w=1600</image:loc>
+      <image:title>Gemini 4 Neon now available for AI Mode in Google Search</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/fitbit-air-is-outselling-whoop-as-google8217s-tracker-shipments-skyrocket</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T04:15:00Z</news:publication_date>
+      <news:title>Fitbit Air is outselling Whoop as Google&amp;#8217;s tracker shipments skyrocket</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/11/fitbit-air-stephen-curry-dupe-4.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Fitbit Air is outselling Whoop as Google&amp;#8217;s tracker shipments skyrocket</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/tesla-shareholders-lavish-praise-on-elon-musk-and-his-robots-and-avoid-spacex-merger-talks</loc>
     <news:news>
       <news:publication>
@@ -75,6 +210,21 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1230557923-1024x648.jpg</image:loc>
       <image:title>Man dies after eating cheesesteak, deepening mystery of tick-linked allergy</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/meta8217s-muse-charm-is-so-popular-it8217s-reportedly-reviving-the-company8217s-smartphone-and-smartwatch-plans</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T21:49:36Z</news:publication_date>
+      <news:title>Meta&amp;#8217;s Muse Charm is so popular, it&amp;#8217;s reportedly reviving the company&amp;#8217;s smartphone and smartwatch plans</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/meta-muse-charm-02.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Meta&amp;#8217;s Muse Charm is so popular, it&amp;#8217;s reportedly reviving the company&amp;#8217;s smartphone and smartwatch plans</image:title>
     </image:image>
   </url>
   <url>
@@ -153,6 +303,21 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/tecno8217s-new-camera-concepts-could-make-future-phones-lighter-thinner-and-more-powerful</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T21:19:03Z</news:publication_date>
+      <news:title>Tecno&amp;#8217;s new camera concepts could make future phones lighter, thinner, and more powerful</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/tecno-future-lens-concepts-01.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Tecno&amp;#8217;s new camera concepts could make future phones lighter, thinner, and more powerful</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/two-intact-royal-tombs-discovered-in-guatemalan-jungle</loc>
     <news:news>
       <news:publication>
@@ -225,6 +390,66 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-1152x648.jpg</image:loc>
       <image:title>Ukraine’s robot missions and Russian war casualties both reach record highs</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/googlebook-december-update-rolling-out-48-new-features-038-fixes-better-fingerprint-unlock</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T19:04:46Z</news:publication_date>
+      <news:title>Googlebook December update rolling out 48 new features &amp;#038; fixes: Better fingerprint unlock</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/11/Googlebook-logo-Close-up.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Googlebook December update rolling out 48 new features &amp;#038; fixes: Better fingerprint unlock</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/todays-android-app-deals-and-freebies-artika-elemental-dungeon-stop-santa-more</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:36:31Z</news:publication_date>
+      <news:title>Today’s Android app deals and freebies: Artika, Elemental Dungeon, Stop Santa, more</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-6a2b94.webp?w=1600</image:loc>
+      <image:title>Today’s Android app deals and freebies: Artika, Elemental Dungeon, Stop Santa, more</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/youtube-tv8217s-standard-plan-hits-90-starting-next-month-a-7-per-month-price-hike</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:45:00Z</news:publication_date>
+      <news:title>YouTube TV&amp;#8217;s standard plan hits $90 starting next month, a $7-per-month price hike</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2024/02/youtube-tv-logo-2.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>YouTube TV&amp;#8217;s standard plan hits $90 starting next month, a $7-per-month price hike</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/motorola-razr-flex-renders-leak-leaving-us-with-our-best-look-yet-at-the-wide-foldable</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:27:39Z</news:publication_date>
+      <news:title>Motorola Razr Flex renders leak, leaving us with our best look yet at the wide foldable</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Motorola-Razr-Flex-render-header.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1400</image:loc>
+      <image:title>Motorola Razr Flex renders leak, leaving us with our best look yet at the wide foldable</image:title>
     </image:image>
   </url>
   <url>
