@@ -3,6 +3,231 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/technology/ex-nasa-contractor-admits-he-tried-to-sell-a-stolen-rover-wheel-on-facebook</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T21:42:36Z</news:publication_date>
+      <news:title>Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-viper-test-model-2.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/unbelievable-jensen-huangs-biggest-stumbles-at-the-senate-hearing</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T21:12:07Z</news:publication_date>
+      <news:title>“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820-1024x648.jpg</image:loc>
+      <image:title>“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T20:37:49Z</news:publication_date>
+      <news:title>Robo-soldier startup imploding after co-founder firing, missed payrolls</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg</image:loc>
+      <image:title>Robo-soldier startup imploding after co-founder firing, missed payrolls</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/chrome-will-stop-trusting-popular-https-certificates-in-march</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T20:09:20Z</news:publication_date>
+      <news:title>Chrome will stop trusting popular HTTPS certificates in March</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg</image:loc>
+      <image:title>Chrome will stop trusting popular HTTPS certificates in March</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/ars-live-how-to-make-sure-ai-benefits-society</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T19:48:39Z</news:publication_date>
+      <news:title>Ars Live: How to make sure AI benefits society</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg</image:loc>
+      <image:title>Ars Live: How to make sure AI benefits society</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/trump-bafflingly-wants-mmr-vaccine-split-fda-is-bafflingly-pursuing-it-report</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T19:39:23Z</news:publication_date>
+      <news:title>Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg</image:loc>
+      <image:title>Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/trump-is-flip-flopping-on-jensen-huang-or-is-he</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T18:45:03Z</news:publication_date>
+      <news:title>Trump is flip-flopping on Jensen Huang — or is he?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Trump is flip-flopping on Jensen Huang — or is he?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/the-european-space-agency-is-seeking-its-own-human-spaceflight-program</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T18:27:06Z</news:publication_date>
+      <news:title>The European Space Agency is seeking its own human spaceflight program</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313-1152x648.jpg</image:loc>
+      <image:title>The European Space Agency is seeking its own human spaceflight program</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/apples-latest-entry-level-airpods-are-on-sale-for-just-99-today</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T17:53:03Z</news:publication_date>
+      <news:title>Apple’s latest entry-level AirPods are on sale for just $99 today</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268737_AirPods_5_AKrales_0125.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Apple’s latest entry-level AirPods are on sale for just $99 today</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/robot-dogs-and-drones-win-darpa039s-disaster-triage-challenge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T17:37:42Z</news:publication_date>
+      <news:title>Robot dogs and drones win DARPA&amp;#039;s disaster triage challenge</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg</image:loc>
+      <image:title>Robot dogs and drones win DARPA&amp;#039;s disaster triage challenge</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/research-roundup-6-cool-science-stories-we-almost-missed</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T17:10:18Z</news:publication_date>
+      <news:title>Research roundup: 6 cool science stories we almost missed</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/11/xylophone-1152x648.jpg</image:loc>
+      <image:title>Research roundup: 6 cool science stories we almost missed</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/sonos-adds-iphone-home-screen-widgets-to-its-ios-app</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:00:12Z</news:publication_date>
+      <news:title>Sonos adds iPhone home screen widgets to its iOS app</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/sonos.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Sonos adds iPhone home screen widgets to its iOS app</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/the-director-of-the-incredibles-made-a-slick-sci-fi-caper-for-netflix</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:00:00Z</news:publication_date>
+      <news:title>The director of The Incredibles made a slick sci-fi caper for Netflix</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ray_Gunn_n_01_38_38_00.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>The director of The Incredibles made a slick sci-fi caper for Netflix</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/jensen-huangs-testimony-does-not-compute</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:03:43Z</news:publication_date>
+      <news:title>Jensen Huang’s testimony does not compute</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_VST_120426_Site.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Jensen Huang’s testimony does not compute</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/the-google-pixel-watch-5-is-still-nearly-30-percent-off-following-black-friday</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:01:58Z</news:publication_date>
+      <news:title>The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/googlepixelwatch5vergedeals.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/the-kindle-is-finally-a-great-gadget</loc>
     <news:news>
       <news:publication>
@@ -510,171 +735,6 @@
     <image:image>
       <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268762_iPhone_Duo_AKrales_1191.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
       <image:title>The iPhone Duo might have more hinge issues</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/google-meet8217s-new-8216capturing8217-badge-shows-a-call-is-being-recorded</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T22:02:39Z</news:publication_date>
-      <news:title>Google Meet&amp;#8217;s new &amp;#8216;Capturing&amp;#8217; badge shows a call is being recorded</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet-7412.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,74.66384180791</image:loc>
-      <image:title>Google Meet&amp;#8217;s new &amp;#8216;Capturing&amp;#8217; badge shows a call is being recorded</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/our-24-favorite-michael-caine-performances</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T21:59:12Z</news:publication_date>
-      <news:title>Our 24 favorite Michael Caine performances</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/caineTOP-1152x648-1796162488.jpg</image:loc>
-      <image:title>Our 24 favorite Michael Caine performances</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/independent-testing-shows-army-detonation-didnt-spread-lead-through-iowa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T21:41:40Z</news:publication_date>
-      <news:title>Independent testing shows Army detonation didn’t spread lead through Iowa</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/11/boom-1024x648.jpg</image:loc>
-      <image:title>Independent testing shows Army detonation didn’t spread lead through Iowa</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/cricuts-joy-2-is-60-off-and-comes-with-enough-supplies-for-150-projects</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T21:00:00Z</news:publication_date>
-      <news:title>Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268504_Cricut_Joy_2_SVasani_0003.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T20:35:19Z</news:publication_date>
-      <news:title>Court forces Kalshi to stop offering underage sports gambling in New York</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2266901963-1024x648.jpg</image:loc>
-      <image:title>Court forces Kalshi to stop offering underage sports gambling in New York</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/tablets/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T19:21:36Z</news:publication_date>
-      <news:title>Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg</image:loc>
-      <image:title>Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-says-its-new-gemini-4-voice-model-is-faster-and-can-speak-before-you-do</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T19:01:43Z</news:publication_date>
-      <news:title>Google says its new Gemini 4 voice model is faster — and can speak before you do</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Google says its new Gemini 4 voice model is faster — and can speak before you do</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/xbox-is-cracking-down-on-achievement-stacking</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T19:00:00Z</news:publication_date>
-      <news:title>Xbox is cracking down on achievement stacking</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_4_A.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Xbox is cracking down on achievement stacking</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/this-big-and-bold-bose-bluetooth-speaker-is-120-off-right-now</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T18:52:33Z</news:publication_date>
-      <news:title>This big and bold Bose Bluetooth speaker is $120 off right now</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bose-soundlink-max-roundup.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>This big and bold Bose Bluetooth speaker is $120 off right now</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/how-new-materials-can-beat-copper-for-internal-chip-wiring</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T17:05:18Z</news:publication_date>
-      <news:title>How new materials can beat copper for internal chip wiring</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-164502072-1152x648.jpg</image:loc>
-      <image:title>How new materials can beat copper for internal chip wiring</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/amazon-agrees-to-stop-dumping-hazardous-waste-in-california-pay-20m-in-fines</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T16:32:33Z</news:publication_date>
-      <news:title>Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-672963356-1152x648.jpg</image:loc>
-      <image:title>Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines</image:title>
     </image:image>
   </url>
 </urlset>
