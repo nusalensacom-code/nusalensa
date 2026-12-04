@@ -3,6 +3,231 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/technology/tesla-shareholders-lavish-praise-on-elon-musk-and-his-robots-and-avoid-spacex-merger-talks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T00:06:25Z</news:publication_date>
+      <news:title>Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK022_ELON_MUSK_CVIRGINIA4_I.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/silicon-valley-is-this-your-king</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T23:15:00Z</news:publication_date>
+      <news:title>Silicon Valley, is this your king?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Silicon Valley, is this your king?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/rumors-of-the-encryption-ai-apocalypse-keep-coming</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T22:59:14Z</news:publication_date>
+      <news:title>Rumors of the encryption AI apocalypse keep coming</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Rumors of the encryption AI apocalypse keep coming</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/the-nsa039s-six-steps-to-prepare-for-post-quantum-cryptography</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T22:46:16Z</news:publication_date>
+      <news:title>The NSA&amp;#039;s six steps to prepare for post-quantum cryptography</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg</image:loc>
+      <image:title>The NSA&amp;#039;s six steps to prepare for post-quantum cryptography</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/man-dies-after-eating-cheesesteak-deepening-mystery-of-tick-linked-allergy</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T22:27:30Z</news:publication_date>
+      <news:title>Man dies after eating cheesesteak, deepening mystery of tick-linked allergy</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1230557923-1024x648.jpg</image:loc>
+      <image:title>Man dies after eating cheesesteak, deepening mystery of tick-linked allergy</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/9-big-moments-from-jensen-huangs-hearing</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T21:47:18Z</news:publication_date>
+      <news:title>9 big moments from Jensen Huang’s hearing</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>9 big moments from Jensen Huang’s hearing</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T21:38:30Z</news:publication_date>
+      <news:title>Amazon tightens safety rules after AI toys teach kids about knives and sex</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp</image:loc>
+      <image:title>Amazon tightens safety rules after AI toys teach kids about knives and sex</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/congress-to-jensen-seriously</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T21:36:56Z</news:publication_date>
+      <news:title>Congress to Jensen: Seriously?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307444562.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Congress to Jensen: Seriously?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/twitchs-new-ceo-says-gaming-prepared-him-to-become-an-executive</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T21:33:10Z</news:publication_date>
+      <news:title>Twitch’s new CEO says gaming prepared him to become an executive</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2021278602.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Twitch’s new CEO says gaming prepared him to become an executive</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/googles-easy-to-use-mesh-router-is-on-sale-for-nearly-a-third-of-its-usual-price</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T21:28:07Z</news:publication_date>
+      <news:title>Google’s easy-to-use mesh router is on sale for nearly a third of its usual price</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24202196/226408_Google_Nest_Wifi_Pro_JTuohy_0001.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Google’s easy-to-use mesh router is on sale for nearly a third of its usual price</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/two-intact-royal-tombs-discovered-in-guatemalan-jungle</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T20:35:00Z</news:publication_date>
+      <news:title>Two intact royal tombs discovered in Guatemalan jungle</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/tombs1-1152x648-1796248048.jpg</image:loc>
+      <image:title>Two intact royal tombs discovered in Guatemalan jungle</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/openai-slapped-with-a-human-rights-complaint-over-its-climate-pollution</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T20:22:46Z</news:publication_date>
+      <news:title>OpenAI slapped with a human rights complaint over its climate pollution</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>OpenAI slapped with a human rights complaint over its climate pollution</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T20:22:32Z</news:publication_date>
+      <news:title>The Apollo 11 memorabilia hiding in Rocky for 50 years</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120326a-lg-1152x648.jpg</image:loc>
+      <image:title>The Apollo 11 memorabilia hiding in Rocky for 50 years</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/google-gives-googlebook-os-some-much-needed-attention-in-big-december-update</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T20:01:42Z</news:publication_date>
+      <news:title>Google gives Googlebook OS some much-needed attention in big December update</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/10/Googlebooks-8-1152x648.jpg</image:loc>
+      <image:title>Google gives Googlebook OS some much-needed attention in big December update</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T19:50:34Z</news:publication_date>
+      <news:title>Ukraine’s robot missions and Russian war casualties both reach record highs</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-1152x648.jpg</image:loc>
+      <image:title>Ukraine’s robot missions and Russian war casualties both reach record highs</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/nvidias-head-lawyer-just-made-jensen-huang-look-even-worse</loc>
     <news:news>
       <news:publication>
@@ -225,276 +450,6 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-672963356-1152x648.jpg</image:loc>
       <image:title>Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/congress-passed-a-giant-infrastructure-bill</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T22:59:01Z</news:publication_date>
-      <news:title>Congress passed a giant infrastructure bill</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307117838.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Congress passed a giant infrastructure bill</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/jensen-huangs-congressional-gauntlet-is-just-getting-started</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T22:53:54Z</news:publication_date>
-      <news:title>Jensen Huang’s congressional gauntlet is just getting started</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194825.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Jensen Huang’s congressional gauntlet is just getting started</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/faa039s-root-cause-analysis-of-nationwide-ground-stop-may-neglect-bigger-problem</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T22:51:08Z</news:publication_date>
-      <news:title>FAA&amp;#039;s root cause analysis of nationwide ground stop may neglect bigger problem</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Bryan-Bedford-FAA-1152x648.jpg</image:loc>
-      <image:title>FAA&amp;#039;s root cause analysis of nationwide ground stop may neglect bigger problem</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/itchio-announces-indie-game-festival-after-steam-cancellation</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T22:30:58Z</news:publication_date>
-      <news:title>Itch.io announces indie game festival after Steam cancellation</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STKB361_ITCH_IO__A.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Itch.io announces indie game festival after Steam cancellation</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/google-will-allow-you-to-opt-out-of-ai-training-without-losing-your-search-history</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T22:15:33Z</news:publication_date>
-      <news:title>Google will allow you to opt out of AI training without losing your search history</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Google will allow you to opt out of AI training without losing your search history</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/best-buy-is-selling-physical-movies-in-stores-again</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T21:33:49Z</news:publication_date>
-      <news:title>Best Buy is selling physical movies in stores again</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306556584.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Best Buy is selling physical movies in stores again</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/german-company-sets-its-sights-on-super-heavy-rocket-after-historic-launch</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T21:21:33Z</news:publication_date>
-      <news:title>German company sets its sights on super heavy rocket after historic launch</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Spectrum-Super-Heavy-2-C-Isar-Aerospace-1152x648-1796158205.jpg</image:loc>
-      <image:title>German company sets its sights on super heavy rocket after historic launch</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/xerox-printers-qr-codes-send-uk-users-to-chinese-porn</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T21:10:04Z</news:publication_date>
-      <news:title>Xerox printers’ QR codes send UK users to Chinese porn</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/05/GettyImages-137777046-1024x648.jpg</image:loc>
-      <image:title>Xerox printers’ QR codes send UK users to Chinese porn</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T21:07:43Z</news:publication_date>
-      <news:title>Anthropic seemed poised to end privacy — then its research dropped</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Anthropic seemed poised to end privacy — then its research dropped</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/making-cement-in-seconds-just-needs-a-really-big-microwave</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T21:01:18Z</news:publication_date>
-      <news:title>Making cement in seconds just needs a really big microwave</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1298550205-1152x648.jpg</image:loc>
-      <image:title>Making cement in seconds just needs a really big microwave</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/google-reportedly-plans-to-fundamentally-shift-search-with-ai</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T20:45:10Z</news:publication_date>
-      <news:title>Google reportedly plans to ‘fundamentally shift’ Search with AI</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK093_Google_05.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Google reportedly plans to ‘fundamentally shift’ Search with AI</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/meta-is-launching-a-new-app-to-help-you-find-local-events</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T20:18:03Z</news:publication_date>
-      <news:title>Meta is launching a new app to help you find local events</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-01-at-12.10.10-PM.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Meta is launching a new app to help you find local events</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/forget-the-hyperbole-here039s-what-anthropic039s-encryption-paper-really-means</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T19:17:08Z</news:publication_date>
-      <news:title>Forget the hyperbole. Here&amp;#039;s what Anthropic&amp;#039;s encryption paper really means.</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg</image:loc>
-      <image:title>Forget the hyperbole. Here&amp;#039;s what Anthropic&amp;#039;s encryption paper really means.</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/new-android-drop-makes-it-easier-to-multitask-share-photos-and-keep-up-with-email</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T19:00:41Z</news:publication_date>
-      <news:title>New Android drop makes it easier to multitask, share photos, and keep up with email</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/0.-Header-1152x648.jpg</image:loc>
-      <image:title>New Android drop makes it easier to multitask, share photos, and keep up with email</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/jensen-huang-i-do-not-believe-that-i-ever-provided-secret-info-to-alice-huang</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T18:40:54Z</news:publication_date>
-      <news:title>Jensen Huang: &quot;I do not believe that I ever provided&quot; secret info to Alice Huang</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/jensen-huang-1152x648-1796147272.jpg</image:loc>
-      <image:title>Jensen Huang: &quot;I do not believe that I ever provided&quot; secret info to Alice Huang</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/some-of-the-best-sony-lg-and-tcl-tvs-are-still-over-50-percent-off-for-cyber-monday</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T06:08:37Z</news:publication_date>
-      <news:title>Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258218_Sony_Bravia_8_II_TV_JHiggins_0015.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-best-last-minute-deals-to-grab-for-cyber-monday</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T06:00:00Z</news:publication_date>
-      <news:title>The best last-minute deals to grab for Cyber Monday</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_CYBER_MONDAY_Headers_CVirginia.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The best last-minute deals to grab for Cyber Monday</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-updates-antigravity-terms-to-prevent-account-bans-allow-8216supported-interfaces8217</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T04:30:00Z</news:publication_date>
-      <news:title>Google updates Antigravity terms to prevent account bans, allow &amp;#8216;supported interfaces&amp;#8217;</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/05/Google-Antigravity-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Google updates Antigravity terms to prevent account bans, allow &amp;#8216;supported interfaces&amp;#8217;</image:title>
     </image:image>
   </url>
 </urlset>
