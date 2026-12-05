@@ -3,6 +3,231 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/technology/yo-one-of-the-most-pointless-apps-ever-is-back</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T20:55:57Z</news:publication_date>
+      <news:title>Yo, one of the most pointless apps ever, is back</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Yo, one of the most pointless apps ever, is back</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/fortnite-launches-its-next-era-with-a-new-way-to-play</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T20:33:04Z</news:publication_date>
+      <news:title>Fortnite launches its ‘next era’ with a new way to play</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Fortnite launches its ‘next era’ with a new way to play</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/reviews/us-official-china-tested-a-new-kind-of-space-weapon-nobody-else-has</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T20:24:32Z</news:publication_date>
+      <news:title>US official: China tested a new kind of space weapon nobody else has</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg</image:loc>
+      <image:title>US official: China tested a new kind of space weapon nobody else has</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/openai-and-anthropic-found-weaknesses-in-internet-cryptography</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T19:49:32Z</news:publication_date>
+      <news:title>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/deal-the-samsung-galaxy-z-fold8-is-up-to-450-off</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T18:07:02Z</news:publication_date>
+      <news:title>Deal: the Samsung Galaxy Z Fold8 is up to $450 off</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/deal-samsung-galaxy-z-fold-8-dec-4/gsmarena_001.jpg</image:loc>
+      <image:title>Deal: the Samsung Galaxy Z Fold8 is up to $450 off</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/apple039s-red-airpods-max-2-drop-36100-as-macbook-and-iphone-black-friday-deals-stick-around</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T16:33:39Z</news:publication_date>
+      <news:title>Apple&amp;#039;s (RED) AirPods Max 2 Drop &amp;#36;100 as MacBook and iPhone Black Friday Deals Stick Around</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/12/best-apple-deals-new-red.jpg</image:loc>
+      <image:title>Apple&amp;#039;s (RED) AirPods Max 2 Drop &amp;#36;100 as MacBook and iPhone Black Friday Deals Stick Around</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/amazon-just-beat-black-friday-m6-macbook-pro-drops-to-new-record-low</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T16:23:23Z</news:publication_date>
+      <news:title>Amazon Just Beat Black Friday: M6 MacBook Pro Drops to New Record Low</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/12/m6-macbook-pro-red.jpeg</image:loc>
+      <image:title>Amazon Just Beat Black Friday: M6 MacBook Pro Drops to New Record Low</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/apple-wallet-driver039s-licenses-coming-to-these-us-states</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T16:20:00Z</news:publication_date>
+      <news:title>Apple Wallet Driver&amp;#039;s Licenses Coming to These U.S. States</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2024/04/apple-wallet-drivers-license-feature-iPhone-15-pro.jpg</image:loc>
+      <image:title>Apple Wallet Driver&amp;#039;s Licenses Coming to These U.S. States</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/telepathic-instruments-co-founder-charl-laubscher-feels-gross-about-how-much-he-relies-on-google</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T16:00:00Z</news:publication_date>
+      <news:title>Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/hallmarks-playstation-ornament-is-a-great-console-replica-for-just-20</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T15:58:00Z</news:publication_date>
+      <news:title>Hallmark’s PlayStation ornament is a great console replica for just $20</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/psornament.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Hallmark’s PlayStation ornament is a great console replica for just $20</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/whatsapp-third-party-group-chats-announced-in-europe-by-meta</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T15:07:02Z</news:publication_date>
+      <news:title>WhatsApp third-party group chats announced in Europe by Meta</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/whatsapp-third-party-group-chats-europe/gsmarena_001.jpg</image:loc>
+      <image:title>WhatsApp third-party group chats announced in Europe by Meta</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/how-to-train-your-robot-with-odyssey-ceo-oliver-cameron</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T15:00:00Z</news:publication_date>
+      <news:title>How to train your robot, with Odyssey CEO Oliver Cameron</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>How to train your robot, with Odyssey CEO Oliver Cameron</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/top-stories-five-new-red-apple-products-iphone-rumors-and-more</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T14:00:12Z</news:publication_date>
+      <news:title>Top Stories: Five New (RED) Apple Products, iPhone Rumors, and More</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/12/top-stories-2026-12-05.jpg</image:loc>
+      <image:title>Top Stories: Five New (RED) Apple Products, iPhone Rumors, and More</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/a-great-new-app-for-saving-almost-anything</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T13:00:00Z</news:publication_date>
+      <news:title>A great new app for saving almost anything</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>A great new app for saving almost anything</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/solitaire-is-having-a-moment</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T13:00:00Z</news:publication_date>
+      <news:title>Solitaire is having a moment</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/solitaireish_Key-Art.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Solitaire is having a moment</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts</loc>
     <news:news>
       <news:publication>
@@ -930,141 +1155,6 @@
     <image:image>
       <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/tecno-future-lens-concepts-01.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
       <image:title>Tecno&amp;#8217;s new camera concepts could make future phones lighter, thinner, and more powerful</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/two-intact-royal-tombs-discovered-in-guatemalan-jungle</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T20:35:00Z</news:publication_date>
-      <news:title>Two intact royal tombs discovered in Guatemalan jungle</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/tombs1-1152x648-1796248048.jpg</image:loc>
-      <image:title>Two intact royal tombs discovered in Guatemalan jungle</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/openai-slapped-with-a-human-rights-complaint-over-its-climate-pollution</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T20:22:46Z</news:publication_date>
-      <news:title>OpenAI slapped with a human rights complaint over its climate pollution</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>OpenAI slapped with a human rights complaint over its climate pollution</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T20:22:32Z</news:publication_date>
-      <news:title>The Apollo 11 memorabilia hiding in Rocky for 50 years</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120326a-lg-1152x648.jpg</image:loc>
-      <image:title>The Apollo 11 memorabilia hiding in Rocky for 50 years</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/google-gives-googlebook-os-some-much-needed-attention-in-big-december-update</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T20:01:42Z</news:publication_date>
-      <news:title>Google gives Googlebook OS some much-needed attention in big December update</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/10/Googlebooks-8-1152x648.jpg</image:loc>
-      <image:title>Google gives Googlebook OS some much-needed attention in big December update</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T19:50:34Z</news:publication_date>
-      <news:title>Ukraine’s robot missions and Russian war casualties both reach record highs</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-1152x648.jpg</image:loc>
-      <image:title>Ukraine’s robot missions and Russian war casualties both reach record highs</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/googlebook-december-update-rolling-out-48-new-features-038-fixes-better-fingerprint-unlock</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T19:04:46Z</news:publication_date>
-      <news:title>Googlebook December update rolling out 48 new features &amp;#038; fixes: Better fingerprint unlock</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/11/Googlebook-logo-Close-up.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Googlebook December update rolling out 48 new features &amp;#038; fixes: Better fingerprint unlock</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/todays-android-app-deals-and-freebies-artika-elemental-dungeon-stop-santa-more</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:36:31Z</news:publication_date>
-      <news:title>Today’s Android app deals and freebies: Artika, Elemental Dungeon, Stop Santa, more</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-6a2b94.webp?w=1600</image:loc>
-      <image:title>Today’s Android app deals and freebies: Artika, Elemental Dungeon, Stop Santa, more</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/youtube-tv8217s-standard-plan-hits-90-starting-next-month-a-7-per-month-price-hike</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:45:00Z</news:publication_date>
-      <news:title>YouTube TV&amp;#8217;s standard plan hits $90 starting next month, a $7-per-month price hike</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2024/02/youtube-tv-logo-2.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>YouTube TV&amp;#8217;s standard plan hits $90 starting next month, a $7-per-month price hike</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/motorola-razr-flex-renders-leak-leaving-us-with-our-best-look-yet-at-the-wide-foldable</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:27:39Z</news:publication_date>
-      <news:title>Motorola Razr Flex renders leak, leaving us with our best look yet at the wide foldable</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Motorola-Razr-Flex-render-header.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1400</image:loc>
-      <image:title>Motorola Razr Flex renders leak, leaving us with our best look yet at the wide foldable</image:title>
     </image:image>
   </url>
 </urlset>
