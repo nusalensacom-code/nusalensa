@@ -3,6 +3,156 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/gemini-4-neon-pushes-usage-to-8216all-time-highs8217-sundar-pichai-says</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T01:00:00Z</news:publication_date>
+      <news:title>Gemini 4 Neon pushes usage to &amp;#8216;all time highs,&amp;#8217; Sundar Pichai says</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/11/gemini-4-neon-cover.webp?w=1600</image:loc>
+      <image:title>Gemini 4 Neon pushes usage to &amp;#8216;all time highs,&amp;#8217; Sundar Pichai says</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/chamberlain-is-giving-itself-a-permanent-license-to-your-data-and-may-use-it-to-train-ai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T23:32:35Z</news:publication_date>
+      <news:title>Chamberlain is giving itself a permanent license to your data and may use it to train AI</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Chamberlain is giving itself a permanent license to your data and may use it to train AI</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/tsmc-breaks-ground-on-fifth-arizona-chipmaking-plant</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T22:57:28Z</news:publication_date>
+      <news:title>TSMC breaks ground on fifth Arizona chipmaking plant</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>TSMC breaks ground on fifth Arizona chipmaking plant</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/drugs-arent-good-for-everyone</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T22:57:14Z</news:publication_date>
+      <news:title>Drugs aren’t good for everyone</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/gettyimages-2200924488.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Drugs aren’t good for everyone</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/android-18-preps-upgrades-for-pixel-lock-screen-shortcuts-notification-badges-not-live-yet-gallery</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T22:55:00Z</news:publication_date>
+      <news:title>Android 18 preps upgrades for Pixel lock screen shortcuts, notification badges, not live yet [Gallery]</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/android-18-notification-badge-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Android 18 preps upgrades for Pixel lock screen shortcuts, notification badges, not live yet [Gallery]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T22:52:03Z</news:publication_date>
+      <news:title>California to chatbot-weary customers: Starting in 2027, you can demand a human agent</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg</image:loc>
+      <image:title>California to chatbot-weary customers: Starting in 2027, you can demand a human agent</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/google-ai-ultra-users-cry-foul-over-40-cut-to-usage-limits</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T22:40:20Z</news:publication_date>
+      <news:title>Google AI Ultra users cry foul over 40% cut to usage limits</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/11/gemini-logo-november-2025-1-scaled.jpg</image:loc>
+      <image:title>Google AI Ultra users cry foul over 40% cut to usage limits</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/pixelated-128-an-exhaustive-look-at-google8217s-pixel-tag</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T22:30:00Z</news:publication_date>
+      <news:title>Pixelated 128: An exhaustive look at Google&amp;#8217;s Pixel Tag</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2024/03/Pixelated-cover.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Pixelated 128: An exhaustive look at Google&amp;#8217;s Pixel Tag</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T22:14:15Z</news:publication_date>
+      <news:title>Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/influencer-la-river-1152x648-1796422261.jpg</image:loc>
+      <image:title>Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/how-to-install-the-android-18-beta-on-google-pixel</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T21:50:00Z</news:publication_date>
+      <news:title>How to install the Android 18 Beta on Google Pixel</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/08/android-maze-figure.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>How to install the Android 18 Beta on Google Pixel</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/ex-nasa-contractor-admits-he-tried-to-sell-a-stolen-rover-wheel-on-facebook</loc>
     <news:news>
       <news:publication>
@@ -15,6 +165,36 @@
     <image:image>
       <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-viper-test-model-2.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
       <image:title>Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/google-health-514-update-rolling-out-with-search-function-8216today8217-updates</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T21:40:00Z</news:publication_date>
+      <news:title>Google Health 5.14 update rolling out with search function, &amp;#8216;Today&amp;#8217; updates</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/10/fitbit-edge-google-health-app.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Google Health 5.14 update rolling out with search function, &amp;#8216;Today&amp;#8217; updates</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/t-mobile-pixel-users-are-getting-their-november-and-december-updates-at-once</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T21:21:28Z</news:publication_date>
+      <news:title>T-Mobile Pixel users are getting their November and December updates at once</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/07/google-pixel-update-screen-android-16-scaled.jpg</image:loc>
+      <image:title>T-Mobile Pixel users are getting their November and December updates at once</image:title>
     </image:image>
   </url>
   <url>
@@ -63,6 +243,21 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/google-rolling-out-android-18-beta-1-for-pixel</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T20:00:02Z</news:publication_date>
+      <news:title>Google rolling out Android 18 Beta 1 for Pixel</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/08/Pixel-11-family-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Google rolling out Android 18 Beta 1 for Pixel</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/ars-live-how-to-make-sure-ai-benefits-society</loc>
     <news:news>
       <news:publication>
@@ -90,6 +285,21 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg</image:loc>
       <image:title>Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/fridays-best-android-app-deals-and-freebies-knight-bewitched-northgard-dont-starve-more</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T18:55:02Z</news:publication_date>
+      <news:title>Friday’s best Android app deals and freebies: Knight Bewitched, Northgard, Don’t Starve, more</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-d258e7.webp?w=1600</image:loc>
+      <image:title>Friday’s best Android app deals and freebies: Knight Bewitched, Northgard, Don’t Starve, more</image:title>
     </image:image>
   </url>
   <url>
@@ -165,6 +375,21 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/11/xylophone-1152x648.jpg</image:loc>
       <image:title>Research roundup: 6 cool science stories we almost missed</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/deals-galaxy-z-fold-8-from-1340-galaxy-tab-s12-free-50-inch-tv-pixel-buds-pro-2-up-to-100-off-more</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:54:05Z</news:publication_date>
+      <news:title>Deals: Galaxy Z Fold 8 from $1,340, Galaxy Tab S12 + FREE 50-inch TV, Pixel Buds Pro 2 up to $100 off, more</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/9to5Google-Dec-4.webp?w=1600</image:loc>
+      <image:title>Deals: Galaxy Z Fold 8 from $1,340, Galaxy Tab S12 + FREE 50-inch TV, Pixel Buds Pro 2 up to $100 off, more</image:title>
     </image:image>
   </url>
   <url>
@@ -675,66 +900,6 @@
     <image:image>
       <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Motorola-Razr-Flex-render-header.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1400</image:loc>
       <image:title>Motorola Razr Flex renders leak, leaving us with our best look yet at the wide foldable</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/nvidias-head-lawyer-just-made-jensen-huang-look-even-worse</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T02:27:25Z</news:publication_date>
-      <news:title>Nvidia’s head lawyer just made Jensen Huang look even worse</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307294439.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Nvidia’s head lawyer just made Jensen Huang look even worse</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/here039s-what-we-know-about-china039s-recent-test-of-a-space-weapon</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T00:54:35Z</news:publication_date>
-      <news:title>Here&amp;#039;s what we know about China&amp;#039;s recent test of a space weapon</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287-1152x648.jpg</image:loc>
-      <image:title>Here&amp;#039;s what we know about China&amp;#039;s recent test of a space weapon</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/gamestop-is-auctioning-off-the-game-informer-vault</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T23:27:44Z</news:publication_date>
-      <news:title>GameStop is auctioning off the ‘Game Informer Vault’</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/s-l1600-2.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>GameStop is auctioning off the ‘Game Informer Vault’</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/the-iphone-duo-might-have-more-hinge-issues</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T23:04:30Z</news:publication_date>
-      <news:title>The iPhone Duo might have more hinge issues</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268762_iPhone_Duo_AKrales_1191.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The iPhone Duo might have more hinge issues</image:title>
     </image:image>
   </url>
 </urlset>
