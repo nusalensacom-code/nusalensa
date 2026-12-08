@@ -3,6 +3,141 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/the-first-oneplus-phone-with-a-10000mah-battery-could-arrive-as-soon-as-this-month</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T10:07:42Z</news:publication_date>
+      <news:title>The first OnePlus phone with a 10,000mAh battery could arrive as soon as this month</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/04/OnePlus-Nord-6-box-contents.jpg</image:loc>
+      <image:title>The first OnePlus phone with a 10,000mAh battery could arrive as soon as this month</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/6-features-that-make-google-keep-far-more-than-just-a-basic-notepad</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T10:00:18Z</news:publication_date>
+      <news:title>6 features that make Google Keep far more than just a basic notepad</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/underrated-google-keep-features-4.jpg</image:loc>
+      <image:title>6 features that make Google Keep far more than just a basic notepad</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/chatgpt-didn8217t-want-to-address-users-by-name-but-openai-just-rolled-out-a-fix</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T09:53:47Z</news:publication_date>
+      <news:title>ChatGPT didn&amp;#8217;t want to address users by name, but OpenAI just rolled out a fix</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/05/Open-AI-ChatGPT-logo-on-phone-stock-photo-6.jpg</image:loc>
+      <image:title>ChatGPT didn&amp;#8217;t want to address users by name, but OpenAI just rolled out a fix</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/google-play-services-december-update-expands-sign-in-with-ease-feature-brings-offline-sidekick</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T09:32:55Z</news:publication_date>
+      <news:title>Google Play Services December update expands ‘sign-in with ease’ feature, brings offline Sidekick</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/10/IMG_0027-scaled.jpg</image:loc>
+      <image:title>Google Play Services December update expands ‘sign-in with ease’ feature, brings offline Sidekick</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/the-entire-galaxy-s27-series-just-got-listed-online-revealing-a-key-plus-downgrade</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T07:38:51Z</news:publication_date>
+      <news:title>The entire Galaxy S27 series just got listed online, revealing a key Plus downgrade</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/02/Samsung-Galaxy-S26-series-showing-backs.jpg</image:loc>
+      <image:title>The entire Galaxy S27 series just got listed online, revealing a key Plus downgrade</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/google-officially-sunsets-pixel-6-and-pixel-6-pro-following-final-updates</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T04:00:00Z</news:publication_date>
+      <news:title>Google officially sunsets Pixel 6 and Pixel 6 Pro following final updates</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2021/10/google_pixel_6_pro_5.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Google officially sunsets Pixel 6 and Pixel 6 Pro following final updates</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/nasa039s-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T02:25:21Z</news:publication_date>
+      <news:title>NASA&amp;#039;s Roman telescope opens its eyes to an infinitude of galactic wonders</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg</image:loc>
+      <image:title>NASA&amp;#039;s Roman telescope opens its eyes to an infinitude of galactic wonders</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T00:40:03Z</news:publication_date>
+      <news:title>Lego is beginning to ship 3D-printed parts, like this working clock gearbox</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/blt54cb90d1b34c7f80-11391_WEB_SEC05_NOBG_35c3c3.webp?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Lego is beginning to ship 3D-printed parts, like this working clock gearbox</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/tablets/whats-new-in-androids-december-2026-google-system-updates</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T23:58:54Z</news:publication_date>
+      <news:title>What’s new in Android’s December 2026 Google System Updates</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2025/01/google-play-services-2.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>What’s new in Android’s December 2026 Google System Updates</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/confirmed-acer-and-best-buys-1300-gaming-handheld-price-was-too-good-to-be-true</loc>
     <news:news>
       <news:publication>
@@ -45,6 +180,21 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-97702476-1152x648-1796680783.jpg</image:loc>
       <image:title>Recovered files expose years of bar exam tampering in Arkansas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/xreal-auras-included-travel-case-is-a-perfect-cherry-on-top-for-the-android-xr-glasses</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T22:13:24Z</news:publication_date>
+      <news:title>Xreal Aura’s included travel case is a perfect cherry on top for the Android XR glasses</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/xreal-aura-travel-case-01.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Xreal Aura’s included travel case is a perfect cherry on top for the Android XR glasses</image:title>
     </image:image>
   </url>
   <url>
@@ -153,6 +303,36 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/mondays-android-app-deals-and-freebies-rogue-gambit-three-kingdoms-world-conquest-more</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T19:57:15Z</news:publication_date>
+      <news:title>Monday’s Android app deals and freebies: Rogue Gambit, Three Kingdoms World Conquest, more</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-873bed.webp?w=1600</image:loc>
+      <image:title>Monday’s Android app deals and freebies: Rogue Gambit, Three Kingdoms World Conquest, more</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/google-voice-continues-to-build-out-rcs-support-in-latest-updates</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T19:36:00Z</news:publication_date>
+      <news:title>Google Voice continues to build out RCS support in latest updates</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/05/google-voice-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Google Voice continues to build out RCS support in latest updates</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/the-playstation-5-is-back-in-stock</loc>
     <news:news>
       <news:publication>
@@ -168,6 +348,21 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/samsung8217s-galaxy-watch-9-down-to-254-before-holidays-plus-extras</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T19:02:50Z</news:publication_date>
+      <news:title>Samsung&amp;#8217;s Galaxy Watch 9 down to $254 before holidays, plus extras</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/07/Galaxy-Watch-9-close-up-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Samsung&amp;#8217;s Galaxy Watch 9 down to $254 before holidays, plus extras</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz</loc>
     <news:news>
       <news:publication>
@@ -180,6 +375,36 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg</image:loc>
       <image:title>Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/8216old8217-galaxy-phones-are-a-better-deal-here8217s-what-you-should-buy-1</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:15:00Z</news:publication_date>
+      <news:title>&amp;#8216;Old&amp;#8217; Galaxy phones are a better deal; here&amp;#8217;s what you should buy</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2025/02/Galaxy-S23-and-S25-Ultra-cameras.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>&amp;#8216;Old&amp;#8217; Galaxy phones are a better deal; here&amp;#8217;s what you should buy</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/galaxy-s27-leak-suggests-a-softer-price-bump-for-ultra-leaving-base-models-untouched</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:13:49Z</news:publication_date>
+      <news:title>Galaxy S27 leak suggests a softer price bump for Ultra, leaving base models untouched</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?w=1600</image:loc>
+      <image:title>Galaxy S27 leak suggests a softer price bump for Ultra, leaving base models untouched</image:title>
     </image:image>
   </url>
   <url>
@@ -825,156 +1050,6 @@
     <image:image>
       <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/week-49-in-review/gsmarena_000.jpg</image:loc>
       <image:title>Instagram finally stops recommending AI slop, Samsung faces a sales ban in the US, Week 49 in review</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/i-have-a-dozen-pixel-11-series-cases-and-these-are-the-ones-i-ended-up-using</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T10:00:22Z</news:publication_date>
-      <news:title>I have a dozen Pixel 11 series cases, and these are the ones I ended up using</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/bellroy-pixel-2-scaled.jpg</image:loc>
-      <image:title>I have a dozen Pixel 11 series cases, and these are the ones I ended up using</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/deals-samsung-uk-offers-up-to-350-cashback-for-select-galaxy-devices</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T09:06:02Z</news:publication_date>
-      <news:title>Deals: Samsung UK offers up to £350 cashback for select Galaxy devices</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/weekly-deals-4/gsmarena_002.jpg</image:loc>
-      <image:title>Deals: Samsung UK offers up to £350 cashback for select Galaxy devices</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/heres-the-coloros-17-december-rollout-schedule-for-oppo-oneplus-and-realme</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T06:07:02Z</news:publication_date>
-      <news:title>Here&apos;s the ColorOS 17 December rollout schedule for Oppo, OnePlus, and Realme</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/coloros-17-december-rollout-schedule/gsmarena_000.jpg</image:loc>
-      <image:title>Here&apos;s the ColorOS 17 December rollout schedule for Oppo, OnePlus, and Realme</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/xiaomi-clip-unboxing-and-hands-on</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T03:07:02Z</news:publication_date>
-      <news:title>Xiaomi Clip unboxing and hands-on</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-clips-hands-on/gsmarena_000.jpg</image:loc>
-      <image:title>Xiaomi Clip unboxing and hands-on</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-antigravity-resets-gemini-quota-038-upgrades-remote-agents-now-has-5m-users</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T01:32:16Z</news:publication_date>
-      <news:title>Google Antigravity resets Gemini quota &amp;#038; upgrades remote agents, now has 5M users</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-winter-theme.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Google Antigravity resets Gemini quota &amp;#038; upgrades remote agents, now has 5M users</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/how-to-rename-a-bluetooth-device-on-your-iphone-ipad-and-mac</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T01:30:00Z</news:publication_date>
-      <news:title>How to rename a Bluetooth device on your iPhone, iPad and Mac</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/how-to-rename-a-bluetooth-device-on-your-iphone-ipad-and-mac/l-intro-1796223458.jpg</image:loc>
-      <image:title>How to rename a Bluetooth device on your iPhone, iPad and Mac</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/how-long-do-solar-batteries-usually-last</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T01:00:00Z</news:publication_date>
-      <news:title>How long do solar batteries usually last?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/how-long-do-solar-batteries-usually-last/l-intro-1796159520.jpg</image:loc>
-      <image:title>How long do solar batteries usually last?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/common-problems-with-fitbit-devices-and-how-to-fix-them</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T00:45:00Z</news:publication_date>
-      <news:title>Common problems with Fitbit devices and how to fix them</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/common-problems-with-fitbit-devices-and-how-to-fix-them/l-intro-1796163989.jpg</image:loc>
-      <image:title>Common problems with Fitbit devices and how to fix them</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/5-android-phones-that-outlast-the-iphone-18-pro-on-battery-life</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T00:30:00Z</news:publication_date>
-      <news:title>5 Android phones that outlast the iPhone 18 Pro on battery life</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/5-android-phones-that-outlast-the-iphone-18-pro-on-battery-life/l-intro-1796071126.jpg</image:loc>
-      <image:title>5 Android phones that outlast the iPhone 18 Pro on battery life</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/10-fun-tiny-gadgets-youve-probably-never-heard-of</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T00:15:00Z</news:publication_date>
-      <news:title>10 fun tiny gadgets you&apos;ve probably never heard of</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/10-fun-tiny-gadgets-youve-probably-never-heard-of/l-intro-1794844971.jpg</image:loc>
-      <image:title>10 fun tiny gadgets you&apos;ve probably never heard of</image:title>
     </image:image>
   </url>
 </urlset>
