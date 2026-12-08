@@ -3,6 +3,231 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/anthropic-blocks-claude-from-cybersecurity-research-that-could-crack-encryption</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T21:31:00Z</news:publication_date>
+      <news:title>Anthropic blocks Claude from cybersecurity research that could crack encryption</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Anthropic blocks Claude from cybersecurity research that could crack encryption</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/apples-robot-homeview-may-launch-next-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T21:25:51Z</news:publication_date>
+      <news:title>Apple’s robot HomeView may launch next year</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268864_Smart_home_photos_HMCRAE99.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Apple’s robot HomeView may launch next year</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/brand-new-ps5-games-can-ship-on-disc-in-2028</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T20:34:50Z</news:publication_date>
+      <news:title>Brand-new PS5 games can ship on disc in 2028</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25214654/DSCF6066_3.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Brand-new PS5 games can ship on disc in 2028</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T20:31:25Z</news:publication_date>
+      <news:title>With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/juice-pack-extreme-nav-image.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/us-government-loosens-block-on-wind-power-approvals</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T20:14:43Z</news:publication_date>
+      <news:title>US government loosens block on wind power approvals</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2204378076-1152x648.jpg</image:loc>
+      <image:title>US government loosens block on wind power approvals</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/trump-admin-can039t-block-utah-gambling-laws-us-judge-rules-in-kalshi-case</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T20:04:38Z</news:publication_date>
+      <news:title>Trump admin can&amp;#039;t block Utah gambling laws, US judge rules in Kalshi case</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/11/kalshi-baseball-1152x648-1794257974.jpg</image:loc>
+      <image:title>Trump admin can&amp;#039;t block Utah gambling laws, US judge rules in Kalshi case</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:53:50Z</news:publication_date>
+      <news:title>Amazon rolls out delivery robots again for deliveries to Texas customers</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg</image:loc>
+      <image:title>Amazon rolls out delivery robots again for deliveries to Texas customers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/microsoft-president-says-ai-models-converse-using-language-humans-don039t-understand</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:44:47Z</news:publication_date>
+      <news:title>Microsoft president says AI models converse using &quot;language&quot; humans don&amp;#039;t understand</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg</image:loc>
+      <image:title>Microsoft president says AI models converse using &quot;language&quot; humans don&amp;#039;t understand</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/doj-links-megaspeed-to-alleged-nvidia-chip-smuggling</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:40:46Z</news:publication_date>
+      <news:title>DOJ links Megaspeed to alleged Nvidia chip smuggling</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>DOJ links Megaspeed to alleged Nvidia chip smuggling</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/vampire-survivors-is-joining-netflixs-tv-games-lineup</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:23:46Z</news:publication_date>
+      <news:title>Vampire Survivors is joining Netflix’s TV games lineup</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24617780/ss_054159adc52856d066d48bda02866da524c43439.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,10.5,100,89.5</image:loc>
+      <image:title>Vampire Survivors is joining Netflix’s TV games lineup</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/new-york-times-sues-spacex-to-stop-grok-from-stealing-news-in-real-time</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:22:29Z</news:publication_date>
+      <news:title>New York Times sues SpaceX to stop Grok from stealing news in real time</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg</image:loc>
+      <image:title>New York Times sues SpaceX to stop Grok from stealing news in real time</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/a-data-center-trade-group-set-new-standards-for-companies</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:46:52Z</news:publication_date>
+      <news:title>A data center trade group set new standards for companies</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/STKS528_DATA_CENTERS2_B.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>A data center trade group set new standards for companies</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/microsoft-says-humanity-has-lost-control-of-ai-and-its-time-to-do-something-about-it</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:21:20Z</news:publication_date>
+      <news:title>Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/car-prices-to-tick-up-as-ai-data-centers-gobble-up-chips-needed-by-automakers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T17:53:05Z</news:publication_date>
+      <news:title>Car prices to tick up as AI data centers gobble up chips needed by automakers</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg</image:loc>
+      <image:title>Car prices to tick up as AI data centers gobble up chips needed by automakers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/a-tale-of-two-production-designs-ramayana-and-whalefall</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T17:42:47Z</news:publication_date>
+      <news:title>A tale of two production designs: Ramayana and Whalefall</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/11/designTOP-ALT-1152x648.jpg</image:loc>
+      <image:title>A tale of two production designs: Ramayana and Whalefall</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/the-first-oneplus-phone-with-a-10000mah-battery-could-arrive-as-soon-as-this-month</loc>
     <news:news>
       <news:publication>
@@ -795,261 +1020,6 @@
     <image:image>
       <image:loc>https://www.engadget.com/img/gallery/4-ways-to-make-your-old-ipad-feel-faster/l-intro-1796311098.jpg</image:loc>
       <image:title>4 ways to make your old iPad feel faster</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/deals-galaxy-z-fold8-on-sale-and-ipad-mini-2026-moto-and-google-foldables-discounted</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T21:39:02Z</news:publication_date>
-      <news:title>Deals: Galaxy Z Fold8 on sale and iPad mini (2026), Moto and Google foldables discounted</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/weekly-deals-4/gsmarena_001.jpg</image:loc>
-      <image:title>Deals: Galaxy Z Fold8 on sale and iPad mini (2026), Moto and Google foldables discounted</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/apple-could-build-an-app-store-for-ai-agents</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T19:11:59Z</news:publication_date>
-      <news:title>Apple could build an App Store for AI agents</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Apple could build an App Store for AI agents</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/6-old-tech-habits-you-can-finally-let-go-of</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T19:00:00Z</news:publication_date>
-      <news:title>6 old tech habits you can finally let go of</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/6-old-tech-habits-you-can-finally-let-go-of/l-intro-1796247240.jpg</image:loc>
-      <image:title>6 old tech habits you can finally let go of</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/how-to-cancel-your-siriusxm-account</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:45:00Z</news:publication_date>
-      <news:title>How to cancel your SiriusXM account</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/how-to-cancel-your-siriusxm-account/l-intro-1796245792.jpg</image:loc>
-      <image:title>How to cancel your SiriusXM account</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-uncredited-father-of-the-cd-has-died</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:25:27Z</news:publication_date>
-      <news:title>The uncredited father of the CD has died</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/DSCF1155-EDIT.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The uncredited father of the CD has died</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/vote-on-your-favorite-phone-of-2026-final-round</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:21:02Z</news:publication_date>
-      <news:title>Vote on your favorite phone of 2026: final round</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/weekly-poll-results-best-phones-of-2026-user-votes/gsmarena_000.jpg</image:loc>
-      <image:title>Vote on your favorite phone of 2026: final round</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/airpods-pro-3-back-in-stock-at-36149-all-time-low-price-plus-airpods-5-hit-3689</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T17:52:00Z</news:publication_date>
-      <news:title>AirPods Pro 3 Back in Stock at &amp;#36;149 All-Time Low Price, Plus AirPods 5 Hit &amp;#36;89</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2026/12/airpods-holiday.jpeg</image:loc>
-      <image:title>AirPods Pro 3 Back in Stock at &amp;#36;149 All-Time Low Price, Plus AirPods 5 Hit &amp;#36;89</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/apple-working-on-new-material-following-039finewoven039-and-039techwoven039</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T17:49:42Z</news:publication_date>
-      <news:title>Apple Working on New Material Following &amp;#039;FineWoven&amp;#039; and &amp;#039;TechWoven&amp;#039;</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2025/09/iphone-17-pro-max-techwoven.jpeg</image:loc>
-      <image:title>Apple Working on New Material Following &amp;#039;FineWoven&amp;#039; and &amp;#039;TechWoven&amp;#039;</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/prime-video-drops-vought-rising-trailer-at-ccxp-brazil</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T17:29:12Z</news:publication_date>
-      <news:title>Prime Video drops Vought Rising trailer at CCXP Brazil</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/vought4-1152x648-1796576342.jpg</image:loc>
-      <image:title>Prime Video drops Vought Rising trailer at CCXP Brazil</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/youtube-is-demonetizing-ai-music</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T16:21:15Z</news:publication_date>
-      <news:title>YouTube is demonetizing AI music</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>YouTube is demonetizing AI music</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/samsung-galaxy-a18-5g-to-launch-in-three-familiar-colors</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T15:16:03Z</news:publication_date>
-      <news:title>Samsung Galaxy A18 5G to launch in three familiar colors</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-a18-5g-colors/gsmarena_000.jpg</image:loc>
-      <image:title>Samsung Galaxy A18 5G to launch in three familiar colors</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/apple-watch-series-12-returns-to-black-friday-lows-at-36100-off</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T15:01:00Z</news:publication_date>
-      <news:title>Apple Watch Series 12 Returns to Black Friday Lows at &amp;#36;100 Off</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2026/12/apple-watch-series-12-red.jpeg</image:loc>
-      <image:title>Apple Watch Series 12 Returns to Black Friday Lows at &amp;#36;100 Off</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/gemini-4-neon-is-a-hit-as-the-ai-era-spawns-harrowing-potential-security-threats</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T14:00:00Z</news:publication_date>
-      <news:title>Gemini 4 Neon is a hit as the AI era spawns harrowing potential security threats</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2025/07/gemini-new-logo-3.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Gemini 4 Neon is a hit as the AI era spawns harrowing potential security threats</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/frameworks-laptop-12-is-still-flawed-but-its-more-fun-with-linux</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T14:00:00Z</news:publication_date>
-      <news:title>Framework’s Laptop 12 is still flawed but it’s more fun with Linux</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268894_Framework_Laptop_12_2026_Fedora_Linux_ADiBenedetto_0026.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Framework’s Laptop 12 is still flawed but it’s more fun with Linux</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/there-are-too-many-yearly-app-recaps</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T13:00:00Z</news:publication_date>
-      <news:title>There are too many yearly app recaps</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268890_The_Stepback-_Year_in_reviews_are_getting_out_of_control_CVirginia.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>There are too many yearly app recaps</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/steam039s-canceled-next-fest-leaves-indie-developers-scrambling-to-survive</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T12:15:42Z</news:publication_date>
-      <news:title>Steam&amp;#039;s canceled Next Fest leaves indie developers scrambling to survive</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg</image:loc>
-      <image:title>Steam&amp;#039;s canceled Next Fest leaves indie developers scrambling to survive</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/reviews/instagram-finally-stops-recommending-ai-slop-samsung-faces-a-sales-ban-in-the-us-week-49-in-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T12:09:02Z</news:publication_date>
-      <news:title>Instagram finally stops recommending AI slop, Samsung faces a sales ban in the US, Week 49 in review</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/week-49-in-review/gsmarena_000.jpg</image:loc>
-      <image:title>Instagram finally stops recommending AI slop, Samsung faces a sales ban in the US, Week 49 in review</image:title>
     </image:image>
   </url>
 </urlset>
