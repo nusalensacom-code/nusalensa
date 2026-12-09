@@ -3,6 +3,231 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/microsoft-finally-addresses-years-of-complaints-about-windows-search</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T22:18:23Z</news:publication_date>
+      <news:title>Microsoft finally addresses years of complaints about Windows Search</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Windows_11_Search_update_blank-914x648.png</image:loc>
+      <image:title>Microsoft finally addresses years of complaints about Windows Search</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/dune-part-three-ends-the-trilogy-in-breathtaking-form</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T22:00:00Z</news:publication_date>
+      <news:title>Dune: Part Three ends the trilogy in breathtaking form</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rev-1-DUN3-FP-0447_High_Res_JPEG.jpeg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Dune: Part Three ends the trilogy in breathtaking form</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/us-babies-may-need-extra-measles-shot-as-virus-runs-wild-pediatricians-say</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T21:49:28Z</news:publication_date>
+      <news:title>US babies may need extra measles shot as virus runs wild, pediatricians say</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1201217212-1152x648.jpg</image:loc>
+      <image:title>US babies may need extra measles shot as virus runs wild, pediatricians say</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T21:29:30Z</news:publication_date>
+      <news:title>Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/spaceballs6-1152x648.jpg</image:loc>
+      <image:title>Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T21:15:28Z</news:publication_date>
+      <news:title>Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg</image:loc>
+      <image:title>Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/just-how-shady-is-trumps-nvidia-stock</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T21:00:00Z</news:publication_date>
+      <news:title>Just how shady is Trump’s Nvidia stock?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK466_ELECTION_2024_CVirginia_F.webp?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Just how shady is Trump’s Nvidia stock?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/google-will-spin-up-quantum-computer-at-mit-in-2028</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T20:36:12Z</news:publication_date>
+      <news:title>Google will spin up quantum computer at MIT in 2028</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Google-MIT-quantum-computer-1152x648.png</image:loc>
+      <image:title>Google will spin up quantum computer at MIT in 2028</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/supreme-court039s-9-0-ruling-against-paramount-helps-users-fight-privacy-violations</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T20:25:04Z</news:publication_date>
+      <news:title>Supreme Court&amp;#039;s 9-0 ruling against Paramount helps users fight privacy violations</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/paramount-water-tower-1152x648-1796846912.jpg</image:loc>
+      <image:title>Supreme Court&amp;#039;s 9-0 ruling against Paramount helps users fight privacy violations</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/here-are-the-shipping-deadlines-to-send-your-holiday-gifts-on-time</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T20:00:00Z</news:publication_date>
+      <news:title>Here are the shipping deadlines to send your holiday gifts on time</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2023/12/Amazon-Rivian.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Here are the shipping deadlines to send your holiday gifts on time</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T19:50:20Z</news:publication_date>
+      <news:title>The catastrophic New Glenn failure appears to have transformed Blue Origin</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/0c66dd11-7311-4fe6-a5cb-e8162e45c945-1152x648.jpeg</image:loc>
+      <image:title>The catastrophic New Glenn failure appears to have transformed Blue Origin</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/youtube-now-shows-different-thumbnails-to-different-people</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T19:47:51Z</news:publication_date>
+      <news:title>YouTube now shows different thumbnails to different people</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23986639/acastro_STK092_03.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>YouTube now shows different thumbnails to different people</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/ankers-140w-charger-can-power-four-gadgets-at-once-and-its-down-to-60</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T19:30:00Z</news:publication_date>
+      <news:title>Anker’s 140W charger can power four gadgets at once, and it’s down to $60</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/anker140wcharger.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Anker’s 140W charger can power four gadgets at once, and it’s down to $60</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T19:24:38Z</news:publication_date>
+      <news:title>Backblaze customer found a tracking pixel that sent user file names to LinkedIn</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2213358269-1024x648.jpg</image:loc>
+      <image:title>Backblaze customer found a tracking pixel that sent user file names to LinkedIn</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/steelseries-lightweight-gaming-headset-is-on-sale-for-under-70-for-the-first-time</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:31:46Z</news:publication_date>
+      <news:title>SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/steelseries-arctis-nova-3-roundup.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/matthew-princes-security-warning-has-turned-x-into-crypto-vs-cloudflare</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:20:18Z</news:publication_date>
+      <news:title>Matthew Prince’s security warning has turned X into crypto vs. Cloudflare</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK428_CRYPTO_D.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Matthew Prince’s security warning has turned X into crypto vs. Cloudflare</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/google-nest-doorbells-are-going-offline-due-to-8216extreme-temperatures8217-in-mild-weather</loc>
     <news:news>
       <news:publication>
@@ -630,396 +855,6 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-97702476-1152x648-1796680783.jpg</image:loc>
       <image:title>Recovered files expose years of bar exam tampering in Arkansas</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/xreal-auras-included-travel-case-is-a-perfect-cherry-on-top-for-the-android-xr-glasses</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T22:13:24Z</news:publication_date>
-      <news:title>Xreal Aura’s included travel case is a perfect cherry on top for the Android XR glasses</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/xreal-aura-travel-case-01.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Xreal Aura’s included travel case is a perfect cherry on top for the Android XR glasses</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T22:07:54Z</news:publication_date>
-      <news:title>New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682-1024x648.jpg</image:loc>
-      <image:title>New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-verges-2026-fitness-and-wellness-gift-guide</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T22:04:32Z</news:publication_date>
-      <news:title>The Verge’s 2026 fitness and wellness gift guide</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_FITNESS.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The Verge’s 2026 fitness and wellness gift guide</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T21:41:12Z</news:publication_date>
-      <news:title>California orders wireless carriers to publish accurate signal strength maps</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/cellular-tower-1152x648-1796672423.jpg</image:loc>
-      <image:title>California orders wireless carriers to publish accurate signal strength maps</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-verges-favorite-holiday-gifts-that-cost-50-or-less</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T21:27:55Z</news:publication_date>
-      <news:title>The Verge’s favorite holiday gifts that cost $50 or less</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_UNDER-50.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The Verge’s favorite holiday gifts that cost $50 or less</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/the-fitbit-edge-will-now-automatically-turn-off-its-screen-when-youre-asleep</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T21:06:34Z</news:publication_date>
-      <news:title>The Fitbit Edge will now automatically turn off its screen when you’re asleep</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268783_Fitbit_edge_AKrales_0052.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The Fitbit Edge will now automatically turn off its screen when you’re asleep</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/amazons-echo-time-is-back-down-to-its-black-friday-price</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T20:22:14Z</news:publication_date>
-      <news:title>Amazon’s Echo Time is back down to its Black Friday price</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268832_Amazon_Echo_Time_JTuohy_0016.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Amazon’s Echo Time is back down to its Black Friday price</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/kindle-books-are-getting-author-commentaries</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T19:58:19Z</news:publication_date>
-      <news:title>Kindle books are getting author commentaries</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle-author-notes-jp-amazon-news-261130.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Kindle books are getting author commentaries</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/mondays-android-app-deals-and-freebies-rogue-gambit-three-kingdoms-world-conquest-more</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T19:57:15Z</news:publication_date>
-      <news:title>Monday’s Android app deals and freebies: Rogue Gambit, Three Kingdoms World Conquest, more</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-873bed.webp?w=1600</image:loc>
-      <image:title>Monday’s Android app deals and freebies: Rogue Gambit, Three Kingdoms World Conquest, more</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-voice-continues-to-build-out-rcs-support-in-latest-updates</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T19:36:00Z</news:publication_date>
-      <news:title>Google Voice continues to build out RCS support in latest updates</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/05/google-voice-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Google Voice continues to build out RCS support in latest updates</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-playstation-5-is-back-in-stock</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T19:04:46Z</news:publication_date>
-      <news:title>The PlayStation 5 is back in stock</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/247361_PS5_Pro_VPavic_182.jpg.webp?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The PlayStation 5 is back in stock</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/samsung8217s-galaxy-watch-9-down-to-254-before-holidays-plus-extras</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T19:02:50Z</news:publication_date>
-      <news:title>Samsung&amp;#8217;s Galaxy Watch 9 down to $254 before holidays, plus extras</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/07/Galaxy-Watch-9-close-up-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Samsung&amp;#8217;s Galaxy Watch 9 down to $254 before holidays, plus extras</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T19:02:43Z</news:publication_date>
-      <news:title>Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg</image:loc>
-      <image:title>Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/8216old8217-galaxy-phones-are-a-better-deal-here8217s-what-you-should-buy-1</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:15:00Z</news:publication_date>
-      <news:title>&amp;#8216;Old&amp;#8217; Galaxy phones are a better deal; here&amp;#8217;s what you should buy</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2025/02/Galaxy-S23-and-S25-Ultra-cameras.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>&amp;#8216;Old&amp;#8217; Galaxy phones are a better deal; here&amp;#8217;s what you should buy</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/galaxy-s27-leak-suggests-a-softer-price-bump-for-ultra-leaving-base-models-untouched</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:13:49Z</news:publication_date>
-      <news:title>Galaxy S27 leak suggests a softer price bump for Ultra, leaving base models untouched</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?w=1600</image:loc>
-      <image:title>Galaxy S27 leak suggests a softer price bump for Ultra, leaving base models untouched</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/paradox-admits-to-ai-assisted-writing-after-crusader-kings-3-fans-get-suspicious</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T17:52:54Z</news:publication_date>
-      <news:title>Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg</image:loc>
-      <image:title>Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/f1-in-abu-dhabi-now-no-one-has-to-drive-these-cars-again</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T17:17:43Z</news:publication_date>
-      <news:title>F1 in Abu Dhabi: Now no one has to drive these cars again</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308393305-1152x648.jpg</image:loc>
-      <image:title>F1 in Abu Dhabi: Now no one has to drive these cars again</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T15:15:45Z</news:publication_date>
-      <news:title>2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/LM26-452_GravityEPKMY27_MountainTerrace_851A4035_GTS_EXT-1152x648.jpg</image:loc>
-      <image:title>2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/readers-are-split-on-starlink-mobile-and-elon-musk-is-part-of-the-problem</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T09:07:15Z</news:publication_date>
-      <news:title>Readers are split on Starlink Mobile, and Elon Musk is part of the problem</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/06/android-17-satellite-quick-settings-toggle-scaled.jpg</image:loc>
-      <image:title>Readers are split on Starlink Mobile, and Elon Musk is part of the problem</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/heres-your-first-look-at-the-upcoming-vivo-s70-lineup</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T09:05:02Z</news:publication_date>
-      <news:title>Here&apos;s your first look at the upcoming vivo S70 lineup</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/vivo-s70-flagship-edition-design/gsmarena_00.jpg</image:loc>
-      <image:title>Here&apos;s your first look at the upcoming vivo S70 lineup</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T09:00:02Z</news:publication_date>
-      <news:title>Beyond the Spider-Verse’s first trailer asks what makes Miles a hero</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/spider-man-beyond-the-spider-verse.jpeg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Beyond the Spider-Verse’s first trailer asks what makes Miles a hero</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/lg-halts-global-battery-production-after-cyberattack-suspects-a-wider-breach</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:42:58Z</news:publication_date>
-      <news:title>LG halts global battery production after cyberattack, suspects a wider breach</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/01/LG-logo-sign-2-CES-2025.jpg</image:loc>
-      <image:title>LG halts global battery production after cyberattack, suspects a wider breach</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/from-oneplus-11-to-oneplus-12r-oneplus-reveals-coloros-17-rollout-for-december</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:19:30Z</news:publication_date>
-      <news:title>From OnePlus 11 to OnePlus 12R: OnePlus reveals ColorOS 17 rollout for December</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2024/02/OnePlus-12R-7.jpg</image:loc>
-      <image:title>From OnePlus 11 to OnePlus 12R: OnePlus reveals ColorOS 17 rollout for December</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-voice-rcs-upgrade-takes-shape-as-google-tests-typing-indicators-read-receipts-and-more</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:11:58Z</news:publication_date>
-      <news:title>Google Voice RCS upgrade takes shape as Google tests typing indicators, read receipts, and more</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2022/04/Google-Voice-stock-photo-2.jpg</image:loc>
-      <image:title>Google Voice RCS upgrade takes shape as Google tests typing indicators, read receipts, and more</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/galaxy-s27-series-price-leak-suggests-good-news-for-base-and-plus-bad-news-for-pro-and-ultra</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:05:24Z</news:publication_date>
-      <news:title>Galaxy S27 series price leak suggests good news for base and Plus, bad news for Pro and Ultra</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/03/samsung-galaxy-s26-base-and-s26-plus-review-2-scaled.jpg</image:loc>
-      <image:title>Galaxy S27 series price leak suggests good news for base and Plus, bad news for Pro and Ultra</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/grapheneos-delays-stable-android-17-qpr2-rollout-over-bootloop-bug</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T07:14:29Z</news:publication_date>
-      <news:title>GrapheneOS delays stable Android 17 QPR2 rollout over bootloop bug</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/10/pixel-11-pro-back-hand-scaled.jpg</image:loc>
-      <image:title>GrapheneOS delays stable Android 17 QPR2 rollout over bootloop bug</image:title>
     </image:image>
   </url>
 </urlset>
