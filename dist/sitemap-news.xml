@@ -3,6 +3,231 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/technology/vmware-now-requires-entitlement-verified-logins-to-access-support-articles</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T21:21:37Z</news:publication_date>
+      <news:title>VMware now requires “entitlement-verified logins” to access support articles</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg</image:loc>
+      <image:title>VMware now requires “entitlement-verified logins” to access support articles</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/matic-is-making-a-robot-with-arms</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T20:46:00Z</news:publication_date>
+      <news:title>Matic is making a robot with arms</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Matic is making a robot with arms</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T20:07:30Z</news:publication_date>
+      <news:title>Voyager 1 stopped communicating, so NASA tried turning it off and on again</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069-1152x648.jpg</image:loc>
+      <image:title>Voyager 1 stopped communicating, so NASA tried turning it off and on again</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/resident-evil-requiem-is-half-off-for-the-first-time-for-a-few-more-hours</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T20:00:00Z</news:publication_date>
+      <news:title>Resident Evil Requiem is half off for the first time for a few more hours</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/RE9_SS_02.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Resident Evil Requiem is half off for the first time for a few more hours</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/harley-davidson8217s-electric-motorcycle-spin-off-livewire-filed-for-bankruptcy</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T19:55:45Z</news:publication_date>
+      <news:title>Harley-Davidson&amp;#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/13411783/50056_115th_BC2_181485.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Harley-Davidson&amp;#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T19:49:32Z</news:publication_date>
+      <news:title>CDC finally reports all measles deaths after RFK Jr. deleted some from data</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/04/GettyImages-2271874300-1152x648.jpg</image:loc>
+      <image:title>CDC finally reports all measles deaths after RFK Jr. deleted some from data</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/noise-complaints-soar-as-delivery-drones-reach-more-us-cities-faa-data-shows</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T19:25:36Z</news:publication_date>
+      <news:title>Noise complaints soar as delivery drones reach more US cities, FAA data shows</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Prime-Air-MK30-drone-dropping-package-1152x648.jpg</image:loc>
+      <image:title>Noise complaints soar as delivery drones reach more US cities, FAA data shows</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/amazons-newest-kindles-just-received-their-first-big-discount</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T19:05:53Z</news:publication_date>
+      <news:title>Amazon’s newest Kindles just received their first big discount</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0094.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Amazon’s newest Kindles just received their first big discount</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T19:05:47Z</news:publication_date>
+      <news:title>Trump FCC repeal of TV ownership cap to take effect as court denies stay request</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/02/brendan-carr-fcc-crest-1152x648-1771622570.jpg</image:loc>
+      <image:title>Trump FCC repeal of TV ownership cap to take effect as court denies stay request</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/openai-says-gpt-63-astra-now-natively-understands-video-and-audio</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T19:00:00Z</news:publication_date>
+      <news:title>OpenAI says GPT-6.3 Astra now natively understands video and audio</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>OpenAI says GPT-6.3 Astra now natively understands video and audio</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:41:06Z</news:publication_date>
+      <news:title>myQ revises terms of service after seeking “irrevocable” rights to users’ footage</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/smart-cam-outdoor.png</image:loc>
+      <image:title>myQ revises terms of service after seeking “irrevocable” rights to users’ footage</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/why-i-didnt-miss-carplay-while-driving-the-rivian-r2</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:13:47Z</news:publication_date>
+      <news:title>Why I didn’t miss CarPlay while driving the Rivian R2</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/2027-Rivian-R2-23-of-30-1152x648-1797007525.jpg</image:loc>
+      <image:title>Why I didn’t miss CarPlay while driving the Rivian R2</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/this-is-microsofts-new-windows-11-wallpaper</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:10:38Z</news:publication_date>
+      <news:title>This is Microsoft’s new Windows 11 wallpaper</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/windows11prowallpaper.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>This is Microsoft’s new Windows 11 wallpaper</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/logitechs-harmony-remotes-are-unresponsive-or-slow-due-to-an-ongoing-server-issue</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:09:24Z</news:publication_date>
+      <news:title>Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/4119046/logitech-harmony-elite-9741.0.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/want-to-avoid-mosquito-bites-skip-the-beer-and-sleep-alone</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:25:10Z</news:publication_date>
+      <news:title>Want to avoid mosquito bites? Skip the beer and sleep alone.</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/mosquito1-1152x648-1796664032.jpg</image:loc>
+      <image:title>Want to avoid mosquito bites? Skip the beer and sleep alone.</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards</loc>
     <news:news>
       <news:publication>
@@ -435,306 +660,6 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1201217212-1152x648.jpg</image:loc>
       <image:title>US babies may need extra measles shot as virus runs wild, pediatricians say</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T21:29:30Z</news:publication_date>
-      <news:title>Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/spaceballs6-1152x648.jpg</image:loc>
-      <image:title>Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T21:15:28Z</news:publication_date>
-      <news:title>Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg</image:loc>
-      <image:title>Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-wants-your-feedback-on-android-scam-detection-in-messages-phone-app</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T21:10:37Z</news:publication_date>
-      <news:title>Google wants your feedback on Android Scam Detection in Messages, Phone app</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Android-Scam-Detection-Feedback.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Google wants your feedback on Android Scam Detection in Messages, Phone app</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/just-how-shady-is-trumps-nvidia-stock</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T21:00:00Z</news:publication_date>
-      <news:title>Just how shady is Trump’s Nvidia stock?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK466_ELECTION_2024_CVirginia_F.webp?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Just how shady is Trump’s Nvidia stock?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/google-will-spin-up-quantum-computer-at-mit-in-2028</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T20:36:12Z</news:publication_date>
-      <news:title>Google will spin up quantum computer at MIT in 2028</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Google-MIT-quantum-computer-1152x648.png</image:loc>
-      <image:title>Google will spin up quantum computer at MIT in 2028</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/supreme-court039s-9-0-ruling-against-paramount-helps-users-fight-privacy-violations</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T20:25:04Z</news:publication_date>
-      <news:title>Supreme Court&amp;#039;s 9-0 ruling against Paramount helps users fight privacy violations</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/paramount-water-tower-1152x648-1796846912.jpg</image:loc>
-      <image:title>Supreme Court&amp;#039;s 9-0 ruling against Paramount helps users fight privacy violations</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/new-google-home-update-fixes-live-video-unavailable-errors-lets-gemini-remember-your-dogs-name</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T20:05:00Z</news:publication_date>
-      <news:title>New Google Home update fixes ‘Live video unavailable’ errors, lets Gemini remember your dog’s name</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2025/10/nest-cam-usb-c-adapter-4.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>New Google Home update fixes ‘Live video unavailable’ errors, lets Gemini remember your dog’s name</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/here-are-the-shipping-deadlines-to-send-your-holiday-gifts-on-time</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T20:00:00Z</news:publication_date>
-      <news:title>Here are the shipping deadlines to send your holiday gifts on time</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2023/12/Amazon-Rivian.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Here are the shipping deadlines to send your holiday gifts on time</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/mid-week-android-app-deals-and-freebies-ticket-to-ride-earthlings-beware-lanternfall-more</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T19:53:47Z</news:publication_date>
-      <news:title>Mid-week Android app deals and freebies: Ticket to Ride, Earthlings Beware, Lanternfall, more</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-1a2298.webp?w=1600</image:loc>
-      <image:title>Mid-week Android app deals and freebies: Ticket to Ride, Earthlings Beware, Lanternfall, more</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T19:50:20Z</news:publication_date>
-      <news:title>The catastrophic New Glenn failure appears to have transformed Blue Origin</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/0c66dd11-7311-4fe6-a5cb-e8162e45c945-1152x648.jpeg</image:loc>
-      <image:title>The catastrophic New Glenn failure appears to have transformed Blue Origin</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/youtube-now-shows-different-thumbnails-to-different-people</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T19:47:51Z</news:publication_date>
-      <news:title>YouTube now shows different thumbnails to different people</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23986639/acastro_STK092_03.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>YouTube now shows different thumbnails to different people</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/nothing-phone-3-is-the-latest-android-phone-to-get-airdrop-support</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T19:35:00Z</news:publication_date>
-      <news:title>Nothing Phone (3) is the latest Android phone to get AirDrop support</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2025/07/nothing-phone-3-1-23.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Nothing Phone (3) is the latest Android phone to get AirDrop support</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/ankers-140w-charger-can-power-four-gadgets-at-once-and-its-down-to-60</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T19:30:00Z</news:publication_date>
-      <news:title>Anker’s 140W charger can power four gadgets at once, and it’s down to $60</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/anker140wcharger.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Anker’s 140W charger can power four gadgets at once, and it’s down to $60</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T19:24:38Z</news:publication_date>
-      <news:title>Backblaze customer found a tracking pixel that sent user file names to LinkedIn</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2213358269-1024x648.jpg</image:loc>
-      <image:title>Backblaze customer found a tracking pixel that sent user file names to LinkedIn</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/steelseries-lightweight-gaming-headset-is-on-sale-for-under-70-for-the-first-time</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T18:31:46Z</news:publication_date>
-      <news:title>SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/steelseries-arctis-nova-3-roundup.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/matthew-princes-security-warning-has-turned-x-into-crypto-vs-cloudflare</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T18:20:18Z</news:publication_date>
-      <news:title>Matthew Prince’s security warning has turned X into crypto vs. Cloudflare</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK428_CRYPTO_D.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Matthew Prince’s security warning has turned X into crypto vs. Cloudflare</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-nest-doorbells-are-going-offline-due-to-8216extreme-temperatures8217-in-mild-weather</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T06:24:47Z</news:publication_date>
-      <news:title>Google Nest Doorbells are going offline due to &amp;#8216;extreme temperatures&amp;#8217; in mild weather</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2021/08/Google-Nest-Doorbell-Review-Hero-scaled.jpg</image:loc>
-      <image:title>Google Nest Doorbells are going offline due to &amp;#8216;extreme temperatures&amp;#8217; in mild weather</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/lenovos-wild-rotating-screen-laptop-may-be-going-from-concept-to-store-shelves</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T06:16:38Z</news:publication_date>
-      <news:title>Lenovo’s wild rotating-screen laptop may be going from concept to store shelves</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/09/Lenovo-ThinkBook-VertiFlex-Concept-in-portrait-mode-on-stand.jpg</image:loc>
-      <image:title>Lenovo’s wild rotating-screen laptop may be going from concept to store shelves</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/a-new-galaxy-s26-variant-is-here-but-only-for-the-military</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T06:03:45Z</news:publication_date>
-      <news:title>A new Galaxy S26 variant is here, but only for the military</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/Samsung-Galaxy-S26-Defence-Edition-2-scaled-1.jpg</image:loc>
-      <image:title>A new Galaxy S26 variant is here, but only for the military</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/heres-a-good-look-at-the-moto-g-power-2027-and-its-updated-camera-island</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T05:53:31Z</news:publication_date>
-      <news:title>Here’s a good look at the Moto G Power 2027 and its updated camera island</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/06/Moto-G-Power-2026-blue-scaled.jpg</image:loc>
-      <image:title>Here’s a good look at the Moto G Power 2027 and its updated camera island</image:title>
     </image:image>
   </url>
 </urlset>
