@@ -3,6 +3,111 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/technology/astronaut-others039-letters-to-arthur-c-clarke-need-your-help-digitizing</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:00:57Z</news:publication_date>
+      <news:title>Astronaut, others&amp;#039; letters to Arthur C. Clarke need your help digitizing</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120926a-lg-1152x648.jpg</image:loc>
+      <image:title>Astronaut, others&amp;#039; letters to Arthur C. Clarke need your help digitizing</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/i-tested-three-of-the-best-flagship-phone-batteries-and-i8217d-pick-the-pixel-11-pro-xl</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:00:23Z</news:publication_date>
+      <news:title>I tested three of the best flagship phone batteries, and I&amp;#8217;d pick the Pixel 11 Pro XL</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/iPhone-battery-icon.jpg</image:loc>
+      <image:title>I tested three of the best flagship phone batteries, and I&amp;#8217;d pick the Pixel 11 Pro XL</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/googles-synthid-detector-is-checking-for-c2pa-metadata-now</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T23:13:05Z</news:publication_date>
+      <news:title>Google’s SynthID Detector is checking for C2PA metadata now</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Google’s SynthID Detector is checking for C2PA metadata now</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/as-medical-bills-crush-americans-healthcare-ceos-take-home-43b-report</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T22:44:19Z</news:publication_date>
+      <news:title>As medical bills crush Americans, healthcare CEOs take home $4.3B: Report</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2018/09/GettyImages-148302547-1152x648.jpg</image:loc>
+      <image:title>As medical bills crush Americans, healthcare CEOs take home $4.3B: Report</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/discord-is-ditching-electron-for-a-new-rust-based-client</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T22:24:07Z</news:publication_date>
+      <news:title>Discord is ditching Electron for a new Rust-based client</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png</image:loc>
+      <image:title>Discord is ditching Electron for a new Rust-based client</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/ars-is-looking-to-hire-a-senior-ai-reporterapply-if-that039s-you</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T21:44:27Z</news:publication_date>
+      <news:title>Ars is looking to hire a senior AI reporter—apply if that&amp;#039;s you!</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2024/11/ars-subscriber-typewriter-1152x648.jpg</image:loc>
+      <image:title>Ars is looking to hire a senior AI reporter—apply if that&amp;#039;s you!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/the-best-microsd-express-card-for-the-switch-2-is-the-cheapest-one-you-can-find</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T21:30:00Z</news:publication_date>
+      <news:title>The best microSD Express card for the Switch 2 is the cheapest one you can find</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/microsdexpress.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>The best microSD Express card for the Switch 2 is the cheapest one you can find</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/vmware-now-requires-entitlement-verified-logins-to-access-support-articles</loc>
     <news:news>
       <news:publication>
@@ -30,6 +135,21 @@
     <image:image>
       <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
       <image:title>Matic is making a robot with arms</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T20:29:26Z</news:publication_date>
+      <news:title>Rokid Color glasses channel the best Meta Ray-Ban Display and Even Realities G2 ideas</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Rokid Color glasses channel the best Meta Ray-Ban Display and Even Realities G2 ideas</image:title>
     </image:image>
   </url>
   <url>
@@ -90,6 +210,21 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/04/GettyImages-2271874300-1152x648.jpg</image:loc>
       <image:title>CDC finally reports all measles deaths after RFK Jr. deleted some from data</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/magsafe-accessories-are-too-easy-to-detach-but-this-quad-lock-power-bank-seems-to-fix-that</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T19:38:54Z</news:publication_date>
+      <news:title>MagSafe accessories are too easy to detach, but this Quad Lock power bank seems to fix that</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/quad-lock-powerbank-02.jpg?quality=82&amp;#038;strip=all&amp;#038;w=873</image:loc>
+      <image:title>MagSafe accessories are too easy to detach, but this Quad Lock power bank seems to fix that</image:title>
     </image:image>
   </url>
   <url>
@@ -183,6 +318,21 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:13:00Z</news:publication_date>
+      <news:title>The iPhone Duo may have fixed foldable cases, and I hope Android phones take note</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/google-pixel-11-pro-fold-with-dbrand-case-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>The iPhone Duo may have fixed foldable cases, and I hope Android phones take note</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/this-is-microsofts-new-windows-11-wallpaper</loc>
     <news:news>
       <news:publication>
@@ -210,6 +360,81 @@
     <image:image>
       <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/4119046/logitech-harmony-elite-9741.0.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
       <image:title>Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/youtube-music-now-playing-redesign-adds-split-view-for-lyrics-on-android</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:05:43Z</news:publication_date>
+      <news:title>YouTube Music Now Playing redesign adds split view for Lyrics on Android</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-11-Pro-Youtube-Music.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>YouTube Music Now Playing redesign adds split view for Lyrics on Android</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/google-says-you-need-these-updates-to-use-android-auto-redesign-no-widgets-yet</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:00:00Z</news:publication_date>
+      <news:title>Google says you need these updates to use Android Auto redesign, no widgets yet</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/android-auto-redesign-beta-release.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Google says you need these updates to use Android Auto redesign, no widgets yet</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/google-rolling-out-android-17-qpr3-beta-51-for-pixel-u</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:31:00Z</news:publication_date>
+      <news:title>Google rolling out Android 17 QPR3 Beta 5.1 for Pixel [U]</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/06/Android-17-launch-logo-5.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Google rolling out Android 17 QPR3 Beta 5.1 for Pixel [U]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/motorola8217s-next-earbuds-will-have-tiny-cameras-leak-says</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:59:34Z</news:publication_date>
+      <news:title>Motorola&amp;#8217;s next earbuds will have tiny cameras, leak says</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/moto-buds-loop-camera-leak2.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1400</image:loc>
+      <image:title>Motorola&amp;#8217;s next earbuds will have tiny cameras, leak says</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/deals-google-home-speaker-80-galaxy-z-fold-8-up-to-610-off-asus-googlebook-400-off-nothing-more</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:43:49Z</news:publication_date>
+      <news:title>Deals: Google Home Speaker $80, Galaxy Z Fold 8 up to $610 off, ASUS Googlebook $400 off, Nothing, more</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/9to5Google-Dec-11.webp?w=1600</image:loc>
+      <image:title>Deals: Google Home Speaker $80, Galaxy Z Fold 8 up to $610 off, ASUS Googlebook $400 off, Nothing, more</image:title>
     </image:image>
   </url>
   <url>
@@ -450,216 +675,6 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/2027-Rivian-R2-6-of-30-1152x648.jpg</image:loc>
       <image:title>The 2027 Rivian R2 more than lives up to the hype</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/the-fcc-is-preparing-for-6g-with-the-help-from-at038t-verizon-and-t-mobile</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T10:41:22Z</news:publication_date>
-      <news:title>The FCC is preparing for 6G with the help from AT&amp;#038;T, Verizon, and T-Mobile</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/10/Pixel-phone-in-hand-showing-mobile-network-settings-1-scaled.jpg</image:loc>
-      <image:title>The FCC is preparing for 6G with the help from AT&amp;#038;T, Verizon, and T-Mobile</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/claudes-new-explore-page-lets-you-find-artifacts-others-have-built</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T10:18:33Z</news:publication_date>
-      <news:title>Claude’s new Explore page lets you find artifacts others have built</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/04/Claude-Projects-scaled.jpg</image:loc>
-      <image:title>Claude’s new Explore page lets you find artifacts others have built</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/nvidia-finally-releases-reflex-2-to-reduce-latency-on-all-geforce-rtx-gpus</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T10:00:00Z</news:publication_date>
-      <news:title>Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25728971/STK083_NVIDIA_2_D.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/baseus-solar-powered-dash-cam-watches-your-parked-car-for-two-weeks-inside-and-out</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:00:00Z</news:publication_date>
-      <news:title>Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/baseus1.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/house-house-confirms-it-pulled-untitled-goose-game-from-xbox</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T00:45:02Z</news:publication_date>
-      <news:title>House House confirms it pulled Untitled Goose Game from Xbox</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_7576323f465966792d0fb021acf5a8a81a16e9f9.1920x1080.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>House House confirms it pulled Untitled Goose Game from Xbox</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/the-gemini-lab-is-coming-to-best-buy-with-pixel-samsung-googlebook-038-more</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T00:35:26Z</news:publication_date>
-      <news:title>The ‘Gemini Lab’ is coming to Best Buy with Pixel, Samsung, Googlebook, &amp;#038; more</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>The ‘Gemini Lab’ is coming to Best Buy with Pixel, Samsung, Googlebook, &amp;#038; more</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/pixel-camera-113-rolling-out-quick-access-slider-redesign-launch-mode-u</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T00:10:00Z</news:publication_date>
-      <news:title>Pixel Camera 11.3 rolling out ‘Quick access’ slider redesign, Launch mode [U]</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Pixel-Camera-11.3-icon.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1080</image:loc>
-      <image:title>Pixel Camera 11.3 rolling out ‘Quick access’ slider redesign, Launch mode [U]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/gemini-notebook-getting-gemini-4-upgrade-toggle-to-fully-disable-web-search</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T23:39:11Z</news:publication_date>
-      <news:title>Gemini Notebook getting Gemini 4 upgrade, toggle to fully disable web search</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Notebook-4-models.webp?w=1600</image:loc>
-      <image:title>Gemini Notebook getting Gemini 4 upgrade, toggle to fully disable web search</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/openai-says-chatgpt-has-new-interventions-for-conversations-involving-a-risk-of-violence-to-others</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T23:19:04Z</news:publication_date>
-      <news:title>OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/nasa039s-mars-odyssey-orbiter-runs-out-of-fuel-after-25-years</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T23:04:03Z</news:publication_date>
-      <news:title>NASA&amp;#039;s Mars Odyssey orbiter runs out of fuel after 25 years</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/mars-odyssey-orbiter-pia04816.jpg</image:loc>
-      <image:title>NASA&amp;#039;s Mars Odyssey orbiter runs out of fuel after 25 years</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-letting-ai-ultra-subscribers-use-gemini-4-in-other-coding-agents</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T22:56:19Z</news:publication_date>
-      <news:title>Google letting AI Ultra subscribers use Gemini 4 in other coding agents</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-AI-Ultra-Gemini-3P-agents.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Google letting AI Ultra subscribers use Gemini 4 in other coding agents</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/microsoft-finally-addresses-years-of-complaints-about-windows-search</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T22:18:23Z</news:publication_date>
-      <news:title>Microsoft finally addresses years of complaints about Windows Search</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Windows_11_Search_update_blank-914x648.png</image:loc>
-      <image:title>Microsoft finally addresses years of complaints about Windows Search</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/dune-part-three-ends-the-trilogy-in-breathtaking-form</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T22:00:00Z</news:publication_date>
-      <news:title>Dune: Part Three ends the trilogy in breathtaking form</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rev-1-DUN3-FP-0447_High_Res_JPEG.jpeg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Dune: Part Three ends the trilogy in breathtaking form</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/us-babies-may-need-extra-measles-shot-as-virus-runs-wild-pediatricians-say</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T21:49:28Z</news:publication_date>
-      <news:title>US babies may need extra measles shot as virus runs wild, pediatricians say</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1201217212-1152x648.jpg</image:loc>
-      <image:title>US babies may need extra measles shot as virus runs wild, pediatricians say</image:title>
     </image:image>
   </url>
 </urlset>
