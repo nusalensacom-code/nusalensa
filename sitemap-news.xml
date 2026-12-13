@@ -3,6 +3,36 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/technology/nintendos-switch-2-sports-resort-bundle-is-30-off-for-the-holidays</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T15:34:23Z</news:publication_date>
+      <news:title>Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/NS2_NintendoSwitchSportsResort_scrn_17.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/my-favorite-albums-of-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T15:30:00Z</news:publication_date>
+      <news:title>My favorite albums of 2026</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Albums-2026.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>My favorite albums of 2026</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/gemini-live-redesign-now-lets-you-talk-and-type-in-real-time</loc>
     <news:news>
       <news:publication>
@@ -525,156 +555,6 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/smart-cam-outdoor.png</image:loc>
       <image:title>myQ revises terms of service after seeking “irrevocable” rights to users’ footage</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/why-i-didnt-miss-carplay-while-driving-the-rivian-r2</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T18:13:47Z</news:publication_date>
-      <news:title>Why I didn’t miss CarPlay while driving the Rivian R2</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/2027-Rivian-R2-23-of-30-1152x648-1797007525.jpg</image:loc>
-      <image:title>Why I didn’t miss CarPlay while driving the Rivian R2</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T18:13:00Z</news:publication_date>
-      <news:title>The iPhone Duo may have fixed foldable cases, and I hope Android phones take note</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/google-pixel-11-pro-fold-with-dbrand-case-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>The iPhone Duo may have fixed foldable cases, and I hope Android phones take note</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/this-is-microsofts-new-windows-11-wallpaper</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T18:10:38Z</news:publication_date>
-      <news:title>This is Microsoft’s new Windows 11 wallpaper</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/windows11prowallpaper.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>This is Microsoft’s new Windows 11 wallpaper</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/logitechs-harmony-remotes-are-unresponsive-or-slow-due-to-an-ongoing-server-issue</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T18:09:24Z</news:publication_date>
-      <news:title>Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/4119046/logitech-harmony-elite-9741.0.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/youtube-music-now-playing-redesign-adds-split-view-for-lyrics-on-android</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T18:05:43Z</news:publication_date>
-      <news:title>YouTube Music Now Playing redesign adds split view for Lyrics on Android</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-11-Pro-Youtube-Music.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>YouTube Music Now Playing redesign adds split view for Lyrics on Android</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-says-you-need-these-updates-to-use-android-auto-redesign-no-widgets-yet</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T18:00:00Z</news:publication_date>
-      <news:title>Google says you need these updates to use Android Auto redesign, no widgets yet</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/android-auto-redesign-beta-release.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Google says you need these updates to use Android Auto redesign, no widgets yet</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-rolling-out-android-17-qpr3-beta-51-for-pixel-u</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:31:00Z</news:publication_date>
-      <news:title>Google rolling out Android 17 QPR3 Beta 5.1 for Pixel [U]</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/06/Android-17-launch-logo-5.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Google rolling out Android 17 QPR3 Beta 5.1 for Pixel [U]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/motorola8217s-next-earbuds-will-have-tiny-cameras-leak-says</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:59:34Z</news:publication_date>
-      <news:title>Motorola&amp;#8217;s next earbuds will have tiny cameras, leak says</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/moto-buds-loop-camera-leak2.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1400</image:loc>
-      <image:title>Motorola&amp;#8217;s next earbuds will have tiny cameras, leak says</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/deals-google-home-speaker-80-galaxy-z-fold-8-up-to-610-off-asus-googlebook-400-off-nothing-more</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:43:49Z</news:publication_date>
-      <news:title>Deals: Google Home Speaker $80, Galaxy Z Fold 8 up to $610 off, ASUS Googlebook $400 off, Nothing, more</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/9to5Google-Dec-11.webp?w=1600</image:loc>
-      <image:title>Deals: Google Home Speaker $80, Galaxy Z Fold 8 up to $610 off, ASUS Googlebook $400 off, Nothing, more</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/want-to-avoid-mosquito-bites-skip-the-beer-and-sleep-alone</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:25:10Z</news:publication_date>
-      <news:title>Want to avoid mosquito bites? Skip the beer and sleep alone.</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/mosquito1-1152x648-1796664032.jpg</image:loc>
-      <image:title>Want to avoid mosquito bites? Skip the beer and sleep alone.</image:title>
     </image:image>
   </url>
 </urlset>
