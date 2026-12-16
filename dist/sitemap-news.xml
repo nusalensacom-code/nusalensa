@@ -3,6 +3,231 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/android-17-qpr3-beta-6-rolling-out-for-pixel</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T21:13:29Z</news:publication_date>
+      <news:title>Android 17 QPR3 Beta 6 rolling out for Pixel</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/06/Android-17-launch-logo-3.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Android 17 QPR3 Beta 6 rolling out for Pixel</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/google-launches-upgraded-gemini-live-1-just-14-days-after-its-last-audio-model</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T20:43:51Z</news:publication_date>
+      <news:title>Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Live-1-cover.webp?w=1600</image:loc>
+      <image:title>Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/this-compact-45w-power-bank-with-two-built-in-cables-is-down-to-30</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T20:30:00Z</news:publication_date>
+      <news:title>This compact 45W power bank with two built-in cables is down to $30</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/baseues_5200f9.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>This compact 45W power bank with two built-in cables is down to $30</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/apple-vision-pro-availability-has-reportedly-dried-up-at-most-of-apples-stores</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T20:21:56Z</news:publication_date>
+      <news:title>Apple Vision Pro availability has reportedly dried up at most of Apple’s stores</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Apple Vision Pro availability has reportedly dried up at most of Apple’s stores</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/alexa-is-coming-to-the-amazon-photos-app</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T20:06:29Z</news:publication_date>
+      <news:title>Alexa is coming to the Amazon Photos app</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotos.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Alexa is coming to the Amazon Photos app</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/reviews/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:46:55Z</news:publication_date>
+      <news:title>LG TV firmware suggests performance tuned for reviews site, not real-life content</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-1152x648.jpg</image:loc>
+      <image:title>LG TV firmware suggests performance tuned for reviews site, not real-life content</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/avengers-doomsday-is-the-quintessential-marvel-disappointment</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:45:40Z</news:publication_date>
+      <news:title>Avengers: Doomsday is the quintessential Marvel disappointment</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=8.0325012207031,7.0143745936492,91.967498779297,92.985625406351</image:loc>
+      <image:title>Avengers: Doomsday is the quintessential Marvel disappointment</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/russia-lured-foreigners-to-fight-in-ukraine-using-silicon-valley039s-ai-tools</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:47:34Z</news:publication_date>
+      <news:title>Russia lured foreigners to fight in Ukraine using Silicon Valley&amp;#039;s AI tools</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg</image:loc>
+      <image:title>Russia lured foreigners to fight in Ukraine using Silicon Valley&amp;#039;s AI tools</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/reviews/i-tested-several-cases-for-the-switch-2-and-these-are-the-best</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:31:40Z</news:publication_date>
+      <news:title>I tested several cases for the Switch 2 and these are the best</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257824_buying_guide_switch_2_case_CVirginia3.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>I tested several cases for the Switch 2 and these are the best</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/you-can-talk-to-muse-on-metas-ai-smart-glasses-now</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:30:00Z</news:publication_date>
+      <news:title>You can talk to Muse on Meta’s AI smart glasses now</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>You can talk to Muse on Meta’s AI smart glasses now</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/google-scraps-plan-to-force-schools-to-allow-ai-summaries-to-use-search</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:20:59Z</news:publication_date>
+      <news:title>Google scraps plan to force schools to allow AI summaries to use search</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Google scraps plan to force schools to allow AI summaries to use search</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/reviews/even-apple-cant-make-health-age-a-good-idea</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:00:00Z</news:publication_date>
+      <news:title>Even Apple can’t make ‘health age’ a good idea</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/healthage.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Even Apple can’t make ‘health age’ a good idea</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/googles-hard-stance-on-ai-search-in-schools-just-cost-it-1-billion</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:49:10Z</news:publication_date>
+      <news:title>Google’s hard stance on AI search in schools just cost it $1 billion</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg</image:loc>
+      <image:title>Google’s hard stance on AI search in schools just cost it $1 billion</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:14:56Z</news:publication_date>
+      <news:title>China says Donald Trump and Xi Jinping agreed to &quot;cooperate&quot; on chips</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg</image:loc>
+      <image:title>China says Donald Trump and Xi Jinping agreed to &quot;cooperate&quot; on chips</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/everyone039s-pivoting-to-military-spaceexcept-this-deep-space-startup</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T14:43:16Z</news:publication_date>
+      <news:title>Everyone&amp;#039;s pivoting to military space—except this deep space startup</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2-1152x648.jpeg</image:loc>
+      <image:title>Everyone&amp;#039;s pivoting to military space—except this deep space startup</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/chatgpts-desktop-voice-control-is-a-wild-glimpse-of-the-future</loc>
     <news:news>
       <news:publication>
@@ -480,201 +705,6 @@
     <image:image>
       <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Kodiak_Driverless_5_1.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
       <image:title>Kodiak launches daily driverless freight runs in Texas</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T21:38:06Z</news:publication_date>
-      <news:title>One of the most critical Windows vulnerabilities ever keeps getting hammered</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg</image:loc>
-      <image:title>One of the most critical Windows vulnerabilities ever keeps getting hammered</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/spacex039s-next-starship-flight-will-shut-main-engines-down-1-second-earlier</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T21:28:02Z</news:publication_date>
-      <news:title>SpaceX&amp;#039;s next Starship flight will shut main engines down 1 second earlier</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305018954-1024x648.jpg</image:loc>
-      <image:title>SpaceX&amp;#039;s next Starship flight will shut main engines down 1 second earlier</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T21:18:21Z</news:publication_date>
-      <news:title>Apple’s messy compliance with Russia sanctions hits developers who left country</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307094758-1024x648.jpg</image:loc>
-      <image:title>Apple’s messy compliance with Russia sanctions hits developers who left country</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/rip-lee-majors-remembering-our-six-million-dollar-man</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T21:00:25Z</news:publication_date>
-      <news:title>R.I.P. Lee Majors: Remembering our Six Million Dollar Man</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/majors9-1152x648-1797279441.jpg</image:loc>
-      <image:title>R.I.P. Lee Majors: Remembering our Six Million Dollar Man</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-epa-is-about-to-pull-the-plug-on-30-years-of-environmental-records</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T20:48:44Z</news:publication_date>
-      <news:title>The EPA is about to pull the plug on 30 years of environmental records</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK438_CLIMATE_CHANGE_C.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The EPA is about to pull the plug on 30 years of environmental records</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-looming-shortage-of-astronaut-transportation-is-no-longer-theoretical</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T20:12:41Z</news:publication_date>
-      <news:title>The looming shortage of astronaut transportation is no longer theoretical</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2024/10/53806265176_6bf540a994_k-1152x648.jpg</image:loc>
-      <image:title>The looming shortage of astronaut transportation is no longer theoretical</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/a-month-after-declaring-code-red-microsoft-suffers-another-outage</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T19:47:27Z</news:publication_date>
-      <news:title>A month after declaring &quot;Code Red,&quot; Microsoft suffers another outage</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Microsoft_Azure_Storage_Racks.png</image:loc>
-      <image:title>A month after declaring &quot;Code Red,&quot; Microsoft suffers another outage</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/are-those-mods-california-compliant-ars-visits-sema039s-emissions-lab</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T19:42:07Z</news:publication_date>
-      <news:title>Are those mods California-compliant? Ars visits SEMA&amp;#039;s emissions lab.</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/SEMAGarageEmissionsLab2-1152x648.jpg</image:loc>
-      <image:title>Are those mods California-compliant? Ars visits SEMA&amp;#039;s emissions lab.</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/one-label-is-about-to-change-how-you-shop-online</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T19:41:50Z</news:publication_date>
-      <news:title>One label is about to change how you shop online</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2261813920.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>One label is about to change how you shop online</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/openai-claims-chatgpt-will-use-your-computer-faster-than-you-can-with-skydive</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T19:00:00Z</news:publication_date>
-      <news:title>OpenAI claims ChatGPT will use your computer faster than you can with Skydive</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>OpenAI claims ChatGPT will use your computer faster than you can with Skydive</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/apples-ios-273-update-expands-siri-ai</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:32:19Z</news:publication_date>
-      <news:title>Apple’s iOS 27.3 update expands Siri AI</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Apple’s iOS 27.3 update expands Siri AI</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-sweat-resistant-beats-360-headphones-are-back-to-their-best-price</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:17:55Z</news:publication_date>
-      <news:title>The sweat-resistant Beats 360 headphones are back to their best price</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Beats360deals.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The sweat-resistant Beats 360 headphones are back to their best price</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/apple-is-delaying-siri-recap-and-live-rewind</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:16:12Z</news:publication_date>
-      <news:title>Apple is delaying Siri Recap and Live Rewind</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Apple is delaying Siri Recap and Live Rewind</image:title>
     </image:image>
   </url>
 </urlset>
