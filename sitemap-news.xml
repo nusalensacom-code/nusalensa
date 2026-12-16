@@ -3,6 +3,231 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/technology/sky-blue-is-the-future-of-lgs-rgb-led-tvs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T01:00:00Z</news:publication_date>
+      <news:title>Sky blue is the future of LG’s RGB LED TVs</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Quad-Color-Micro-RGB-AI_main.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Sky blue is the future of LG’s RGB LED TVs</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T23:33:33Z</news:publication_date>
+      <news:title>FDA approves unproven blood test for multiple cancers; experts wary</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg</image:loc>
+      <image:title>FDA approves unproven blood test for multiple cancers; experts wary</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/geminis-computer-use-is-now-free-on-mac</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T21:45:14Z</news:publication_date>
+      <news:title>Gemini’s computer use is now free on Mac</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Gemini’s computer use is now free on Mac</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/the-new-york-times-reaches-ai-licensing-deal-with-google</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T21:09:49Z</news:publication_date>
+      <news:title>The New York Times reaches AI licensing deal with Google</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>The New York Times reaches AI licensing deal with Google</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/skylights-latest-smart-calendars-have-returned-to-their-best-price-of-the-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:30:00Z</news:publication_date>
+      <news:title>Skylight’s latest smart calendars have returned to their best price of the year</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Skylight_Calendar_2.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Skylight’s latest smart calendars have returned to their best price of the year</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:44:38Z</news:publication_date>
+      <news:title>Texas lawmakers beg Trump for &quot;Operation Warp Speed approach&quot; to screwworm surge</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae.png</image:loc>
+      <image:title>Texas lawmakers beg Trump for &quot;Operation Warp Speed approach&quot; to screwworm surge</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/grand-theft-auto-vi-on-ps5-is-discounted-for-the-first-time</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:33:05Z</news:publication_date>
+      <news:title>Grand Theft Auto VI on PS5 is discounted for the first time</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Lucia_Caminos_03.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Grand Theft Auto VI on PS5 is discounted for the first time</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/bluesky-gets-an-edit-button</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:15:36Z</news:publication_date>
+      <news:title>Bluesky gets an edit button</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STK133_BLUESKY__C.webp?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Bluesky gets an edit button</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/soundcores-excellent-liberty-5-pro-are-matching-their-black-friday-low</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:04:36Z</news:publication_date>
+      <news:title>Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/soundcore-liberty-5-pro-roundup.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/of-course-the-avengers-sat-down-with-kai-cenat</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:00:00Z</news:publication_date>
+      <news:title>Of course the Avengers sat down with Kai Cenat</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-3.57.31-PM.png?quality=90&amp;#038;strip=all&amp;#038;crop=36.183750915527,14.69395382032,63.816249084473,85.30604617968</image:loc>
+      <image:title>Of course the Avengers sat down with Kai Cenat</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/wikipedias-ai-woes-hardware-demand-triples-costs-while-scraping-strains-servers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:49:20Z</news:publication_date>
+      <news:title>Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg</image:loc>
+      <image:title>Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/google-announces-lyria-4-music-ai-with-more-creative-control</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:00:31Z</news:publication_date>
+      <news:title>Google announces Lyria 4 music AI with more &quot;creative control&quot;</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg</image:loc>
+      <image:title>Google announces Lyria 4 music AI with more &quot;creative control&quot;</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/24-states-challenge-trump-admin039s-unlawful-power-grab-over-sports-gambling</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T17:39:31Z</news:publication_date>
+      <news:title>24 states challenge Trump admin&amp;#039;s &quot;unlawful power grab&quot; over sports gambling</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/06/polymarket-1152x648.jpg</image:loc>
+      <image:title>24 states challenge Trump admin&amp;#039;s &quot;unlawful power grab&quot; over sports gambling</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T17:03:32Z</news:publication_date>
+      <news:title>Neanderthals used ocher to work reindeer hides during the last Ice Age</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2-1152x648.jpg</image:loc>
+      <image:title>Neanderthals used ocher to work reindeer hides during the last Ice Age</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/arctic-saw-record-greening-worsening-ocean-acidification-in-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:33:28Z</news:publication_date>
+      <news:title>Arctic saw record greening, worsening ocean acidification in 2026</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193468432-1152x648.jpg</image:loc>
+      <image:title>Arctic saw record greening, worsening ocean acidification in 2026</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/state-ags-sue-to-block-federal-rule-governing-sports-betting-on-prediction-markets</loc>
     <news:news>
       <news:publication>
@@ -225,51 +450,6 @@
     <image:image>
       <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
       <image:title>Apple is delaying Siri Recap and Live Rewind</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/justice-made-more-music-for-gta-vi-than-the-rest-of-their-albums-combined</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T19:43:13Z</news:publication_date>
-      <news:title>Justice made more music for GTA VI than the rest of their albums combined</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Justice-X-Grand-Theft-Auto-6-art.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Justice made more music for GTA VI than the rest of their albums combined</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/nintendos-switch-2-sports-resort-bundle-is-30-off-for-the-holidays</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T15:34:23Z</news:publication_date>
-      <news:title>Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/NS2_NintendoSwitchSportsResort_scrn_17.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/my-favorite-albums-of-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T15:30:00Z</news:publication_date>
-      <news:title>My favorite albums of 2026</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Albums-2026.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>My favorite albums of 2026</image:title>
     </image:image>
   </url>
 </urlset>
