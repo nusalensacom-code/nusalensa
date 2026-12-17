@@ -3,6 +3,21 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/technology/the-latest-macbook-air-is-now-as-cheap-as-it-was-on-black-friday</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:15:00Z</news:publication_date>
+      <news:title>The latest MacBook Air is now as cheap as it was on Black Friday</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0002.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>The latest MacBook Air is now as cheap as it was on Black Friday</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/signals-meredith-whittaker-warns-ai-could-end-private-messaging-within-two-years</loc>
     <news:news>
       <news:publication>
@@ -1095,186 +1110,6 @@
     <image:image>
       <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Skylight_Calendar_2.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
       <image:title>Skylight’s latest smart calendars have returned to their best price of the year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:44:38Z</news:publication_date>
-      <news:title>Texas lawmakers beg Trump for &quot;Operation Warp Speed approach&quot; to screwworm surge</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae.png</image:loc>
-      <image:title>Texas lawmakers beg Trump for &quot;Operation Warp Speed approach&quot; to screwworm surge</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/grand-theft-auto-vi-on-ps5-is-discounted-for-the-first-time</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:33:05Z</news:publication_date>
-      <news:title>Grand Theft Auto VI on PS5 is discounted for the first time</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Lucia_Caminos_03.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Grand Theft Auto VI on PS5 is discounted for the first time</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/tablets/review-amazon8217s-alexa-tablet-11-is-a-remarkably-good-choice-especially-when-it8217s-on-sale</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:30:49Z</news:publication_date>
-      <news:title>Review: Amazon&amp;#8217;s Alexa Tablet 11 is a remarkably good choice, especially when it&amp;#8217;s on sale</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/amazon-alexa-tablet-11-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Review: Amazon&amp;#8217;s Alexa Tablet 11 is a remarkably good choice, especially when it&amp;#8217;s on sale</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/bluesky-gets-an-edit-button</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:15:36Z</news:publication_date>
-      <news:title>Bluesky gets an edit button</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STK133_BLUESKY__C.webp?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Bluesky gets an edit button</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-fi-network-switching-rolls-out-on-pixel-9-or-newer</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:11:39Z</news:publication_date>
-      <news:title>Google Fi network switching rolls out on Pixel 9 or newer</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2023/04/google-fi-new-logo-2023-2.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Google Fi network switching rolls out on Pixel 9 or newer</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/soundcores-excellent-liberty-5-pro-are-matching-their-black-friday-low</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:04:36Z</news:publication_date>
-      <news:title>Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/soundcore-liberty-5-pro-roundup.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/of-course-the-avengers-sat-down-with-kai-cenat</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:00:00Z</news:publication_date>
-      <news:title>Of course the Avengers sat down with Kai Cenat</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-3.57.31-PM.png?quality=90&amp;#038;strip=all&amp;#038;crop=36.183750915527,14.69395382032,63.816249084473,85.30604617968</image:loc>
-      <image:title>Of course the Avengers sat down with Kai Cenat</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/wikipedias-ai-woes-hardware-demand-triples-costs-while-scraping-strains-servers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:49:20Z</news:publication_date>
-      <news:title>Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg</image:loc>
-      <image:title>Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/google-announces-lyria-4-music-ai-with-more-creative-control</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:00:31Z</news:publication_date>
-      <news:title>Google announces Lyria 4 music AI with more &quot;creative control&quot;</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg</image:loc>
-      <image:title>Google announces Lyria 4 music AI with more &quot;creative control&quot;</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/24-states-challenge-trump-admin039s-unlawful-power-grab-over-sports-gambling</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T17:39:31Z</news:publication_date>
-      <news:title>24 states challenge Trump admin&amp;#039;s &quot;unlawful power grab&quot; over sports gambling</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/06/polymarket-1152x648.jpg</image:loc>
-      <image:title>24 states challenge Trump admin&amp;#039;s &quot;unlawful power grab&quot; over sports gambling</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T17:03:32Z</news:publication_date>
-      <news:title>Neanderthals used ocher to work reindeer hides during the last Ice Age</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2-1152x648.jpg</image:loc>
-      <image:title>Neanderthals used ocher to work reindeer hides during the last Ice Age</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/arctic-saw-record-greening-worsening-ocean-acidification-in-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:33:28Z</news:publication_date>
-      <news:title>Arctic saw record greening, worsening ocean acidification in 2026</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193468432-1152x648.jpg</image:loc>
-      <image:title>Arctic saw record greening, worsening ocean acidification in 2026</image:title>
     </image:image>
   </url>
 </urlset>

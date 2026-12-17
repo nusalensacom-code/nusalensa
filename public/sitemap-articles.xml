@@ -2,6 +2,16 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/technology/the-latest-macbook-air-is-now-as-cheap-as-it-was-on-black-friday</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0002.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>The latest MacBook Air is now as cheap as it was on Black Friday</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/signals-meredith-whittaker-warns-ai-could-end-private-messaging-within-two-years</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
