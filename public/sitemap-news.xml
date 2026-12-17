@@ -3,6 +3,126 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/google-discover-has-stopped-working-on-third-party-android-launchers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T08:15:36Z</news:publication_date>
+      <news:title>Google Discover has stopped working on third-party Android launchers</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/12/Google-Discover-minus-one-screen-on-the-Xiaomi-15-Ultra_4-scaled-e1766388182917-500w-260h.jpg</image:loc>
+      <image:title>Google Discover has stopped working on third-party Android launchers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/google-now-lets-you-make-its-new-gemini-agent-the-default-experience</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T08:10:22Z</news:publication_date>
+      <news:title>Google now lets you make its new Gemini agent the default experience</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/A-close-up-showing-Neon-selected-in-the-Gemini-app-on-a-smartphone-scaled.jpg</image:loc>
+      <image:title>Google now lets you make its new Gemini agent the default experience</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/samsung-reportedly-rejected-a-z-shaped-design-for-the-galaxy-z-trifold-2-but-plans-a-wider-screen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T08:07:05Z</news:publication_date>
+      <news:title>Samsung reportedly rejected a Z-shaped design for the Galaxy Z TriFold 2, but plans a wider screen</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/01/Samsung-Galaxy-Z-TriFold-at-CES-2026-1-of-6.jpg</image:loc>
+      <image:title>Samsung reportedly rejected a Z-shaped design for the Galaxy Z TriFold 2, but plans a wider screen</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/google-search-now-forces-you-to-log-in-after-3-pages-of-results</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T07:47:16Z</news:publication_date>
+      <news:title>Google Search now forces you to log in after 3 pages of results</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2024/05/Google-Search-on-Chromebook-stock-photo-3.jpg</image:loc>
+      <image:title>Google Search now forces you to log in after 3 pages of results</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/exclusive-this-is-google8217s-second-gen-nest-cam-with-floodlight</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T07:09:19Z</news:publication_date>
+      <news:title>Exclusive: This is Google&amp;#8217;s second-gen Nest Cam with Floodlight</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/Nest-Cam-with-floodlight-wired-2nd-gen.jpg</image:loc>
+      <image:title>Exclusive: This is Google&amp;#8217;s second-gen Nest Cam with Floodlight</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/its-official-androids-heads-up-safety-tool-is-going-away-next-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T06:55:28Z</news:publication_date>
+      <news:title>It’s official: Android’s Heads Up safety tool is going away next year</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/08/Digital-Wellbeing-Heads-Up-Pixel-10-Pro-XL.jpg</image:loc>
+      <image:title>It’s official: Android’s Heads Up safety tool is going away next year</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/samsung-starts-testing-one-ui-95-for-the-galaxy-s24-series</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T06:51:55Z</news:publication_date>
+      <news:title>Samsung starts testing One UI 9.5 for the Galaxy S24 series</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/05/Samsung-Galaxy-S24-Ultra-multitasking-scaled.jpg</image:loc>
+      <image:title>Samsung starts testing One UI 9.5 for the Galaxy S24 series</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/first-look-spotify-is-working-on-a-cleaner-settings-page-with-customizable-shortcuts</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T06:49:12Z</news:publication_date>
+      <news:title>First look: Spotify is working on a cleaner settings page with customizable shortcuts</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/The-Spotify-app-logo-on-a-smartphone-screen-scaled.jpg</image:loc>
+      <image:title>First look: Spotify is working on a cleaner settings page with customizable shortcuts</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/tablets/heres-your-first-look-at-link-to-windows-turning-android-phones-into-a-pc-display</loc>
     <news:news>
       <news:publication>
@@ -108,6 +228,21 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/four-states-sue-openai-anthropic-and-more-over-039catastrophic039-ai-risks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T22:01:38Z</news:publication_date>
+      <news:title>Four States Sue OpenAI, Anthropic and More Over &amp;#039;Catastrophic&amp;#039; AI Risks</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2025/12/openai-logo-orange.jpg</image:loc>
+      <image:title>Four States Sue OpenAI, Anthropic and More Over &amp;#039;Catastrophic&amp;#039; AI Risks</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/verizon-boosts-the-value-of-your-loyalty-rewards-by-up-to-10x-through-december-31</loc>
     <news:news>
       <news:publication>
@@ -180,6 +315,21 @@
     <image:image>
       <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Live-1-cover.webp?w=1600</image:loc>
       <image:title>Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/apple-releases-new-firmware-for-beats-solo-buds</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T20:36:09Z</news:publication_date>
+      <news:title>Apple Releases New Firmware for Beats Solo Buds</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2024/04/beats-solo-buds-purple.jpg</image:loc>
+      <image:title>Apple Releases New Firmware for Beats Solo Buds</image:title>
     </image:image>
   </url>
   <url>
