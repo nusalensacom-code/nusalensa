@@ -3,6 +3,96 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/technology/dreame-drops-out-of-ces-2027-amid-signs-of-financial-trouble</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T23:05:35Z</news:publication_date>
+      <news:title>Dreame drops out of CES 2027 amid signs of financial trouble</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Dreame drops out of CES 2027 amid signs of financial trouble</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/netflix-will-stream-the-world-cup-in-2030-and-2034</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T23:04:20Z</news:publication_date>
+      <news:title>Netflix will stream the World Cup in 2030 and 2034</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Netflix will stream the World Cup in 2030 and 2034</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/reviews/googlebooks-are-getting-a-new-apps-lab-for-running-linux-apps</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T22:00:03Z</news:publication_date>
+      <news:title>Googlebooks are getting a new Apps Lab for running Linux apps</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Googlebooks are getting a new Apps Lab for running Linux apps</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/congress-found-a-guy-theyre-madder-at-than-jensen-huang</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T21:56:23Z</news:publication_date>
+      <news:title>Congress found a guy they’re madder at than Jensen Huang</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Congress found a guy they’re madder at than Jensen Huang</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/reviews/ive-tested-many-switch-2-controllers-and-these-are-the-best</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T21:00:00Z</news:publication_date>
+      <news:title>I’ve tested many Switch 2 controllers, and these are the best</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>I’ve tested many Switch 2 controllers, and these are the best</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/hotos-electric-pixeldrive-screwdriver-is-matching-its-lowest-price-to-date</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T20:15:00Z</news:publication_date>
+      <news:title>Hoto’s electric PixelDrive screwdriver is matching its lowest price to date</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Hoto-PixelDrive-Deal-Image.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Hoto’s electric PixelDrive screwdriver is matching its lowest price to date</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/the-latest-macbook-air-is-now-as-cheap-as-it-was-on-black-friday</loc>
     <news:news>
       <news:publication>
@@ -975,141 +1065,6 @@
     <image:image>
       <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/03/android-figures-mwc-2026-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
       <image:title>Android 18 Beta features get server-side rollouts: Lockscreen app shortcuts, notification badges</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T23:33:33Z</news:publication_date>
-      <news:title>FDA approves unproven blood test for multiple cancers; experts wary</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg</image:loc>
-      <image:title>FDA approves unproven blood test for multiple cancers; experts wary</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/the-fitbit-air-never-goes-on-sale-but-there-are-still-ways-to-save-a-few-bucks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T22:00:00Z</news:publication_date>
-      <news:title>The Fitbit Air never goes on sale, but there are still ways to save a few bucks</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/10/Fitbit-Air-Steph-Curry-.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>The Fitbit Air never goes on sale, but there are still ways to save a few bucks</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/the-meta-quest-3s-and-25-meta-quest-gift-cards-are-back-on-sale-again-one-last-time</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T21:50:26Z</news:publication_date>
-      <news:title>The Meta Quest 3S and $25 Meta Quest gift cards are back on sale again one last time</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/meta-quest-3s-christmas.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>The Meta Quest 3S and $25 Meta Quest gift cards are back on sale again one last time</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/geminis-computer-use-is-now-free-on-mac</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T21:45:14Z</news:publication_date>
-      <news:title>Gemini’s computer use is now free on Mac</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Gemini’s computer use is now free on Mac</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/chrome-159-for-googlebook-brings-11-new-features-038-improvements</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T21:34:34Z</news:publication_date>
-      <news:title>Chrome 159 for Googlebook brings 11 new features &amp;#038; improvements</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/11/Googlebook-Streaming-Video.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Chrome 159 for Googlebook brings 11 new features &amp;#038; improvements</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/someone-put-android-xr-on-an-htc-vive-headset-and-i-have-a-lot-of-questions</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T21:12:44Z</news:publication_date>
-      <news:title>Someone put Android XR on an HTC Vive headset and I have a lot of questions</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/android-xr-htc-vive-xr-elite.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Someone put Android XR on an HTC Vive headset and I have a lot of questions</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-new-york-times-reaches-ai-licensing-deal-with-google</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T21:09:49Z</news:publication_date>
-      <news:title>The New York Times reaches AI licensing deal with Google</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The New York Times reaches AI licensing deal with Google</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/android-canary-2612-rolling-out-with-new-color-filter</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T20:58:23Z</news:publication_date>
-      <news:title>Android Canary 2612 rolling out with new Color filter</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/03/android-figures-mwc-2026-11.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Android Canary 2612 rolling out with new Color filter</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/skylights-latest-smart-calendars-have-returned-to-their-best-price-of-the-year</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T20:30:00Z</news:publication_date>
-      <news:title>Skylight’s latest smart calendars have returned to their best price of the year</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Skylight_Calendar_2.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Skylight’s latest smart calendars have returned to their best price of the year</image:title>
     </image:image>
   </url>
 </urlset>
