@@ -3,6 +3,66 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/technology/amazons-latest-streaming-sticks-are-over-50-percent-off-right-now</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T15:21:38Z</news:publication_date>
+      <news:title>Amazon’s latest streaming sticks are over 50 percent off right now</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/Amazon-Fire-TV-Stick-4K-Plus-Deal-Image.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Amazon’s latest streaming sticks are over 50 percent off right now</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/007-first-light-is-getting-a-sequel</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T15:18:04Z</news:publication_date>
+      <news:title>007 First Light is getting a sequel</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/ss_7683959b09f7863c5eb23bfdbcf039269765b5d6.1920x1080.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>007 First Light is getting a sequel</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/the-snap-specs-are-a-disaster</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:39:32Z</news:publication_date>
+      <news:title>The Snap Specs are a disaster</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>The Snap Specs are a disaster</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/the-first-live-action-zelda-movie-footage-is-coming-next-week</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:21:39Z</news:publication_date>
+      <news:title>The first live-action Zelda movie footage is coming next week</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>The first live-action Zelda movie footage is coming next week</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/spotify-could-bring-back-sound-town-to-help-you-discover-music-from-cities-that-match-your-taste</loc>
     <news:news>
       <news:publication>
@@ -1275,141 +1335,6 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg</image:loc>
       <image:title>Google’s hard stance on AI search in schools just cost it $1 billion</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T15:14:56Z</news:publication_date>
-      <news:title>China says Donald Trump and Xi Jinping agreed to &quot;cooperate&quot; on chips</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg</image:loc>
-      <image:title>China says Donald Trump and Xi Jinping agreed to &quot;cooperate&quot; on chips</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/everyone039s-pivoting-to-military-spaceexcept-this-deep-space-startup</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T14:43:16Z</news:publication_date>
-      <news:title>Everyone&amp;#039;s pivoting to military space—except this deep space startup</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2-1152x648.jpeg</image:loc>
-      <image:title>Everyone&amp;#039;s pivoting to military space—except this deep space startup</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/chatgpts-desktop-voice-control-is-a-wild-glimpse-of-the-future</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T13:00:00Z</news:publication_date>
-      <news:title>ChatGPT’s desktop voice control is a wild glimpse of the future</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>ChatGPT’s desktop voice control is a wild glimpse of the future</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/siri-ai-makes-the-homepod-mini-2-smarter-but-slower</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T13:00:00Z</news:publication_date>
-      <news:title>Siri AI makes the HomePod Mini 2 smarter but slower</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7134.jpeg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Siri AI makes the HomePod Mini 2 smarter but slower</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/1root-s26-roots-the-galaxy-s26-ultra-without-unlocking-the-bootloader</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T12:57:00Z</news:publication_date>
-      <news:title>1Root-S26 roots the Galaxy S26 Ultra without unlocking the bootloader</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/10/Samsung-Galaxy-S26-Ultras-camera-module-zoomed-in.jpg</image:loc>
-      <image:title>1Root-S26 roots the Galaxy S26 Ultra without unlocking the bootloader</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/avengers-doomsdays-post-credits-scene-is-exclusive-to-infinity-vision</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T12:50:16Z</news:publication_date>
-      <news:title>Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Avengers_TrailerPull.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/chatgpt-helped-a-man-fight-airbnb-but-his-use-of-ai-could-cost-him</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T12:15:53Z</news:publication_date>
-      <news:title>ChatGPT helped a man fight Airbnb. But his use of AI could cost him.</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg</image:loc>
-      <image:title>ChatGPT helped a man fight Airbnb. But his use of AI could cost him.</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/detroit-cant-hide-from-chinese-cars-forever</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T12:00:00Z</news:publication_date>
-      <news:title>Detroit can’t hide from Chinese cars forever</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/gettyimages-2284310215.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Detroit can’t hide from Chinese cars forever</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/ai-shopping-is-glitchy-messy-and-maybe-great-for-business</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T12:00:00Z</news:publication_date>
-      <news:title>AI shopping is glitchy, messy, and maybe great for business</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-SHOPPING.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>AI shopping is glitchy, messy, and maybe great for business</image:title>
     </image:image>
   </url>
 </urlset>
