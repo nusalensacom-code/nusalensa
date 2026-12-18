@@ -3,6 +3,21 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/technology/vampire-survivors-new-time-waster-party-spinoff-is-free-until-sunday</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T19:01:12Z</news:publication_date>
+      <news:title>Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/amazons-latest-streaming-sticks-are-over-50-percent-off-right-now</loc>
     <news:news>
       <news:publication>
@@ -1095,246 +1110,6 @@
     <image:image>
       <image:loc>https://images.macrumors.com/article-new/2024/04/beats-solo-buds-purple.jpg</image:loc>
       <image:title>Apple Releases New Firmware for Beats Solo Buds</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/this-compact-45w-power-bank-with-two-built-in-cables-is-down-to-30</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T20:30:00Z</news:publication_date>
-      <news:title>This compact 45W power bank with two built-in cables is down to $30</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/baseues_5200f9.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>This compact 45W power bank with two built-in cables is down to $30</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/youtube-music-finally-makes-it-possible-to-identify-ai-generated-music-but-we-really-just-want-to-remove-it-entirely</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T20:25:47Z</news:publication_date>
-      <news:title>YouTube Music finally makes it possible to identify AI-generated music, but we really just want to remove it entirely</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/youtube-music-ai-label.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>YouTube Music finally makes it possible to identify AI-generated music, but we really just want to remove it entirely</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/apple-vision-pro-availability-has-reportedly-dried-up-at-most-of-apples-stores</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T20:21:56Z</news:publication_date>
-      <news:title>Apple Vision Pro availability has reportedly dried up at most of Apple’s stores</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Apple Vision Pro availability has reportedly dried up at most of Apple’s stores</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/gemini-for-home-adding-concise-responses-more-visual-nest-hub-answers-038-santa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T20:12:00Z</news:publication_date>
-      <news:title>Gemini for Home adding concise responses, more visual Nest Hub answers, &amp;#038; Santa</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2025/12/Gemini-for-Home-Nest-Display-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Gemini for Home adding concise responses, more visual Nest Hub answers, &amp;#038; Santa</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/you-can-now-force-gemini-for-home-to-give-shorter-more-concise-answers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T20:10:50Z</news:publication_date>
-      <news:title>You can now force Gemini for Home to give shorter, more concise answers</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2021/03/Google-Nest-Hub-second-generation-smart-display-on-bedside.jpg</image:loc>
-      <image:title>You can now force Gemini for Home to give shorter, more concise answers</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/alexa-is-coming-to-the-amazon-photos-app</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T20:06:29Z</news:publication_date>
-      <news:title>Alexa is coming to the Amazon Photos app</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotos.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Alexa is coming to the Amazon Photos app</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/mid-week-android-app-deals-and-freebies-buster-carrot-town-seabeard-frame-agent-more</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:52:50Z</news:publication_date>
-      <news:title>Mid-week Android app deals and freebies: Buster Carrot Town, Seabeard, Frame Agent, more</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-263580.webp?w=1600</image:loc>
-      <image:title>Mid-week Android app deals and freebies: Buster Carrot Town, Seabeard, Frame Agent, more</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/muse-is-finally-rolling-out-to-meta-ai-glasses-and-it8217s-giving-meta-ai-a-big-upgrade</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:49:56Z</news:publication_date>
-      <news:title>Muse is finally rolling out to Meta AI Glasses, and it&amp;#8217;s giving Meta AI a big upgrade</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Muse-standing-behind-Ray-Ban-audio-glasses.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Muse is finally rolling out to Meta AI Glasses, and it&amp;#8217;s giving Meta AI a big upgrade</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/reviews/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:46:55Z</news:publication_date>
-      <news:title>LG TV firmware suggests performance tuned for reviews site, not real-life content</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-1152x648.jpg</image:loc>
-      <image:title>LG TV firmware suggests performance tuned for reviews site, not real-life content</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/avengers-doomsday-is-the-quintessential-marvel-disappointment</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:45:40Z</news:publication_date>
-      <news:title>Avengers: Doomsday is the quintessential Marvel disappointment</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=8.0325012207031,7.0143745936492,91.967498779297,92.985625406351</image:loc>
-      <image:title>Avengers: Doomsday is the quintessential Marvel disappointment</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/russia-lured-foreigners-to-fight-in-ukraine-using-silicon-valley039s-ai-tools</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:47:34Z</news:publication_date>
-      <news:title>Russia lured foreigners to fight in Ukraine using Silicon Valley&amp;#039;s AI tools</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg</image:loc>
-      <image:title>Russia lured foreigners to fight in Ukraine using Silicon Valley&amp;#039;s AI tools</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/reviews/i-tested-several-cases-for-the-switch-2-and-these-are-the-best</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:31:40Z</news:publication_date>
-      <news:title>I tested several cases for the Switch 2 and these are the best</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257824_buying_guide_switch_2_case_CVirginia3.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>I tested several cases for the Switch 2 and these are the best</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/you-can-talk-to-muse-on-metas-ai-smart-glasses-now</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:30:00Z</news:publication_date>
-      <news:title>You can talk to Muse on Meta’s AI smart glasses now</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>You can talk to Muse on Meta’s AI smart glasses now</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/google-scraps-plan-to-force-schools-to-allow-ai-summaries-to-use-search</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:20:59Z</news:publication_date>
-      <news:title>Google scraps plan to force schools to allow AI summaries to use search</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Google scraps plan to force schools to allow AI summaries to use search</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/reviews/even-apple-cant-make-health-age-a-good-idea</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:00:00Z</news:publication_date>
-      <news:title>Even Apple can’t make ‘health age’ a good idea</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/healthage.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Even Apple can’t make ‘health age’ a good idea</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/googles-hard-stance-on-ai-search-in-schools-just-cost-it-1-billion</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:49:10Z</news:publication_date>
-      <news:title>Google’s hard stance on AI search in schools just cost it $1 billion</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg</image:loc>
-      <image:title>Google’s hard stance on AI search in schools just cost it $1 billion</image:title>
     </image:image>
   </url>
 </urlset>
