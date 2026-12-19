@@ -3,6 +3,156 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/technology/how-ai-solved-a-200-year-old-art-mystery-in-less-than-30-minutes</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T22:30:00Z</news:publication_date>
+      <news:title>How AI solved a 200-year-old art mystery in less than 30 minutes</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/how-ai-solved-a-200-year-old-art-mystery-in-less-than-30-minutes/l-intro-1796839867.jpg</image:loc>
+      <image:title>How AI solved a 200-year-old art mystery in less than 30 minutes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/google-pixel-11a-makes-a-surprising-appearance-in-an-electronics-store-in-australia</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T22:21:02Z</news:publication_date>
+      <news:title>Google Pixel 11a makes a surprising appearance in an electronics store in Australia</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/pixel-11a-australian-store/gsmarena_000.jpg</image:loc>
+      <image:title>Google Pixel 11a makes a surprising appearance in an electronics store in Australia</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/whats-the-difference-between-a-power-strip-and-a-surge-protector</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T22:00:00Z</news:publication_date>
+      <news:title>What&apos;s the difference between a power strip and a surge protector?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/whats-the-difference-between-a-power-strip-and-a-surge-protector/l-intro-1796845671.jpg</image:loc>
+      <image:title>What&apos;s the difference between a power strip and a surge protector?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/reviews/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T21:46:30Z</news:publication_date>
+      <news:title>Review: With Dune Part III, we have a sci-fi trilogy for the ages</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg</image:loc>
+      <image:title>Review: With Dune Part III, we have a sci-fi trilogy for the ages</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/everything-on-your-ps5-you-can-and-cant-store-on-a-usb-external-drive</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T21:30:00Z</news:publication_date>
+      <news:title>Everything on your PS5 you can (and can&apos;t) store on a USB external drive</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/everything-on-your-ps5-you-can-and-cant-store-on-a-usb-external-drive/l-intro-1796847254.jpg</image:loc>
+      <image:title>Everything on your PS5 you can (and can&apos;t) store on a USB external drive</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/4-useful-tricks-to-get-the-most-out-of-your-samsung-galaxy-watchs-quick-button</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T21:00:00Z</news:publication_date>
+      <news:title>4 useful tricks to get the most out of your Samsung Galaxy Watch&apos;s quick button</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/4-useful-tricks-to-get-the-most-out-of-your-samsung-galaxy-watchs-quick-button/l-intro-1796921709.jpg</image:loc>
+      <image:title>4 useful tricks to get the most out of your Samsung Galaxy Watch&apos;s quick button</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/you-can-mass-delete-all-of-your-icloud-emails-in-only-a-few-clicks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T20:30:00Z</news:publication_date>
+      <news:title>You can mass-delete all of your iCloud emails in only a few clicks</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/you-can-mass-delete-all-of-your-icloud-emails-in-only-a-few-clicks/l-intro-1796852551.jpg</image:loc>
+      <image:title>You can mass-delete all of your iCloud emails in only a few clicks</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/you-can-measure-your-yard-with-google-maps-heres-how</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T20:00:00Z</news:publication_date>
+      <news:title>You can measure your yard with Google Maps - here&apos;s how</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/you-can-measure-your-yard-with-google-maps-heres-how/l-intro-1797265741.jpg</image:loc>
+      <image:title>You can measure your yard with Google Maps - here&apos;s how</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/what-to-do-if-your-macbook-cursor-keeps-moving-on-its-own</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:45:00Z</news:publication_date>
+      <news:title>What to do if your MacBook cursor keeps moving on its own</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/what-to-do-if-your-macbook-cursor-keeps-moving-on-its-own/l-intro-1797013271.jpg</image:loc>
+      <image:title>What to do if your MacBook cursor keeps moving on its own</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/you-can-build-a-working-3d-printer-almost-entirely-from-lego-bricks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:30:00Z</news:publication_date>
+      <news:title>You can build a working 3D printer almost entirely from Lego bricks</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/you-can-build-a-working-3d-printer-with-30-of-lego/l-intro-1797015703.jpg</image:loc>
+      <image:title>You can build a working 3D printer almost entirely from Lego bricks</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/6-windows-security-settings-you-should-check-immediately</loc>
     <news:news>
       <news:publication>
@@ -1110,201 +1260,6 @@
     <image:image>
       <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
       <image:title>Netflix will stream the World Cup in 2030 and 2034</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/googlebook-better-together-updates-improve-android-notification-sync-cast-my-apps</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T22:31:48Z</news:publication_date>
-      <news:title>Googlebook ‘Better Together’ updates improve Android Notification Sync, Cast My Apps</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/11/XPS-Googlebook-On-Table-.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Googlebook ‘Better Together’ updates improve Android Notification Sync, Cast My Apps</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/reviews/googlebooks-are-getting-a-new-apps-lab-for-running-linux-apps</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T22:00:03Z</news:publication_date>
-      <news:title>Googlebooks are getting a new Apps Lab for running Linux apps</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Googlebooks are getting a new Apps Lab for running Linux apps</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/congress-found-a-guy-theyre-madder-at-than-jensen-huang</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T21:56:23Z</news:publication_date>
-      <news:title>Congress found a guy they’re madder at than Jensen Huang</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Congress found a guy they’re madder at than Jensen Huang</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/here8217s-everything-new-in-android-18-beta-2-gallery</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T21:54:20Z</news:publication_date>
-      <news:title>Here&amp;#8217;s everything new in Android 18 Beta 2 [Gallery]</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2025/10/Pixel-6-family-with-Pixel-10-family-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Here&amp;#8217;s everything new in Android 18 Beta 2 [Gallery]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T21:45:45Z</news:publication_date>
-      <news:title>OpenAI reportedly delays smart speaker as it mulls potential business use</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg</image:loc>
-      <image:title>OpenAI reportedly delays smart speaker as it mulls potential business use</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/android-18-beta-2-for-pixel-rolling-out</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T21:19:33Z</news:publication_date>
-      <news:title>Android 18 Beta 2 for Pixel rolling out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2025/03/Android-Bot-minifig-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Android 18 Beta 2 for Pixel rolling out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/this-20-nothing-anc-earbuds-deal-is-the-perfect-stocking-stuffer</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T21:02:09Z</news:publication_date>
-      <news:title>This $20 Nothing ANC earbuds deal is the perfect stocking-stuffer</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/09/nothing-cmf-buds-neo-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>This $20 Nothing ANC earbuds deal is the perfect stocking-stuffer</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/reviews/ive-tested-many-switch-2-controllers-and-these-are-the-best</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T21:00:00Z</news:publication_date>
-      <news:title>I’ve tested many Switch 2 controllers, and these are the best</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>I’ve tested many Switch 2 controllers, and these are the best</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/celebrate-the-holidays-with-this-nanoscale-christmas-tree</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T20:51:14Z</news:publication_date>
-      <news:title>Celebrate the holidays with this nanoscale Christmas tree</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg</image:loc>
-      <image:title>Celebrate the holidays with this nanoscale Christmas tree</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-will-soon-let-parents-and-schools-block-ai-in-search</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T20:25:28Z</news:publication_date>
-      <news:title>Google will soon let parents and schools block AI in search</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/google-search-ai-mode-02.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Google will soon let parents and schools block AI in search</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/hotos-electric-pixeldrive-screwdriver-is-matching-its-lowest-price-to-date</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T20:15:00Z</news:publication_date>
-      <news:title>Hoto’s electric PixelDrive screwdriver is matching its lowest price to date</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Hoto-PixelDrive-Deal-Image.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Hoto’s electric PixelDrive screwdriver is matching its lowest price to date</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/apple-and-micron-announce-85-billion-deal-for-american-made-memory</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T19:51:27Z</news:publication_date>
-      <news:title>Apple and Micron announce $8.5 billion deal for American-made memory</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia-1152x648.jpg</image:loc>
-      <image:title>Apple and Micron announce $8.5 billion deal for American-made memory</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/you-can-now-speed-up-or-slow-down-gemini-live8217s-voice-on-android-ios</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T19:41:43Z</news:publication_date>
-      <news:title>You can now speed up or slow down Gemini Live&amp;#8217;s voice on Android, iOS</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Live-redesign-cover.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>You can now speed up or slow down Gemini Live&amp;#8217;s voice on Android, iOS</image:title>
     </image:image>
   </url>
 </urlset>
