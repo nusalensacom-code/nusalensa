@@ -3,6 +3,21 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/the-best-android-calendar-app-isn8217t-on-the-play-store-here8217s-how-to-install-it</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T10:00:06Z</news:publication_date>
+      <news:title>The best Android calendar app isn&amp;#8217;t on the Play Store. Here&amp;#8217;s how to install it</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/MA-Calendar-view-options.jpg</image:loc>
+      <image:title>The best Android calendar app isn&amp;#8217;t on the Play Store. Here&amp;#8217;s how to install it</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/meta-to-use-muse-ai-chats-for-facebook-and-instagram-ads</loc>
     <news:news>
       <news:publication>
@@ -183,6 +198,21 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/petlibro-luma-review-three-kittens-vs-an-automatic-litter-box-with-an-ai-camera</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T21:55:42Z</news:publication_date>
+      <news:title>Petlibro Luma Review: Three Kittens vs. an Automatic Litter Box With an AI Camera</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/12/petlibro-luma-litter-box.jpg</image:loc>
+      <image:title>Petlibro Luma Review: Three Kittens vs. an Automatic Litter Box With an AI Camera</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/pixelated-129-gemini-now-for-your-face</loc>
     <news:news>
       <news:publication>
@@ -270,6 +300,21 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg</image:loc>
       <image:title>State Department takes systems offline amid cybersecurity investigation</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/apple-ordered-to-pay-362-in-legal-dispute</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T20:40:17Z</news:publication_date>
+      <news:title>Apple Ordered to Pay &amp;#36;2 in Legal Dispute</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2021/04/Apple-Logo-Cash-Yellow.jpg</image:loc>
+      <image:title>Apple Ordered to Pay &amp;#36;2 in Legal Dispute</image:title>
     </image:image>
   </url>
   <url>
@@ -1230,126 +1275,6 @@
     <image:image>
       <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK093_Google_04.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
       <image:title>Google is limiting Search results for users who aren’t signed in</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-discover-has-stopped-working-on-third-party-android-launchers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T08:15:36Z</news:publication_date>
-      <news:title>Google Discover has stopped working on third-party Android launchers</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/12/Google-Discover-minus-one-screen-on-the-Xiaomi-15-Ultra_4-scaled-e1766388182917-500w-260h.jpg</image:loc>
-      <image:title>Google Discover has stopped working on third-party Android launchers</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-now-lets-you-make-its-new-gemini-agent-the-default-experience</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T08:10:22Z</news:publication_date>
-      <news:title>Google now lets you make its new Gemini agent the default experience</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/A-close-up-showing-Neon-selected-in-the-Gemini-app-on-a-smartphone-scaled.jpg</image:loc>
-      <image:title>Google now lets you make its new Gemini agent the default experience</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/samsung-reportedly-rejected-a-z-shaped-design-for-the-galaxy-z-trifold-2-but-plans-a-wider-screen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T08:07:05Z</news:publication_date>
-      <news:title>Samsung reportedly rejected a Z-shaped design for the Galaxy Z TriFold 2, but plans a wider screen</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/01/Samsung-Galaxy-Z-TriFold-at-CES-2026-1-of-6.jpg</image:loc>
-      <image:title>Samsung reportedly rejected a Z-shaped design for the Galaxy Z TriFold 2, but plans a wider screen</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-search-now-forces-you-to-log-in-after-3-pages-of-results</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T07:47:16Z</news:publication_date>
-      <news:title>Google Search now forces you to log in after 3 pages of results</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2024/05/Google-Search-on-Chromebook-stock-photo-3.jpg</image:loc>
-      <image:title>Google Search now forces you to log in after 3 pages of results</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/exclusive-this-is-google8217s-second-gen-nest-cam-with-floodlight</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T07:09:19Z</news:publication_date>
-      <news:title>Exclusive: This is Google&amp;#8217;s second-gen Nest Cam with Floodlight</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/Nest-Cam-with-floodlight-wired-2nd-gen.jpg</image:loc>
-      <image:title>Exclusive: This is Google&amp;#8217;s second-gen Nest Cam with Floodlight</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/its-official-androids-heads-up-safety-tool-is-going-away-next-year</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T06:55:28Z</news:publication_date>
-      <news:title>It’s official: Android’s Heads Up safety tool is going away next year</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/08/Digital-Wellbeing-Heads-Up-Pixel-10-Pro-XL.jpg</image:loc>
-      <image:title>It’s official: Android’s Heads Up safety tool is going away next year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/samsung-starts-testing-one-ui-95-for-the-galaxy-s24-series</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T06:51:55Z</news:publication_date>
-      <news:title>Samsung starts testing One UI 9.5 for the Galaxy S24 series</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/05/Samsung-Galaxy-S24-Ultra-multitasking-scaled.jpg</image:loc>
-      <image:title>Samsung starts testing One UI 9.5 for the Galaxy S24 series</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/first-look-spotify-is-working-on-a-cleaner-settings-page-with-customizable-shortcuts</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T06:49:12Z</news:publication_date>
-      <news:title>First look: Spotify is working on a cleaner settings page with customizable shortcuts</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/The-Spotify-app-logo-on-a-smartphone-screen-scaled.jpg</image:loc>
-      <image:title>First look: Spotify is working on a cleaner settings page with customizable shortcuts</image:title>
     </image:image>
   </url>
 </urlset>
