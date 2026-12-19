@@ -3,6 +3,36 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/meta-to-use-muse-ai-chats-for-facebook-and-instagram-ads</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T01:56:53Z</news:publication_date>
+      <news:title>Meta to Use Muse AI Chats for Facebook and Instagram Ads</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/12/meta-muse.jpg</image:loc>
+      <image:title>Meta to Use Muse AI Chats for Facebook and Instagram Ads</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/govee-security-flaws-exposed-37-million-smart-home-devices</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T01:15:37Z</news:publication_date>
+      <news:title>Govee Security Flaws Exposed 37 Million Smart Home Devices</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/03/govee-chromatic-lights-1.jpg</image:loc>
+      <image:title>Govee Security Flaws Exposed 37 Million Smart Home Devices</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/reviews/linux-app-support-fixes-one-of-the-googlebooks-biggest-problems</loc>
     <news:news>
       <news:publication>
@@ -45,6 +75,21 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-1100x648.jpg</image:loc>
       <image:title>Chemists turn carbon dioxide from the air into recyclable plastic</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/chatgpt-voice-gets-live-video-with-new-gpt-live-12-model</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T23:07:29Z</news:publication_date>
+      <news:title>ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2025/12/openai-logo-blue.jpg</image:loc>
+      <image:title>ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model</image:title>
     </image:image>
   </url>
   <url>
@@ -93,6 +138,36 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/oneplus-16r-may-be-how-the-rest-of-the-world-meets-chinas-oneplus-turbo-7-pro</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T22:17:42Z</news:publication_date>
+      <news:title>OnePlus 16R may be how the rest of the world meets China’s OnePlus Turbo 7 Pro</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/10/oneplus-15-fall-colors-scaled.jpg</image:loc>
+      <image:title>OnePlus 16R may be how the rest of the world meets China’s OnePlus Turbo 7 Pro</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/samsung-prepares-fresh-galaxy-store-warnings-for-apps-from-unverified-developers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T22:07:17Z</news:publication_date>
+      <news:title>Samsung prepares fresh Galaxy Store warnings for apps from unverified developers</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/11/Galaxy-Store-home-page-on-Samsung-phone-scaled.jpg</image:loc>
+      <image:title>Samsung prepares fresh Galaxy Store warnings for apps from unverified developers</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away</loc>
     <news:news>
       <news:publication>
@@ -123,6 +198,36 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/possible-samsung-galaxy-s27-fe-evidence-surfaces-but-details-are-still-a-mystery</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T21:28:54Z</news:publication_date>
+      <news:title>Possible Samsung Galaxy S27 FE evidence surfaces, but details are still a mystery</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/10/Samsung-Galaxy-S26-FE-face-down-outdoors-scaled.jpg</image:loc>
+      <image:title>Possible Samsung Galaxy S27 FE evidence surfaces, but details are still a mystery</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/gemini-is-sometimes-telling-kids-the-truth-about-santa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T21:16:09Z</news:publication_date>
+      <news:title>Gemini is sometimes telling kids the truth about Santa</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/06/Google-Home-Speaker-AA-1-scaled.jpg</image:loc>
+      <image:title>Gemini is sometimes telling kids the truth about Santa</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/here039s-the-roadmap-for-starship039s-first-flight-from-florida039s-space-coast</loc>
     <news:news>
       <news:publication>
@@ -138,6 +243,21 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/jbl-live-pro-2-noise-canceling-earbuds-are-90-off-in-blue</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T20:50:06Z</news:publication_date>
+      <news:title>JBL Live Pro 2 noise canceling earbuds are $90 off in Blue</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2021/12/JBL-Live-Pro-2.jpg</image:loc>
+      <image:title>JBL Live Pro 2 noise canceling earbuds are $90 off in Blue</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/state-department-takes-systems-offline-amid-cybersecurity-investigation</loc>
     <news:news>
       <news:publication>
@@ -150,6 +270,36 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg</image:loc>
       <image:title>State Department takes systems offline amid cybersecurity investigation</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/android-18-could-make-it-easier-to-see-which-system-apps-work-together</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T20:33:47Z</news:publication_date>
+      <news:title>Android 18 could make it easier to see which system apps work together</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/09/the-system-services-menu-on-a-pixel-8-pro-scaled.jpg</image:loc>
+      <image:title>Android 18 could make it easier to see which system apps work together</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/chatgpts-new-voice-model-can-see-listen-and-talk-to-you-at-the-same-time</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T20:16:35Z</news:publication_date>
+      <news:title>ChatGPT’s new voice model can see, listen, and talk to you at the same time</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/05/Open-AI-ChatGPT-logo-on-phone-stock-photo-8.jpg</image:loc>
+      <image:title>ChatGPT’s new voice model can see, listen, and talk to you at the same time</image:title>
     </image:image>
   </url>
   <url>
@@ -198,6 +348,21 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/google-introduces-gemini-helium-the-faster-and-more-efficient-model-replacing-hydrogen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T19:38:56Z</news:publication_date>
+      <news:title>Google introduces Gemini Helium, the faster and more efficient model replacing Hydrogen</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/Gemini-Helium.jpg</image:loc>
+      <image:title>Google introduces Gemini Helium, the faster and more efficient model replacing Hydrogen</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/vampire-survivors-new-time-waster-party-spinoff-is-free-until-sunday</loc>
     <news:news>
       <news:publication>
@@ -228,6 +393,21 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/fridays-android-app-deals-and-freebies-red-dead-redemption-thronefall-project-neon-more</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T18:37:08Z</news:publication_date>
+      <news:title>Friday’s Android app deals and freebies: Red Dead Redemption, Thronefall, Project Neon, more</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-b3a7ce.webp?w=1600</image:loc>
+      <image:title>Friday’s Android app deals and freebies: Red Dead Redemption, Thronefall, Project Neon, more</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs</loc>
     <news:news>
       <news:publication>
@@ -240,6 +420,51 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg</image:loc>
       <image:title>Drone swarm talks like dolphins to hide military comms while hunting subs</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/the-sideload-054-the-open-source-future-of-reading</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T17:32:32Z</news:publication_date>
+      <news:title>The Sideload 054: The open-source future of reading</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2025/08/sideload-podcast-wider-copy-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>The Sideload 054: The open-source future of reading</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/google-pixel-tablet-28217s-stylus-and-keyboard-were-clearly-almost-finished-when-they-were-killed-gallery</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T17:05:00Z</news:publication_date>
+      <news:title>Google Pixel Tablet 2&amp;#8217;s stylus and keyboard were clearly almost finished when they were killed [Gallery]</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2024/09/Pixel-Tablet-Orange-background-homescreen.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Google Pixel Tablet 2&amp;#8217;s stylus and keyboard were clearly almost finished when they were killed [Gallery]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/galaxy-s26-ultra-long-term-look-the-year-samsung-settled-video</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T17:00:00Z</news:publication_date>
+      <news:title>Galaxy S26 Ultra long-term look: The year Samsung settled [Video]</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/03/Sky-blue-S26-Ultra-2.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Galaxy S26 Ultra long-term look: The year Samsung settled [Video]</image:title>
     </image:image>
   </url>
   <url>
