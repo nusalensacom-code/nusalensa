@@ -2,6 +2,36 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/xiaomi-redmi-note-18-series-leaks-in-full</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/11/redmi-note-18-pro-max-3c-certification/gsmarena_000.jpg</image:loc>
+      <image:title>Xiaomi Redmi Note 18 series leaks in full</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/deal-the-apple-airpods-max-2-are-27-off</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/weekly-deals-us-18/gsmarena_us2.jpg</image:loc>
+      <image:title>Deal: the Apple AirPods Max 2 are 27% off</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/what-do-the-different-lines-mean-on-google-maps</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/what-do-the-different-lines-mean-on-google-maps/l-intro-1796852259.jpg</image:loc>
+      <image:title>What do the different lines mean on Google Maps?</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/what-does-it-mean-when-your-roku-player-has-a-red-light</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>

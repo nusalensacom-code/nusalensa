@@ -3,6 +3,51 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/xiaomi-redmi-note-18-series-leaks-in-full</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T05:33:02Z</news:publication_date>
+      <news:title>Xiaomi Redmi Note 18 series leaks in full</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/11/redmi-note-18-pro-max-3c-certification/gsmarena_000.jpg</image:loc>
+      <image:title>Xiaomi Redmi Note 18 series leaks in full</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/deal-the-apple-airpods-max-2-are-27-off</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T01:31:02Z</news:publication_date>
+      <news:title>Deal: the Apple AirPods Max 2 are 27% off</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/weekly-deals-us-18/gsmarena_us2.jpg</image:loc>
+      <image:title>Deal: the Apple AirPods Max 2 are 27% off</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/what-do-the-different-lines-mean-on-google-maps</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T01:30:00Z</news:publication_date>
+      <news:title>What do the different lines mean on Google Maps?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/what-do-the-different-lines-mean-on-google-maps/l-intro-1796852259.jpg</image:loc>
+      <image:title>What do the different lines mean on Google Maps?</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/what-does-it-mean-when-your-roku-player-has-a-red-light</loc>
     <news:news>
       <news:publication>
@@ -1260,51 +1305,6 @@
     <image:image>
       <image:loc>https://www.androidauthority.com/wp-content/uploads/2022/02/Google-Sheets-next-to-calculator-stock-photo-3.jpg</image:loc>
       <image:title>Google Sheets’ new ‘Only’ button could make large datasets less tedious to review</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/googlebook-better-together-update-fixes-silent-alerts-and-improves-app-casting</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T06:49:06Z</news:publication_date>
-      <news:title>Googlebook Better Together update fixes silent alerts and improves app casting</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/09/HP-Googlebook-14-open-2-scaled.jpeg</image:loc>
-      <image:title>Googlebook Better Together update fixes silent alerts and improves app casting</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/spotify-is-working-on-a-8216listening-habits8217-page-that-shows-what-you-listen-to-and-when</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T06:42:07Z</news:publication_date>
-      <news:title>Spotify is working on a &amp;#8216;Listening habits&amp;#8217; page that shows what you listen to and when</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2021/12/Spotify-stock-photo-7.jpg</image:loc>
-      <image:title>Spotify is working on a &amp;#8216;Listening habits&amp;#8217; page that shows what you listen to and when</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/metas-massive-ai-data-center-is-putting-congress-new-permitting-law-to-the-test</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T02:01:55Z</news:publication_date>
-      <news:title>Meta’s massive AI data center is putting Congress’ new permitting law to the test</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Meta’s massive AI data center is putting Congress’ new permitting law to the test</image:title>
     </image:image>
   </url>
 </urlset>
