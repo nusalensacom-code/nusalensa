@@ -3,6 +3,156 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/motorola-razr-flex-gets-us-release-date-038-price-specs-and-iphone-duo-comparison-gallery</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:10:00Z</news:publication_date>
+      <news:title>Motorola Razr Flex gets US release date &amp;#038; price, specs, and iPhone Duo comparison [Gallery]</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/motorola-razr-flex-wf-leak-1.webp?w=1200</image:loc>
+      <image:title>Motorola Razr Flex gets US release date &amp;#038; price, specs, and iPhone Duo comparison [Gallery]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/5-apple-carplay-workarounds-to-try-when-your-iphone-loses-service</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:00:00Z</news:publication_date>
+      <news:title>5 Apple CarPlay workarounds to try when your iPhone loses service</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/5-apple-carplay-workarounds-to-try-when-your-iphone-loses-service/l-intro-1796851394.jpg</image:loc>
+      <image:title>5 Apple CarPlay workarounds to try when your iPhone loses service</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/apples-ios-wont-autocorrect-certain-words-and-phrases-for-you-heres-why</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:30:00Z</news:publication_date>
+      <news:title>Apple&apos;s iOS won&apos;t autocorrect certain words and phrases for you — here&apos;s why</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/apples-ios-wont-autocorrect-certain-words-and-phrases-for-you-heres-why/l-intro-1797017120.jpg</image:loc>
+      <image:title>Apple&apos;s iOS won&apos;t autocorrect certain words and phrases for you — here&apos;s why</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/5-signs-you-need-to-replace-your-home-security-camera</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:00:00Z</news:publication_date>
+      <news:title>5 signs you need to replace your home security camera</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/5-signs-you-need-to-replace-your-home-security-camera/l-intro-1796989326.jpg</image:loc>
+      <image:title>5 signs you need to replace your home security camera</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/5-underrated-xbox-series-x-features-youll-want-to-use</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:45:00Z</news:publication_date>
+      <news:title>5 underrated Xbox Series X features you&apos;ll want to use</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/5-underrated-xbox-series-x-features-youll-want-to-use/l-intro-1796830530.jpg</image:loc>
+      <image:title>5 underrated Xbox Series X features you&apos;ll want to use</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/3-cool-ai-features-you-can-try-on-your-apple-watch</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:30:00Z</news:publication_date>
+      <news:title>3 cool AI features you can try on your Apple Watch</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/3-cool-ai-features-you-can-try-on-your-apple-watch/l-intro-1796926298.jpg</image:loc>
+      <image:title>3 cool AI features you can try on your Apple Watch</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/samsung-galaxy-studio-and-galaxy-buds-active-get-a-step-closer-to-launch-as-they-get-bluetooth-certified</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:21:02Z</news:publication_date>
+      <news:title>Samsung Galaxy Studio and Galaxy Buds Active get a step closer to launch as they get Bluetooth certified</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/11/samsung-galaxy-buds-active-leak/gsmarena_000.jpg</image:loc>
+      <image:title>Samsung Galaxy Studio and Galaxy Buds Active get a step closer to launch as they get Bluetooth certified</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/before-you-replace-your-wi-fi-router-do-this-first</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:15:00Z</news:publication_date>
+      <news:title>Before you replace your Wi-Fi router, do this first</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/before-you-replace-your-wi-fi-router-do-this-first/l-intro-1796921997.jpg</image:loc>
+      <image:title>Before you replace your Wi-Fi router, do this first</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/reviews/how-to-hide-your-notification-previews-on-mac</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:00:00Z</news:publication_date>
+      <news:title>How to hide your notification previews on Mac</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/how-to-hide-your-notification-previews-on-mac/l-intro-1796918757.jpg</image:loc>
+      <image:title>How to hide your notification previews on Mac</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T18:45:00Z</news:publication_date>
+      <news:title>This common mistake could be eating gigabytes of your MacBook&apos;s storage</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/l-intro-1796914542.jpg</image:loc>
+      <image:title>This common mistake could be eating gigabytes of your MacBook&apos;s storage</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/those-black-boxes-mounted-near-traffic-lights-serve-a-little-known-purpose</loc>
     <news:news>
       <news:publication>
@@ -1170,216 +1320,6 @@
     <image:image>
       <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/10/Samsung-Galaxy-S26-FE-face-down-outdoors-scaled.jpg</image:loc>
       <image:title>Possible Samsung Galaxy S27 FE evidence surfaces, but details are still a mystery</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/gemini-is-sometimes-telling-kids-the-truth-about-santa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T21:16:09Z</news:publication_date>
-      <news:title>Gemini is sometimes telling kids the truth about Santa</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/06/Google-Home-Speaker-AA-1-scaled.jpg</image:loc>
-      <image:title>Gemini is sometimes telling kids the truth about Santa</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/here039s-the-roadmap-for-starship039s-first-flight-from-florida039s-space-coast</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T21:06:44Z</news:publication_date>
-      <news:title>Here&amp;#039;s the roadmap for Starship&amp;#039;s first flight from Florida&amp;#039;s Space Coast</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg</image:loc>
-      <image:title>Here&amp;#039;s the roadmap for Starship&amp;#039;s first flight from Florida&amp;#039;s Space Coast</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/jbl-live-pro-2-noise-canceling-earbuds-are-90-off-in-blue</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T20:50:06Z</news:publication_date>
-      <news:title>JBL Live Pro 2 noise canceling earbuds are $90 off in Blue</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2021/12/JBL-Live-Pro-2.jpg</image:loc>
-      <image:title>JBL Live Pro 2 noise canceling earbuds are $90 off in Blue</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/state-department-takes-systems-offline-amid-cybersecurity-investigation</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T20:48:59Z</news:publication_date>
-      <news:title>State Department takes systems offline amid cybersecurity investigation</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg</image:loc>
-      <image:title>State Department takes systems offline amid cybersecurity investigation</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/apple-ordered-to-pay-362-in-legal-dispute</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T20:40:17Z</news:publication_date>
-      <news:title>Apple Ordered to Pay &amp;#36;2 in Legal Dispute</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2021/04/Apple-Logo-Cash-Yellow.jpg</image:loc>
-      <image:title>Apple Ordered to Pay &amp;#36;2 in Legal Dispute</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/android-18-could-make-it-easier-to-see-which-system-apps-work-together</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T20:33:47Z</news:publication_date>
-      <news:title>Android 18 could make it easier to see which system apps work together</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/09/the-system-services-menu-on-a-pixel-8-pro-scaled.jpg</image:loc>
-      <image:title>Android 18 could make it easier to see which system apps work together</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/chatgpts-new-voice-model-can-see-listen-and-talk-to-you-at-the-same-time</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T20:16:35Z</news:publication_date>
-      <news:title>ChatGPT’s new voice model can see, listen, and talk to you at the same time</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/05/Open-AI-ChatGPT-logo-on-phone-stock-photo-8.jpg</image:loc>
-      <image:title>ChatGPT’s new voice model can see, listen, and talk to you at the same time</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/nomad-is-back-on-android-and-its-galaxy-s26-ultra-leather-cases-were-worth-the-wait</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T20:12:40Z</news:publication_date>
-      <news:title>Nomad is back on Android, and its Galaxy S26 Ultra leather cases were worth the wait</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Nomad-Galaxy-S26-Ultra-cases-2.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Nomad is back on Android, and its Galaxy S26 Ultra leather cases were worth the wait</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/these-last-minute-galaxy-watch-deals-are-up-to-42-off</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T19:59:57Z</news:publication_date>
-      <news:title>These last-minute Galaxy Watch deals are up to 42% off</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/07/Galaxy-Watch-9-and-Watch-Ultra-2-v2.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>These last-minute Galaxy Watch deals are up to 42% off</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/foxfire-is-the-key-to-this-wooden-necklace039s-green-glow</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T19:40:03Z</news:publication_date>
-      <news:title>Foxfire is the key to this wooden necklace&amp;#039;s green glow</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-1152x648.jpg</image:loc>
-      <image:title>Foxfire is the key to this wooden necklace&amp;#039;s green glow</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-introduces-gemini-helium-the-faster-and-more-efficient-model-replacing-hydrogen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T19:38:56Z</news:publication_date>
-      <news:title>Google introduces Gemini Helium, the faster and more efficient model replacing Hydrogen</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/Gemini-Helium.jpg</image:loc>
-      <image:title>Google introduces Gemini Helium, the faster and more efficient model replacing Hydrogen</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/vampire-survivors-new-time-waster-party-spinoff-is-free-until-sunday</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T19:01:12Z</news:publication_date>
-      <news:title>Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T18:41:54Z</news:publication_date>
-      <news:title>Dozens of ICE critics may be unmasked as judge declines to block data demands</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-1024x648.jpg</image:loc>
-      <image:title>Dozens of ICE critics may be unmasked as judge declines to block data demands</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/fridays-android-app-deals-and-freebies-red-dead-redemption-thronefall-project-neon-more</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T18:37:08Z</news:publication_date>
-      <news:title>Friday’s Android app deals and freebies: Red Dead Redemption, Thronefall, Project Neon, more</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-b3a7ce.webp?w=1600</image:loc>
-      <image:title>Friday’s Android app deals and freebies: Red Dead Redemption, Thronefall, Project Neon, more</image:title>
     </image:image>
   </url>
 </urlset>
