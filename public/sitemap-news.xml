@@ -3,6 +3,81 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/technology/the-smart-home-in-2026-was-all-talk</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T12:00:00Z</news:publication_date>
+      <news:title>The smart home in 2026 was all talk</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>The smart home in 2026 was all talk</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/meta-muses-can-now-talk-to-each-other</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T10:41:22Z</news:publication_date>
+      <news:title>Meta Muses can now talk to each other</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Meta Muses can now talk to each other</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/google-said-8216the-contract-is-breaking8217-for-websites-amid-ai-search-then-deleted-it</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T07:45:00Z</news:publication_date>
+      <news:title>Google said &amp;#8216;the contract is breaking&amp;#8217; for websites amid AI search, then deleted it</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/03/google-ai-mode-2.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Google said &amp;#8216;the contract is breaking&amp;#8217; for websites amid AI search, then deleted it</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/is-spacex039s-starship-finally-operational-yes-with-a-few-caveats</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T03:49:39Z</news:publication_date>
+      <news:title>Is SpaceX&amp;#039;s Starship finally &quot;operational&quot;? Yes, with a few caveats.</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg</image:loc>
+      <image:title>Is SpaceX&amp;#039;s Starship finally &quot;operational&quot;? Yes, with a few caveats.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/tablets/whats-new-in-androids-december-2026-google-system-updates-u-transitive-pairing</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T23:45:00Z</news:publication_date>
+      <news:title>What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2025/01/google-play-services-2.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/nvidia-scandal-propels-congress-to-crack-down-on-chip-exports</loc>
     <news:news>
       <news:publication>
@@ -33,6 +108,36 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/technology/eff039s-new-browser-extension-strips-google-and-bing-down-to-just-the-links</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T22:11:56Z</news:publication_date>
+      <news:title>EFF&amp;#039;s new browser extension strips Google and Bing down to Just the Links</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png</image:loc>
+      <image:title>EFF&amp;#039;s new browser extension strips Google and Bing down to Just the Links</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/vibe-coders-take-on-strava039s-80-year-in-sport-paywall</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T21:44:38Z</news:publication_date>
+      <news:title>Vibe coders take on Strava&amp;#039;s $80 &quot;Year in Sport&quot; paywall</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg</image:loc>
+      <image:title>Vibe coders take on Strava&amp;#039;s $80 &quot;Year in Sport&quot; paywall</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/linux-74-launches-with-hdmi-21-support-for-amd-graphics-cards</loc>
     <news:news>
       <news:publication>
@@ -45,6 +150,51 @@
     <image:image>
       <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
       <image:title>Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/avengers-doomsday-doesn039t-deserve-the-hateit039s-also-not-really-a-great-movie</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T21:31:05Z</news:publication_date>
+      <news:title>Avengers: Doomsday doesn&amp;#039;t deserve the hate—it&amp;#039;s also not really a great movie</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/doctordoom19-1152x648-1797796817.jpg</image:loc>
+      <image:title>Avengers: Doomsday doesn&amp;#039;t deserve the hate—it&amp;#039;s also not really a great movie</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/mondays-android-app-deals-and-freebies-naruto-harvest-moon-dune-reigns-more</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T21:15:31Z</news:publication_date>
+      <news:title>Monday’s Android app deals and freebies: NARUTO, Harvest Moon, Dune, Reigns, more</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-292062.webp?w=1600</image:loc>
+      <image:title>Monday’s Android app deals and freebies: NARUTO, Harvest Moon, Dune, Reigns, more</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/when-ai-can-outthink-us-what-still-makes-humans-special</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T21:08:03Z</news:publication_date>
+      <news:title>When AI can outthink us, what still makes humans special?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg</image:loc>
+      <image:title>When AI can outthink us, what still makes humans special?</image:title>
     </image:image>
   </url>
   <url>
@@ -63,6 +213,66 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/technology/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T20:29:59Z</news:publication_date>
+      <news:title>Robots build solar farms as US solar power growth faces labor shortage</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg</image:loc>
+      <image:title>Robots build solar farms as US solar power growth faces labor shortage</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/google-home-update-brings-big-automations-upgrade-nest-cam-video-improvements</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T19:15:00Z</news:publication_date>
+      <news:title>Google Home update brings big Automations upgrade, Nest Cam video improvements</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/05/google-home-ask-home-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Google Home update brings big Automations upgrade, Nest Cam video improvements</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/private-companies-will-land-astronauts-on-the-moon-but-who039s-calling-the-shots</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T19:11:18Z</news:publication_date>
+      <news:title>Private companies will land astronauts on the Moon. But who&amp;#039;s calling the shots?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2017/04/13-230-1152x648.jpg</image:loc>
+      <image:title>Private companies will land astronauts on the Moon. But who&amp;#039;s calling the shots?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/democrats-want-to-expose-terms-of-shady-trump-deals-buying-stakes-in-tech-firms</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T19:08:04Z</news:publication_date>
+      <news:title>Democrats want to expose terms of shady Trump deals buying stakes in tech firms</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2199394726-1152x648.jpg</image:loc>
+      <image:title>Democrats want to expose terms of shady Trump deals buying stakes in tech firms</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/anthropic-debuts-new-models-with-controversial-restrictions-on-ai-research</loc>
     <news:news>
       <news:publication>
@@ -75,6 +285,21 @@
     <image:image>
       <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
       <image:title>Anthropic debuts new models with controversial restrictions on AI research</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/google-confirms-cars-that-support-android-auto-video-apps-and-how-to-check</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:30:00Z</news:publication_date>
+      <news:title>Google confirms cars that support Android Auto video apps and how to check</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/YouTube-for-Android-Auto-3.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Google confirms cars that support Android Auto video apps and how to check</image:title>
     </image:image>
   </url>
   <url>
@@ -765,96 +990,6 @@
     <image:image>
       <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/weekly-deals-uk-18/gsmarena_uk1.jpg</image:loc>
       <image:title>Deals: Xiaomi 18 Pro and Pro Max, Oppo Find X10 discounted, Galaxy phones get cashback deals</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/what-drove-2026s-extraordinary-heat-and-storms-el-nio-is-only-part-of-the-answer</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T12:05:36Z</news:publication_date>
-      <news:title>What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg</image:loc>
-      <image:title>What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-search-can-edit-your-photos-with-ai-here8217s-how-to-use-it</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T12:00:19Z</news:publication_date>
-      <news:title>Google Search can edit your photos with AI — here&amp;#8217;s how to use it</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/06/Google-Photos-search-bar-on-Pixel-10a.jpg</image:loc>
-      <image:title>Google Search can edit your photos with AI — here&amp;#8217;s how to use it</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/openai-claims-to-have-solved-another-prestigious-millennium-prize-problem-in-mathematics</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T11:59:15Z</news:publication_date>
-      <news:title>OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/auracast-explained-how-to-broadcast-bluetooth-audio-from-your-android-phone</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T11:00:19Z</news:publication_date>
-      <news:title>Auracast explained: How to broadcast Bluetooth audio from your Android phone</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/Auracast-on-Samsung-phone-scaled.jpg</image:loc>
-      <image:title>Auracast explained: How to broadcast Bluetooth audio from your Android phone</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/weekly-poll-results-the-xiaomi-18-might-prove-more-popular-than-its-pro-sibling</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T09:01:02Z</news:publication_date>
-      <news:title>Weekly poll results: the Xiaomi 18 might prove more popular than its Pro sibling</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/weekly-poll-results-xiaomi-18/gsmarena_000.jpg</image:loc>
-      <image:title>Weekly poll results: the Xiaomi 18 might prove more popular than its Pro sibling</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/xiaomi-redmi-note-18-series-leaks-in-full</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:33:02Z</news:publication_date>
-      <news:title>Xiaomi Redmi Note 18 series leaks in full</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/11/redmi-note-18-pro-max-3c-certification/gsmarena_000.jpg</image:loc>
-      <image:title>Xiaomi Redmi Note 18 series leaks in full</image:title>
     </image:image>
   </url>
 </urlset>
