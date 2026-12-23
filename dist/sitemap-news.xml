@@ -3,6 +3,21 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/pixel-now-playing-app-rolling-out-tap-to-explore-this-song</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T01:20:04Z</news:publication_date>
+      <news:title>Pixel Now Playing app rolling out ‘Tap to explore this song’</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/03/google-pixel-now-playing-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Pixel Now Playing app rolling out ‘Tap to explore this song’</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue</loc>
     <news:news>
       <news:publication>
@@ -63,6 +78,21 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/apple-health039s-36119-lab-test-what-it-gets-right-and-wrong</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T22:24:53Z</news:publication_date>
+      <news:title>Apple Health&amp;#039;s &amp;#36;119 Lab Test: What It Gets Right and Wrong</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/12/apple-health-app.jpg</image:loc>
+      <image:title>Apple Health&amp;#039;s &amp;#36;119 Lab Test: What It Gets Right and Wrong</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/galaxy-s27-cases-provide-the-latest-piece-to-samsungs-flagship-puzzle</loc>
     <news:news>
       <news:publication>
@@ -105,6 +135,36 @@
     <image:image>
       <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/01/Garmin-Instinct-3-Solar-on-wrist.jpg</image:loc>
       <image:title>Garmin Instinct 3 Solar plunges to a new low with $200 off</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/google-and-gm-launch-a-new-gemini-powered-in-car-assistant-with-offline-support</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T21:06:16Z</news:publication_date>
+      <news:title>Google and GM launch a new Gemini-powered in-car assistant with offline support</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/OnStar-AI-Assistant-Featured.jpg</image:loc>
+      <image:title>Google and GM launch a new Gemini-powered in-car assistant with offline support</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/chromecast-with-google-tv-users-say-their-devices-keep-forgetting-volume-control-preferences</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T21:03:15Z</news:publication_date>
+      <news:title>Chromecast with Google TV users say their devices keep forgetting volume control preferences</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2024/05/Chromecast-with-Google-TV-remote-on-hand-stock-photo-2.jpg</image:loc>
+      <image:title>Chromecast with Google TV users say their devices keep forgetting volume control preferences</image:title>
     </image:image>
   </url>
   <url>
@@ -168,6 +228,21 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/x-users-are-reporting-issues-with-media-playback-update-working-again</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T19:36:16Z</news:publication_date>
+      <news:title>X users are reporting issues with media playback (Update: Working again)</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2023/09/X-logo-on-smartphone-stock-photo-aka-Twitter-4.jpg</image:loc>
+      <image:title>X users are reporting issues with media playback (Update: Working again)</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/live-action-legend-of-zelda-gets-first-trailer</loc>
     <news:news>
       <news:publication>
@@ -183,6 +258,36 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/exclusive-code-drops-baseus-bc2s-clip-on-earbuds-to-2899</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T19:20:43Z</news:publication_date>
+      <news:title>Exclusive code drops Baseus BC2s clip-on earbuds to $28.99</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/Baseus-BC2s-Clip-On-Earbuds-Featured.jpg</image:loc>
+      <image:title>Exclusive code drops Baseus BC2s clip-on earbuds to $28.99</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/samsung-galaxy-s27-could-expand-underwater-shooting-from-still-photos-to-4k-video</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T18:58:45Z</news:publication_date>
+      <news:title>Samsung Galaxy S27 could expand underwater shooting from still photos to 4K video</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2018/12/mate-20-pro-underwater-mode-hadlee.jpg</image:loc>
+      <image:title>Samsung Galaxy S27 could expand underwater shooting from still photos to 4K video</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/todays-android-app-deals-and-freebies-exit-interview-lumino-city-winter-burrow-more</loc>
     <news:news>
       <news:publication>
@@ -195,6 +300,21 @@
     <image:image>
       <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-401cad.webp?w=1600</image:loc>
       <image:title>Today’s Android app deals and freebies: Exit Interview, Lumino City, Winter Burrow, more</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/tablets/apple-seeds-revised-first-betas-of-ios-274-and-more</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T18:49:56Z</news:publication_date>
+      <news:title>Apple Seeds Revised First Betas of iOS 27.4 and More</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/12/iOS-27.4-General-Feature.jpg</image:loc>
+      <image:title>Apple Seeds Revised First Betas of iOS 27.4 and More</image:title>
     </image:image>
   </url>
   <url>
@@ -255,6 +375,36 @@
     <image:image>
       <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/9to5Google-Dec-22.webp?w=1600</image:loc>
       <image:title>Deals: Fitbit Air, Google Pixel phone $499, Googlebook $400 off, S26 Ultra up to $490 off, more</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/apple-expected-to-release-these-18-new-products-next-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T16:31:01Z</news:publication_date>
+      <news:title>Apple Expected to Release These 18 New Products Next Year</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/01/Apple-Event-Logo.jpeg</image:loc>
+      <image:title>Apple Expected to Release These 18 New Products Next Year</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/things-3-adds-mcp-support-on-iphone-ipad-and-mac</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T16:00:11Z</news:publication_date>
+      <news:title>Things 3 Adds MCP Support on iPhone, iPad, and Mac</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/12/things-3-mcp.jpg</image:loc>
+      <image:title>Things 3 Adds MCP Support on iPhone, iPad, and Mac</image:title>
     </image:image>
   </url>
   <url>
@@ -333,6 +483,21 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/new-linux-beta-supports-macbook-neo-and-m6-macs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T15:15:35Z</news:publication_date>
+      <news:title>New Linux Beta Supports MacBook Neo and M6 Macs</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/03/MacBook-Neo-Feature-Pastel-1.jpg</image:loc>
+      <image:title>New Linux Beta Supports MacBook Neo and M6 Macs</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/pixel-10-is-down-to-its-lowest-price-ever-499-even-less-than-pixel-10a</loc>
     <news:news>
       <news:publication>
@@ -360,6 +525,36 @@
     <image:image>
       <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/crkd1_d836b8.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
       <image:title>Cheap stuff that doesn’t suck, take 4</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/apple039s-christmas-gift-shipping-deadline-is-today</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T14:37:23Z</news:publication_date>
+      <news:title>Apple&amp;#039;s Christmas Gift Shipping Deadline Is Today</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2024/11/Apple-Logo-Gift-feature.jpg</image:loc>
+      <image:title>Apple&amp;#039;s Christmas Gift Shipping Deadline Is Today</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/apple-forced-to-declare-app-store-violations-on-its-own-website</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T14:31:41Z</news:publication_date>
+      <news:title>Apple Forced to Declare App Store Violations on Its Own Website</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2021/08/General-App-Store-South-Korea-Feature-Feature.jpg</image:loc>
+      <image:title>Apple Forced to Declare App Store Violations on Its Own Website</image:title>
     </image:image>
   </url>
   <url>
@@ -825,141 +1020,6 @@
     <image:image>
       <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/10/gemini-overlay-sparkle-bubble-animation-ask-gemini-text-box-vivo-x300-ultra.jpg</image:loc>
       <image:title>Gemini’s floating overlay on Android could soon feel more like a proper chat</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/samsung-galaxy-phones-could-soon-get-a-8216hey-chatgpt8217-wake-word</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T04:40:49Z</news:publication_date>
-      <news:title>Samsung Galaxy phones could soon get a &amp;#8216;Hey ChatGPT&amp;#8217; wake word</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/05/Open-AI-ChatGPT-logo-on-phone-stock-photo-8.jpg</image:loc>
-      <image:title>Samsung Galaxy phones could soon get a &amp;#8216;Hey ChatGPT&amp;#8217; wake word</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/samsung-might-have-already-started-working-on-the-galaxy-s27-fe</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T04:33:02Z</news:publication_date>
-      <news:title>Samsung might have already started working on the Galaxy S27 FE</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-s27-fe-development/gsmarena_001.jpg</image:loc>
-      <image:title>Samsung might have already started working on the Galaxy S27 FE</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/openai-says-an-experimental-ai-model-unexpectedly-trained-a-daughter-and-wrote-poetry</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T02:03:04Z</news:publication_date>
-      <news:title>OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/moto-razr-flex-pictured-next-to-iphone-duo-vivo-s70-arrives-week-51-in-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T01:32:02Z</news:publication_date>
-      <news:title>Moto Razr Flex pictured next to iPhone Duo, vivo S70 arrives, Week 51 in review</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/week-51/gsmarena_000.jpg</image:loc>
-      <image:title>Moto Razr Flex pictured next to iPhone Duo, vivo S70 arrives, Week 51 in review</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/5-important-microsoft-365-security-settings-you-should-set-up</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T01:30:00Z</news:publication_date>
-      <news:title>5 important Microsoft 365 security settings you should set up</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/5-important-microsoft-365-security-settings-you-should-set-up/l-intro-1797253399.jpg</image:loc>
-      <image:title>5 important Microsoft 365 security settings you should set up</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/this-website-sells-apple-products-you-cant-buy-from-apple-itself</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T01:00:00Z</news:publication_date>
-      <news:title>This website sells Apple products you can&apos;t buy from Apple itself</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/this-website-sells-apple-products-you-cant-buy-from-apple-itself/l-intro-1797000690.jpg</image:loc>
-      <image:title>This website sells Apple products you can&apos;t buy from Apple itself</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/how-you-can-give-your-old-apple-watch-a-new-purpose-around-your-home</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T00:30:00Z</news:publication_date>
-      <news:title>How you can give your old Apple Watch a new purpose around your home</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/how-you-can-give-your-old-apple-watch-a-new-purpose-around-your-home/l-intro-1796841349.jpg</image:loc>
-      <image:title>How you can give your old Apple Watch a new purpose around your home</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/8-popular-90s-gadgets-you-can-still-experience-today</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T00:15:00Z</news:publication_date>
-      <news:title>8 popular &apos;90s gadgets you can still experience today</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/8-popular-90s-gadgets-you-can-still-experience-today/l-intro-1797271722.jpg</image:loc>
-      <image:title>8 popular &apos;90s gadgets you can still experience today</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/how-to-back-up-your-android-phone-files-to-a-usb-flash-drive</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T00:00:00Z</news:publication_date>
-      <news:title>How to back up your Android phone files to a USB flash drive</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/how-to-back-up-your-android-phone-files-to-a-usb-flash-drive/l-intro-1796826571.jpg</image:loc>
-      <image:title>How to back up your Android phone files to a USB flash drive</image:title>
     </image:image>
   </url>
 </urlset>
