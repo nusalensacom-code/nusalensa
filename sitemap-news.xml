@@ -3,6 +3,141 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/technology/in-memoriam-clint-eastwood</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T23:10:59Z</news:publication_date>
+      <news:title>In Memoriam: Clint Eastwood</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg</image:loc>
+      <image:title>In Memoriam: Clint Eastwood</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/aether-wants-to-bring-android-apps-to-macs-without-relying-on-emulators</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T22:35:31Z</news:publication_date>
+      <news:title>Aether wants to bring Android apps to Macs without relying on emulators</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2023/07/apple-macbook-air-15-inch-launchpad-with-motorola-razr-plus.jpg</image:loc>
+      <image:title>Aether wants to bring Android apps to Macs without relying on emulators</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/spacex-says-it-deliberately-slowed-starlink-in-ukraine-to-prevent-misuse</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T21:40:44Z</news:publication_date>
+      <news:title>SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/tesla-delivers-first-steering-wheel-less-cybercab-to-private-buyer</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T21:09:22Z</news:publication_date>
+      <news:title>Tesla delivers first steering-wheel-less Cybercab to private buyer</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Tesla delivers first steering-wheel-less Cybercab to private buyer</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/roku-is-pushing-fox-streaming-apps-hard-on-home-screen-after-22-billion-acquistion</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T21:06:02Z</news:publication_date>
+      <news:title>Roku is pushing Fox streaming apps hard on home screen after $22 billion acquistion</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/07/roku-updates-discovery.jpg</image:loc>
+      <image:title>Roku is pushing Fox streaming apps hard on home screen after $22 billion acquistion</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T21:00:50Z</news:publication_date>
+      <news:title>Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg</image:loc>
+      <image:title>Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/youtube-users-report-endless-buffering-and-painfully-low-video-quality</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T20:26:01Z</news:publication_date>
+      <news:title>YouTube users report endless buffering and painfully low video quality</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/05/youtube-app-logo-close-up-android-phone-scaled.jpg</image:loc>
+      <image:title>YouTube users report endless buffering and painfully low video quality</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/motorola8217s-recently-released-ma2-wireless-android-auto-adapter-is-already-discounted</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:40:09Z</news:publication_date>
+      <news:title>Motorola&amp;#8217;s recently released MA2 wireless Android Auto adapter is already discounted</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/motorola-ma2-4.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Motorola&amp;#8217;s recently released MA2 wireless Android Auto adapter is already discounted</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/lawnchair-the-pixel-launcher-for-everyone-gets-major-update-with-m3e-tablet-038-foldable-support-more</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:15:00Z</news:publication_date>
+      <news:title>Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet &amp;#038; foldable support, more</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/lawnchair-launcher-16.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet &amp;#038; foldable support, more</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/europe039s-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury</loc>
     <news:news>
       <news:publication>
@@ -45,6 +180,21 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg</image:loc>
       <image:title>&quot;Avoid Americanisms&quot;: Drowning in AI complaints, UK judge suggests better prompts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/youtube-music-rolling-out-fullscreen-cover-art-library-pinning</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:08:15Z</news:publication_date>
+      <news:title>YouTube Music rolling out fullscreen cover art, Library pinning</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2023/03/youtube-music-logo-circle-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>YouTube Music rolling out fullscreen cover art, Library pinning</image:title>
     </image:image>
   </url>
   <url>
@@ -93,6 +243,51 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/oppo-find-n7-reportedly-launches-globally-in-early-2027-with-wide-fold-8-and-iphone-duo-shape</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:15:00Z</news:publication_date>
+      <news:title>Oppo Find N7 reportedly launches globally in early 2027 with wide Fold 8 and iPhone Duo shape</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/04/oppo-find-n6-2.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Oppo Find N7 reportedly launches globally in early 2027 with wide Fold 8 and iPhone Duo shape</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/chromebooks-are-being-cleared-out-at-up-to-50-off</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:05:00Z</news:publication_date>
+      <news:title>Chromebooks are being cleared out at up to 50% off</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2025/09/acer-chromebook-plus-spin-514-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Chromebooks are being cleared out at up to 50% off</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/pixel-11-pro-extended-look-patience-somewhat-pays-off-if-you-want-a-samey-pixel-video</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:00:00Z</news:publication_date>
+      <news:title>Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-11-Pro-Canyon-9.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/samsungs-new-stove-will-watch-your-pot-so-it-doesnt-boil-over</loc>
     <news:news>
       <news:publication>
@@ -105,6 +300,21 @@
     <image:image>
       <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/samsung.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
       <image:title>Samsung’s new stove will watch your pot so it doesn’t boil over</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/deals-best-buy-last-minute-flash-sale-w-same-day-pickup-galaxy-watch-9-up-to-132-off-more</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:35:55Z</news:publication_date>
+      <news:title>Deals: Best Buy Last-Minute flash sale w/ same day pickup, Galaxy Watch 9 up to $132 off, more</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/9to5Google-Dec-23.webp?w=1600</image:loc>
+      <image:title>Deals: Best Buy Last-Minute flash sale w/ same day pickup, Galaxy Watch 9 up to $132 off, more</image:title>
     </image:image>
   </url>
   <url>
@@ -150,6 +360,21 @@
     <image:image>
       <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268925_What_we_built_what_we_learned_and_what_were_taking_into_2027_CVirginia2.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
       <image:title>2026, shipped</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/fitbit-air-discount-cuts-the-price-to-89-with-free-second-band-included</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T15:55:00Z</news:publication_date>
+      <news:title>Fitbit Air discount cuts the price to $89 with free second band included</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/10/Fitbit-Air-metal-mesh-band.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1400</image:loc>
+      <image:title>Fitbit Air discount cuts the price to $89 with free second band included</image:title>
     </image:image>
   </url>
   <url>
@@ -1110,216 +1335,6 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg</image:loc>
       <image:title>Is SpaceX&amp;#039;s Starship finally &quot;operational&quot;? Yes, with a few caveats.</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/tablets/whats-new-in-androids-december-2026-google-system-updates-u-transitive-pairing</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T23:45:00Z</news:publication_date>
-      <news:title>What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2025/01/google-play-services-2.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/nvidia-scandal-propels-congress-to-crack-down-on-chip-exports</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T23:05:26Z</news:publication_date>
-      <news:title>Nvidia scandal propels Congress to crack down on chip exports</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Nvidia scandal propels Congress to crack down on chip exports</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/congress-approves-warrantless-surveillance-but-swears-change-is-coming</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T22:37:01Z</news:publication_date>
-      <news:title>Congress approves warrantless surveillance — but swears change is coming</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Congress approves warrantless surveillance — but swears change is coming</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/eff039s-new-browser-extension-strips-google-and-bing-down-to-just-the-links</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T22:11:56Z</news:publication_date>
-      <news:title>EFF&amp;#039;s new browser extension strips Google and Bing down to Just the Links</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png</image:loc>
-      <image:title>EFF&amp;#039;s new browser extension strips Google and Bing down to Just the Links</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/vibe-coders-take-on-strava039s-80-year-in-sport-paywall</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T21:44:38Z</news:publication_date>
-      <news:title>Vibe coders take on Strava&amp;#039;s $80 &quot;Year in Sport&quot; paywall</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg</image:loc>
-      <image:title>Vibe coders take on Strava&amp;#039;s $80 &quot;Year in Sport&quot; paywall</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/linux-74-launches-with-hdmi-21-support-for-amd-graphics-cards</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T21:42:20Z</news:publication_date>
-      <news:title>Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/avengers-doomsday-doesn039t-deserve-the-hateit039s-also-not-really-a-great-movie</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T21:31:05Z</news:publication_date>
-      <news:title>Avengers: Doomsday doesn&amp;#039;t deserve the hate—it&amp;#039;s also not really a great movie</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/doctordoom19-1152x648-1797796817.jpg</image:loc>
-      <image:title>Avengers: Doomsday doesn&amp;#039;t deserve the hate—it&amp;#039;s also not really a great movie</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/mondays-android-app-deals-and-freebies-naruto-harvest-moon-dune-reigns-more</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T21:15:31Z</news:publication_date>
-      <news:title>Monday’s Android app deals and freebies: NARUTO, Harvest Moon, Dune, Reigns, more</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-292062.webp?w=1600</image:loc>
-      <image:title>Monday’s Android app deals and freebies: NARUTO, Harvest Moon, Dune, Reigns, more</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/when-ai-can-outthink-us-what-still-makes-humans-special</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T21:08:03Z</news:publication_date>
-      <news:title>When AI can outthink us, what still makes humans special?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg</image:loc>
-      <image:title>When AI can outthink us, what still makes humans special?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-final-images-from-nasas-mars-odyssey-orbiter-include-the-crater-curiosity-explored</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T20:50:41Z</news:publication_date>
-      <news:title>The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T20:29:59Z</news:publication_date>
-      <news:title>Robots build solar farms as US solar power growth faces labor shortage</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg</image:loc>
-      <image:title>Robots build solar farms as US solar power growth faces labor shortage</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-home-update-brings-big-automations-upgrade-nest-cam-video-improvements</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T19:15:00Z</news:publication_date>
-      <news:title>Google Home update brings big Automations upgrade, Nest Cam video improvements</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/05/google-home-ask-home-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Google Home update brings big Automations upgrade, Nest Cam video improvements</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/private-companies-will-land-astronauts-on-the-moon-but-who039s-calling-the-shots</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T19:11:18Z</news:publication_date>
-      <news:title>Private companies will land astronauts on the Moon. But who&amp;#039;s calling the shots?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2017/04/13-230-1152x648.jpg</image:loc>
-      <image:title>Private companies will land astronauts on the Moon. But who&amp;#039;s calling the shots?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/democrats-want-to-expose-terms-of-shady-trump-deals-buying-stakes-in-tech-firms</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T19:08:04Z</news:publication_date>
-      <news:title>Democrats want to expose terms of shady Trump deals buying stakes in tech firms</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2199394726-1152x648.jpg</image:loc>
-      <image:title>Democrats want to expose terms of shady Trump deals buying stakes in tech firms</image:title>
     </image:image>
   </url>
 </urlset>
