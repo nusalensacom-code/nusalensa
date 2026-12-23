@@ -3,6 +3,231 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/technology/europe039s-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:00:10Z</news:publication_date>
+      <news:title>Europe&amp;#039;s BepiColombo spacecraft finds another obstacle on rocky ride to Mercury</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg</image:loc>
+      <image:title>Europe&amp;#039;s BepiColombo spacecraft finds another obstacle on rocky ride to Mercury</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/the-kobo-libra-colour-is-a-great-kindle-alternative-thats-30-off-today</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:47:35Z</news:publication_date>
+      <news:title>The Kobo Libra Colour is a great Kindle alternative that’s $30 off today</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25382590/S8___LIBRA_HERO_MARK_UPS___EN.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>The Kobo Libra Colour is a great Kindle alternative that’s $30 off today</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:30:32Z</news:publication_date>
+      <news:title>&quot;Avoid Americanisms&quot;: Drowning in AI complaints, UK judge suggests better prompts</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg</image:loc>
+      <image:title>&quot;Avoid Americanisms&quot;: Drowning in AI complaints, UK judge suggests better prompts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/hundreds-of-papers-include-randomly-generated-data</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:50:51Z</news:publication_date>
+      <news:title>Hundreds of papers include randomly generated data</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg</image:loc>
+      <image:title>Hundreds of papers include randomly generated data</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:22:03Z</news:publication_date>
+      <news:title>Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg</image:loc>
+      <image:title>Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/roku039s-home-screen-is-recommending-fox-apps-following-acquisition</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:20:38Z</news:publication_date>
+      <news:title>Roku&amp;#039;s home screen is recommending Fox apps following acquisition</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg</image:loc>
+      <image:title>Roku&amp;#039;s home screen is recommending Fox apps following acquisition</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/samsungs-new-stove-will-watch-your-pot-so-it-doesnt-boil-over</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:46:55Z</news:publication_date>
+      <news:title>Samsung’s new stove will watch your pot so it doesn’t boil over</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/samsung.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Samsung’s new stove will watch your pot so it doesn’t boil over</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/anthropics-ai-models-could-get-better-at-evading-oversight-safety-researchers-warn</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:07:21Z</news:publication_date>
+      <news:title>Anthropic’s AI models could get better at evading oversight, safety researchers warn</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Anthropic’s AI models could get better at evading oversight, safety researchers warn</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/us-ai-regulations-from-principles-to-a-lack-of-actions</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:01:07Z</news:publication_date>
+      <news:title>US AI regulations, from principles to (a lack of) actions</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg</image:loc>
+      <image:title>US AI regulations, from principles to (a lack of) actions</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/2026-shipped</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:00:00Z</news:publication_date>
+      <news:title>2026, shipped</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268925_What_we_built_what_we_learned_and_what_were_taking_into_2027_CVirginia2.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>2026, shipped</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T15:34:47Z</news:publication_date>
+      <news:title>Starship’s triumph in Texas this week is a victory for NASA, too</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16-1152x648.jpeg</image:loc>
+      <image:title>Starship’s triumph in Texas this week is a victory for NASA, too</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/pikmin-4-is-one-of-nintendos-best-switch-games-and-its-20-off</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T15:15:42Z</news:publication_date>
+      <news:title>Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/vergepikmin4.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/claude-is-refusing-to-do-a-ton-of-math-now</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T15:13:22Z</news:publication_date>
+      <news:title>Claude is refusing to do a ton of math now</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Claude is refusing to do a ton of math now</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/werwulf-is-robert-eggers-nastiest-nightmare-yet</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T15:00:00Z</news:publication_date>
+      <news:title>Werwulf is Robert Eggers’ nastiest nightmare yet</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/4251_D053_00167_R.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Werwulf is Robert Eggers’ nastiest nightmare yet</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/friends-ai-pendant-is-now-999-per-month</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T14:03:21Z</news:publication_date>
+      <news:title>Friend’s AI pendant is now $999 per month</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Friend’s AI pendant is now $999 per month</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/spotify-could-soon-let-you-clip-and-share-your-favorite-part-of-a-song-or-music-video</loc>
     <news:news>
       <news:publication>
@@ -1095,66 +1320,6 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2199394726-1152x648.jpg</image:loc>
       <image:title>Democrats want to expose terms of shady Trump deals buying stakes in tech firms</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/anthropic-debuts-new-models-with-controversial-restrictions-on-ai-research</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T19:00:00Z</news:publication_date>
-      <news:title>Anthropic debuts new models with controversial restrictions on AI research</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Anthropic debuts new models with controversial restrictions on AI research</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-confirms-cars-that-support-android-auto-video-apps-and-how-to-check</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T18:30:00Z</news:publication_date>
-      <news:title>Google confirms cars that support Android Auto video apps and how to check</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/YouTube-for-Android-Auto-3.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Google confirms cars that support Android Auto video apps and how to check</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-kindle-paperwhite-is-still-on-sale-for-an-all-time-low-ahead-of-christmas</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:57:29Z</news:publication_date>
-      <news:title>The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0122.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/coinbase-customers-identity-verification-data-was-exposed-in-a-data-breach</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:22:16Z</news:publication_date>
-      <news:title>Coinbase customers’ identity verification data was exposed in a data breach</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Coinbase customers’ identity verification data was exposed in a data breach</image:title>
     </image:image>
   </url>
 </urlset>
