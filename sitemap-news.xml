@@ -3,6 +3,186 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/spotify-could-soon-let-you-clip-and-share-your-favorite-part-of-a-song-or-music-video</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:10:02Z</news:publication_date>
+      <news:title>Spotify could soon let you clip and share your favorite part of a song or music video</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2024/12/Spotify-Wrapped-2024-logo-lying-down.jpg</image:loc>
+      <image:title>Spotify could soon let you clip and share your favorite part of a song or music video</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:00:55Z</news:publication_date>
+      <news:title>Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Permitting_Bill_Protest_Section106Coaltion-1152x648.jpg</image:loc>
+      <image:title>Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/ars-technica039s-top-video-games-of-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:00:48Z</news:publication_date>
+      <news:title>Ars Technica&amp;#039;s top video games of 2026</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-games-2026-1152x648.jpg</image:loc>
+      <image:title>Ars Technica&amp;#039;s top video games of 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/no-human-in-the-loop</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:00:00Z</news:publication_date>
+      <news:title>No human in the loop</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>No human in the loop</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/new-galaxy-s23-fe-one-ui-9-beta-builds-suggest-android-17-is-still-on-course-update-it8217s-live</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T11:42:44Z</news:publication_date>
+      <news:title>New Galaxy S23 FE One UI 9 beta builds suggest Android 17 is still on course (Update: It&amp;#8217;s live)</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2023/11/Galaxy-S23-FE-6.jpg</image:loc>
+      <image:title>New Galaxy S23 FE One UI 9 beta builds suggest Android 17 is still on course (Update: It&amp;#8217;s live)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/geminis-new-google-messages-integration-can-search-and-summarize-your-texts</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T11:32:35Z</news:publication_date>
+      <news:title>Gemini’s new Google Messages integration can search and summarize your texts</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/11/gemini-logo-november-2025-1-scaled.jpg</image:loc>
+      <image:title>Gemini’s new Google Messages integration can search and summarize your texts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/chatgpt-could-soon-let-you-summon-your-dot-with-your-android-phones-power-button</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T11:05:43Z</news:publication_date>
+      <news:title>ChatGPT could soon let you summon your Dot with your Android phone’s power button</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2023/08/ChatGPT-Android-app-play-store.jpg</image:loc>
+      <image:title>ChatGPT could soon let you summon your Dot with your Android phone’s power button</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/my-pixel-just-dug-up-years-old-files-i-forgot-existed-and-it8217s-surprisingly-useful</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T11:00:31Z</news:publication_date>
+      <news:title>My Pixel just dug up years-old files I forgot existed, and it&amp;#8217;s surprisingly useful</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/The-search-widget-in-a-Pixel-8-Pros-app-drawer-scaled.jpg</image:loc>
+      <image:title>My Pixel just dug up years-old files I forgot existed, and it&amp;#8217;s surprisingly useful</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/md-companion-is-a-new-emulator-that-gives-your-sega-genesis-games-the-dual-screen-treatment</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:52:41Z</news:publication_date>
+      <news:title>MD Companion is a new emulator that gives your Sega Genesis games the dual-screen treatment</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/MD-Companion-Sega-Genesis-emulator-on-Retroid-Pocket-Duo-scaled-e1798023249940-500w-260h.jpg</image:loc>
+      <image:title>MD Companion is a new emulator that gives your Sega Genesis games the dual-screen treatment</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/this-99-phone-has-a-vibe-codable-os</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:39:56Z</news:publication_date>
+      <news:title>This $99 phone has a vibe-codable OS</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>This $99 phone has a vibe-codable OS</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/vivo-could-be-working-on-a-phone-with-a-massive-15000mah-battery-3x-that-of-the-galaxy-s26-ultra</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:32:53Z</news:publication_date>
+      <news:title>vivo could be working on a phone with a massive 15,000mAh battery, 3x that of the Galaxy S26 Ultra</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/10/vivo-x-fold-6-galaxy-z-fold-8-11-e1791395492360-500w-260h.jpg</image:loc>
+      <image:title>vivo could be working on a phone with a massive 15,000mAh battery, 3x that of the Galaxy S26 Ultra</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/most-of-you-would-buy-a-new-nvidia-shield-tv-tomorrow-with-one-catch</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:00:10Z</news:publication_date>
+      <news:title>Most of you would buy a new NVIDIA Shield TV tomorrow, with one catch</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2017/02/nvidia-shield-tv-2017-review-aa-17-of-19-console.jpg</image:loc>
+      <image:title>Most of you would buy a new NVIDIA Shield TV tomorrow, with one catch</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/pixel-now-playing-app-rolling-out-tap-to-explore-this-song</loc>
     <news:news>
       <news:publication>
@@ -975,51 +1155,6 @@
     <image:image>
       <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
       <image:title>Coinbase customers’ identity verification data was exposed in a data breach</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/motorola-razr-flex-27-looks-stunning-in-new-hands-on-video-ahead-of-ces-launch-update-another-one</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T06:30:06Z</news:publication_date>
-      <news:title>Motorola Razr Flex 27 looks stunning in new hands-on video ahead of CES launch (Update: Another one)</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/Razr-flex-27-14.jpg</image:loc>
-      <image:title>Motorola Razr Flex 27 looks stunning in new hands-on video ahead of CES launch (Update: Another one)</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/motorola-signature-27-isnt-available-via-carriers-grapheneos-team-says-it8217s-for-the-best</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T06:13:43Z</news:publication_date>
-      <news:title>Motorola Signature 27 isn’t available via carriers, GrapheneOS team says it&amp;#8217;s for the best</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-sunlight-glimmer-scaled.jpg</image:loc>
-      <image:title>Motorola Signature 27 isn’t available via carriers, GrapheneOS team says it&amp;#8217;s for the best</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/geminis-floating-overlay-on-android-could-soon-feel-more-like-a-proper-chat</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T05:37:41Z</news:publication_date>
-      <news:title>Gemini’s floating overlay on Android could soon feel more like a proper chat</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/10/gemini-overlay-sparkle-bubble-animation-ask-gemini-text-box-vivo-x300-ultra.jpg</image:loc>
-      <image:title>Gemini’s floating overlay on Android could soon feel more like a proper chat</image:title>
     </image:image>
   </url>
 </urlset>
