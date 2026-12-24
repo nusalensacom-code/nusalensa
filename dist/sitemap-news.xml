@@ -3,6 +3,171 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/technology/celebrate-nature039s-wild-and-wacky-creatures-with-animal-oddballs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T18:44:38Z</news:publication_date>
+      <news:title>Celebrate nature&amp;#039;s wild and wacky creatures with Animal Oddballs</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg</image:loc>
+      <image:title>Celebrate nature&amp;#039;s wild and wacky creatures with Animal Oddballs</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/this-custom-rom-wants-to-make-everyday-android-apps-work-better-on-e-ink-screens</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T18:07:54Z</news:publication_date>
+      <news:title>This custom ROM wants to make everyday Android apps work better on E-Ink screens</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/09/E-Ink-Devices-Reading-scaled.jpg</image:loc>
+      <image:title>This custom ROM wants to make everyday Android apps work better on E-Ink screens</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/rabbit-r1-gets-a-rebirth-with-os3-software-overhaul</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T18:00:00Z</news:publication_date>
+      <news:title>Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/pebble-smartwatch-reboot-gets-a-major-update-with-8216find-my-phone8217-dark-mode-more</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T17:40:00Z</news:publication_date>
+      <news:title>Pebble smartwatch reboot gets a major update with &amp;#8216;Find My Phone,&amp;#8217; dark mode, more</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/01/pebble-time-2-7.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Pebble smartwatch reboot gets a major update with &amp;#8216;Find My Phone,&amp;#8217; dark mode, more</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/nothing-officially-teases-cheaper-phone-4c-says-it-8216won8217t-be-for-everyone8217</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T15:45:00Z</news:publication_date>
+      <news:title>Nothing officially teases cheaper Phone (4c), says it &amp;#8216;won&amp;#8217;t be for everyone&amp;#8217;</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/nothing-phone-4c-teaser.jpeg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Nothing officially teases cheaper Phone (4c), says it &amp;#8216;won&amp;#8217;t be for everyone&amp;#8217;</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/aqaras-feature-rich-smart-thermostat-is-25-percent-off-for-today-only</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T15:30:00Z</news:publication_date>
+      <news:title>Aqara’s feature-rich smart thermostat is 25 percent off for today only</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Aqaras-Thermostat-Hub-W200-Deal-Image.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Aqara’s feature-rich smart thermostat is 25 percent off for today only</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T15:00:23Z</news:publication_date>
+      <news:title>A spacecraft looked back at Earth to see how to spot oceans on exoplanets</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg</image:loc>
+      <image:title>A spacecraft looked back at Earth to see how to spot oceans on exoplanets</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/meta-employees-knew-ai-answers-might-drive-traffic-away-from-publishers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T13:08:03Z</news:publication_date>
+      <news:title>Meta employees knew AI answers might ‘drive traffic away from publishers’</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Meta employees knew AI answers might ‘drive traffic away from publishers’</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/the-best-tech-of-2026-wasn039t-the-stuff-companies-wanted-me-to-buy</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T13:00:41Z</news:publication_date>
+      <news:title>The best tech of 2026 wasn&amp;#039;t the stuff companies wanted me to buy</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg</image:loc>
+      <image:title>The best tech of 2026 wasn&amp;#039;t the stuff companies wanted me to buy</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/here-are-25-thoughtful-digital-gifts-you-can-still-pick-up-before-christmas</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T13:00:00Z</news:publication_date>
+      <news:title>Here are 25 thoughtful digital gifts you can still pick up before Christmas</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/star-wars-ahsoka-season-2-first-look-stills-01_a627b860.jpeg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Here are 25 thoughtful digital gifts you can still pick up before Christmas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T12:34:55Z</news:publication_date>
+      <news:title>Meta ordered to stop selling smart glasses in the Netherlands</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Meta ordered to stop selling smart glasses in the Netherlands</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/oled-displays-for-11-inch-ipad-air-reportedly-enter-mass-production</loc>
     <news:news>
       <news:publication>
@@ -1215,381 +1380,6 @@
     <image:image>
       <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/Baseus-BC2s-Clip-On-Earbuds-Featured.jpg</image:loc>
       <image:title>Exclusive code drops Baseus BC2s clip-on earbuds to $28.99</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/samsung-galaxy-s27-could-expand-underwater-shooting-from-still-photos-to-4k-video</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T18:58:45Z</news:publication_date>
-      <news:title>Samsung Galaxy S27 could expand underwater shooting from still photos to 4K video</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2018/12/mate-20-pro-underwater-mode-hadlee.jpg</image:loc>
-      <image:title>Samsung Galaxy S27 could expand underwater shooting from still photos to 4K video</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/todays-android-app-deals-and-freebies-exit-interview-lumino-city-winter-burrow-more</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T18:56:54Z</news:publication_date>
-      <news:title>Today’s Android app deals and freebies: Exit Interview, Lumino City, Winter Burrow, more</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-401cad.webp?w=1600</image:loc>
-      <image:title>Today’s Android app deals and freebies: Exit Interview, Lumino City, Winter Burrow, more</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/tablets/apple-seeds-revised-first-betas-of-ios-274-and-more</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T18:49:56Z</news:publication_date>
-      <news:title>Apple Seeds Revised First Betas of iOS 27.4 and More</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2026/12/iOS-27.4-General-Feature.jpg</image:loc>
-      <image:title>Apple Seeds Revised First Betas of iOS 27.4 and More</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/steams-winter-sale-is-a-great-chance-to-grab-some-of-our-favorite-games-of-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T17:49:44Z</news:publication_date>
-      <news:title>Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T17:20:26Z</news:publication_date>
-      <news:title>Congress just made it a lot harder for Trump to keep his trade truce with China</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg</image:loc>
-      <image:title>Congress just made it a lot harder for Trump to keep his trade truce with China</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T16:58:32Z</news:publication_date>
-      <news:title>Leaked Motorola Moto AI Pin uses a physical cover to block the camera</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Moto-AI-Pin-Leak-4.webp?w=1200</image:loc>
-      <image:title>Leaked Motorola Moto AI Pin uses a physical cover to block the camera</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/deals-fitbit-air-google-pixel-phone-499-googlebook-400-off-s26-ultra-up-to-490-off-more</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T16:46:47Z</news:publication_date>
-      <news:title>Deals: Fitbit Air, Google Pixel phone $499, Googlebook $400 off, S26 Ultra up to $490 off, more</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/9to5Google-Dec-22.webp?w=1600</image:loc>
-      <image:title>Deals: Fitbit Air, Google Pixel phone $499, Googlebook $400 off, S26 Ultra up to $490 off, more</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/apple-expected-to-release-these-18-new-products-next-year</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T16:31:01Z</news:publication_date>
-      <news:title>Apple Expected to Release These 18 New Products Next Year</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2026/01/Apple-Event-Logo.jpeg</image:loc>
-      <image:title>Apple Expected to Release These 18 New Products Next Year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/things-3-adds-mcp-support-on-iphone-ipad-and-mac</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T16:00:11Z</news:publication_date>
-      <news:title>Things 3 Adds MCP Support on iPhone, iPad, and Mac</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2026/12/things-3-mcp.jpg</image:loc>
-      <image:title>Things 3 Adds MCP Support on iPhone, iPad, and Mac</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/amazon-is-now-knocking-more-than-80-percent-off-select-streaming-services</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T16:00:00Z</news:publication_date>
-      <news:title>Amazon is now knocking more than 80 percent off select streaming services</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IWTV_S2_LESTAT_LH_0704_0847_RT-e1719353582863.webp?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Amazon is now knocking more than 80 percent off select streaming services</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google8217s-pixel-11-series-is-getting-a-price-hike-in-2027-but-not-for-everyone</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T15:45:00Z</news:publication_date>
-      <news:title>Google&amp;#8217;s Pixel 11 series is getting a price hike in 2027, but not for everyone</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-11-Pro-Hilight-3.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Google&amp;#8217;s Pixel 11 series is getting a price hike in 2027, but not for everyone</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/samsung-ceo-tm-roh-teases-agentic-ai-for-tvs-and-appliances-without-naming-products</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T15:25:36Z</news:publication_date>
-      <news:title>Samsung CEO TM Roh teases agentic AI for TVs and appliances without naming products</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/07/samsung-tm-roh.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Samsung CEO TM Roh teases agentic AI for TVs and appliances without naming products</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/uh-ohcongress-is-no-longer-reaffirming-support-for-its-favorite-rocket</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T15:22:25Z</news:publication_date>
-      <news:title>Uh-oh—Congress is no longer reaffirming support for its favorite rocket</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink-1152x648.jpg</image:loc>
-      <image:title>Uh-oh—Congress is no longer reaffirming support for its favorite rocket</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/ftc-sues-roblox-for-allegedly-misleading-parents-about-child-safety</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T15:19:40Z</news:publication_date>
-      <news:title>FTC sues Roblox for allegedly misleading parents about child safety</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>FTC sues Roblox for allegedly misleading parents about child safety</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/new-linux-beta-supports-macbook-neo-and-m6-macs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T15:15:35Z</news:publication_date>
-      <news:title>New Linux Beta Supports MacBook Neo and M6 Macs</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2026/03/MacBook-Neo-Feature-Pastel-1.jpg</image:loc>
-      <image:title>New Linux Beta Supports MacBook Neo and M6 Macs</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/pixel-10-is-down-to-its-lowest-price-ever-499-even-less-than-pixel-10a</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T15:15:00Z</news:publication_date>
-      <news:title>Pixel 10 is down to its lowest price ever, $499 – even less than Pixel 10a</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2025/10/Pixel-10-Camera.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Pixel 10 is down to its lowest price ever, $499 – even less than Pixel 10a</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/cheap-stuff-that-doesnt-suck-take-4</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T14:44:11Z</news:publication_date>
-      <news:title>Cheap stuff that doesn’t suck, take 4</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/crkd1_d836b8.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Cheap stuff that doesn’t suck, take 4</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/apple039s-christmas-gift-shipping-deadline-is-today</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T14:37:23Z</news:publication_date>
-      <news:title>Apple&amp;#039;s Christmas Gift Shipping Deadline Is Today</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2024/11/Apple-Logo-Gift-feature.jpg</image:loc>
-      <image:title>Apple&amp;#039;s Christmas Gift Shipping Deadline Is Today</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/apple-forced-to-declare-app-store-violations-on-its-own-website</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T14:31:41Z</news:publication_date>
-      <news:title>Apple Forced to Declare App Store Violations on Its Own Website</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2021/08/General-App-Store-South-Korea-Feature-Feature.jpg</image:loc>
-      <image:title>Apple Forced to Declare App Store Violations on Its Own Website</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T14:12:21Z</news:publication_date>
-      <news:title>&quot;Pervert glasses&quot; are just the start of the wearable surveillance nightmare</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238095372-1152x648.jpg</image:loc>
-      <image:title>&quot;Pervert glasses&quot; are just the start of the wearable surveillance nightmare</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/hyrule-comes-to-life-in-the-first-legend-of-zelda-movie-trailer</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T14:09:36Z</news:publication_date>
-      <news:title>Hyrule comes to life in the first Legend of Zelda movie trailer</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Hyrule comes to life in the first Legend of Zelda movie trailer</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/a-gift-guide-for-the-tech-nerd-who-already-has-everything</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T13:45:00Z</news:publication_date>
-      <news:title>A gift guide for the tech nerd who already has everything</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gifts-for-tech-nerds.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>A gift guide for the tech nerd who already has everything</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/google-admits-ai-search-is-making-far-fewer-people-visit-websites</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T13:27:18Z</news:publication_date>
-      <news:title>Google admits AI search is making ‘far fewer people’ visit websites</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Google admits AI search is making ‘far fewer people’ visit websites</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/xbox-is-down-stopping-users-from-signing-in-and-playing-games</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T13:07:33Z</news:publication_date>
-      <news:title>Xbox is down, stopping users from signing in and playing games</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Xbox is down, stopping users from signing in and playing games</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-arc-browser-is-dead-its-also-everywhere</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T13:00:00Z</news:publication_date>
-      <news:title>The Arc browser is dead. It’s also everywhere</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The Arc browser is dead. It’s also everywhere</image:title>
     </image:image>
   </url>
 </urlset>
