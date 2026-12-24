@@ -3,6 +3,21 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/apple-offering-free-two-hour-delivery-until-noon-tomorrow</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T00:10:57Z</news:publication_date>
+      <news:title>Apple Offering Free Two-Hour Delivery Until Noon Tomorrow</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2024/11/Apple-Logo-Gift-feature.jpg</image:loc>
+      <image:title>Apple Offering Free Two-Hour Delivery Until Noon Tomorrow</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/in-memoriam-clint-eastwood</loc>
     <news:news>
       <news:publication>
@@ -108,6 +123,21 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/galaxy-fit-4-retail-leak-shares-images-and-spec-details</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:43:53Z</news:publication_date>
+      <news:title>Galaxy Fit 4 retail leak shares images and spec details</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/Samsung-Galaxy-Fit-4-render.jpg</image:loc>
+      <image:title>Galaxy Fit 4 retail leak shares images and spec details</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/motorola8217s-recently-released-ma2-wireless-android-auto-adapter-is-already-discounted</loc>
     <news:news>
       <news:publication>
@@ -123,6 +153,21 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/phones/feel-the-bass-for-90-less-with-skullcandy-crusher-540-active</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:35:22Z</news:publication_date>
+      <news:title>Feel the bass for $90 less with Skullcandy Crusher 540 Active</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/09/Skullcandy-Crusher-540-Active-Wireless-Headphones-Press-Image.jpg</image:loc>
+      <image:title>Feel the bass for $90 less with Skullcandy Crusher 540 Active</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/lawnchair-the-pixel-launcher-for-everyone-gets-major-update-with-m3e-tablet-038-foldable-support-more</loc>
     <news:news>
       <news:publication>
@@ -135,6 +180,21 @@
     <image:image>
       <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/lawnchair-launcher-16.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
       <image:title>Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet &amp;#038; foldable support, more</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/gemini-users-report-a-strange-voice-change-when-setting-alarms</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:04:34Z</news:publication_date>
+      <news:title>Gemini users report a strange voice change when setting alarms</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/03/Google-Pixel-clock-app-alarms-scaled.jpg</image:loc>
+      <image:title>Gemini users report a strange voice change when setting alarms</image:title>
     </image:image>
   </url>
   <url>
@@ -180,6 +240,36 @@
     <image:image>
       <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg</image:loc>
       <image:title>&quot;Avoid Americanisms&quot;: Drowning in AI complaints, UK judge suggests better prompts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/gemini-and-claude-are-chipping-away-at-chatgpts-lead</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:26:34Z</news:publication_date>
+      <news:title>Gemini and Claude are chipping away at ChatGPT’s lead</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/08/chatgpt-gemini-claude-app-icons-pixel-phone-3-scaled.jpg</image:loc>
+      <image:title>Gemini and Claude are chipping away at ChatGPT’s lead</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/samsung-wallet-is-working-on-a-glass-like-redesign-with-a-new-search-button</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:09:41Z</news:publication_date>
+      <news:title>Samsung Wallet is working on a glass-like redesign with a new search button</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2022/07/Samsung-Wallet-stock-photos-2.jpg</image:loc>
+      <image:title>Samsung Wallet is working on a glass-like redesign with a new search button</image:title>
     </image:image>
   </url>
   <url>
@@ -1320,21 +1410,6 @@
     <image:image>
       <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/03/google-ai-mode-2.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
       <image:title>Google said &amp;#8216;the contract is breaking&amp;#8217; for websites amid AI search, then deleted it</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/is-spacex039s-starship-finally-operational-yes-with-a-few-caveats</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T03:49:39Z</news:publication_date>
-      <news:title>Is SpaceX&amp;#039;s Starship finally &quot;operational&quot;? Yes, with a few caveats.</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg</image:loc>
-      <image:title>Is SpaceX&amp;#039;s Starship finally &quot;operational&quot;? Yes, with a few caveats.</image:title>
     </image:image>
   </url>
 </urlset>
