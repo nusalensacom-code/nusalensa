@@ -3,6 +3,111 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/android-auto-workaround-brings-the-youtube-app-to-more-cars-gallery</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T16:30:00Z</news:publication_date>
+      <news:title>Android Auto workaround brings the YouTube app to more cars [Gallery]</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/youtube-android-auto-6.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Android Auto workaround brings the YouTube app to more cars [Gallery]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/google-shares-wallpapers-showing-off-the-insides-of-every-pixel-to-date-gallery</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T15:40:00Z</news:publication_date>
+      <news:title>Google shares wallpapers showing off the insides of every Pixel to date [Gallery]</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/09/pixel-11-blueprint-wallpaper.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Google shares wallpapers showing off the insides of every Pixel to date [Gallery]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/unwrapped-new-airpods-try-these-5-tips-first</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T15:00:13Z</news:publication_date>
+      <news:title>Unwrapped New AirPods? Try These 5 Tips First</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/12/airpods-pro-3-red-glitter.jpeg</image:loc>
+      <image:title>Unwrapped New AirPods? Try These 5 Tips First</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/you-install-or-try-these-apps-on-your-new-android-smartphone</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T13:29:57Z</news:publication_date>
+      <news:title>You install or try these apps on your new Android smartphone</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2023/10/Pixel-8-Pro-App-drawer-12.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>You install or try these apps on your new Android smartphone</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/i-tried-adam-mosseris-300-negroni-and-unfortunately-its-very-good</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T13:00:00Z</news:publication_date>
+      <news:title>I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/volkswagen-is-the-canary-in-chinas-automotive-coal-mine</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T12:00:00Z</news:publication_date>
+      <news:title>Volkswagen is the canary in China’s automotive coal mine</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Volkswagen is the canary in China’s automotive coal mine</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/jensen-huang-and-the-dark-side-of-the-founder-myth</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T12:00:00Z</news:publication_date>
+      <news:title>Jensen Huang and the dark side of the founder myth</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Jensen Huang and the dark side of the founder myth</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/my-smoke-alarm-expired-like-a-carton-of-milkyour-holiday-gadgets-dont-have-to</loc>
     <news:news>
       <news:publication>
@@ -780,336 +885,6 @@
     <image:image>
       <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25382590/S8___LIBRA_HERO_MARK_UPS___EN.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
       <image:title>The Kobo Libra Colour is a great Kindle alternative that’s $30 off today</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T18:30:32Z</news:publication_date>
-      <news:title>&quot;Avoid Americanisms&quot;: Drowning in AI complaints, UK judge suggests better prompts</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg</image:loc>
-      <image:title>&quot;Avoid Americanisms&quot;: Drowning in AI complaints, UK judge suggests better prompts</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/gemini-and-claude-are-chipping-away-at-chatgpts-lead</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T18:26:34Z</news:publication_date>
-      <news:title>Gemini and Claude are chipping away at ChatGPT’s lead</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/08/chatgpt-gemini-claude-app-icons-pixel-phone-3-scaled.jpg</image:loc>
-      <image:title>Gemini and Claude are chipping away at ChatGPT’s lead</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/samsung-wallet-is-working-on-a-glass-like-redesign-with-a-new-search-button</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T18:09:41Z</news:publication_date>
-      <news:title>Samsung Wallet is working on a glass-like redesign with a new search button</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2022/07/Samsung-Wallet-stock-photos-2.jpg</image:loc>
-      <image:title>Samsung Wallet is working on a glass-like redesign with a new search button</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/youtube-music-rolling-out-fullscreen-cover-art-library-pinning</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T18:08:15Z</news:publication_date>
-      <news:title>YouTube Music rolling out fullscreen cover art, Library pinning</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2023/03/youtube-music-logo-circle-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>YouTube Music rolling out fullscreen cover art, Library pinning</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/hundreds-of-papers-include-randomly-generated-data</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T17:50:51Z</news:publication_date>
-      <news:title>Hundreds of papers include randomly generated data</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg</image:loc>
-      <image:title>Hundreds of papers include randomly generated data</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T17:22:03Z</news:publication_date>
-      <news:title>Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg</image:loc>
-      <image:title>Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/roku039s-home-screen-is-recommending-fox-apps-following-acquisition</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T17:20:38Z</news:publication_date>
-      <news:title>Roku&amp;#039;s home screen is recommending Fox apps following acquisition</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg</image:loc>
-      <image:title>Roku&amp;#039;s home screen is recommending Fox apps following acquisition</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/oppo-find-n7-reportedly-launches-globally-in-early-2027-with-wide-fold-8-and-iphone-duo-shape</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T17:15:00Z</news:publication_date>
-      <news:title>Oppo Find N7 reportedly launches globally in early 2027 with wide Fold 8 and iPhone Duo shape</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/04/oppo-find-n6-2.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Oppo Find N7 reportedly launches globally in early 2027 with wide Fold 8 and iPhone Duo shape</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/chromebooks-are-being-cleared-out-at-up-to-50-off</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T17:05:00Z</news:publication_date>
-      <news:title>Chromebooks are being cleared out at up to 50% off</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2025/09/acer-chromebook-plus-spin-514-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Chromebooks are being cleared out at up to 50% off</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/pixel-11-pro-extended-look-patience-somewhat-pays-off-if-you-want-a-samey-pixel-video</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T17:00:00Z</news:publication_date>
-      <news:title>Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-11-Pro-Canyon-9.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/samsungs-new-stove-will-watch-your-pot-so-it-doesnt-boil-over</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:46:55Z</news:publication_date>
-      <news:title>Samsung’s new stove will watch your pot so it doesn’t boil over</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/samsung.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Samsung’s new stove will watch your pot so it doesn’t boil over</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/deals-best-buy-last-minute-flash-sale-w-same-day-pickup-galaxy-watch-9-up-to-132-off-more</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:35:55Z</news:publication_date>
-      <news:title>Deals: Best Buy Last-Minute flash sale w/ same day pickup, Galaxy Watch 9 up to $132 off, more</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/9to5Google-Dec-23.webp?w=1600</image:loc>
-      <image:title>Deals: Best Buy Last-Minute flash sale w/ same day pickup, Galaxy Watch 9 up to $132 off, more</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/anthropics-ai-models-could-get-better-at-evading-oversight-safety-researchers-warn</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:07:21Z</news:publication_date>
-      <news:title>Anthropic’s AI models could get better at evading oversight, safety researchers warn</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Anthropic’s AI models could get better at evading oversight, safety researchers warn</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/us-ai-regulations-from-principles-to-a-lack-of-actions</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:01:07Z</news:publication_date>
-      <news:title>US AI regulations, from principles to (a lack of) actions</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg</image:loc>
-      <image:title>US AI regulations, from principles to (a lack of) actions</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/2026-shipped</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:00:00Z</news:publication_date>
-      <news:title>2026, shipped</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268925_What_we_built_what_we_learned_and_what_were_taking_into_2027_CVirginia2.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>2026, shipped</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/fitbit-air-discount-cuts-the-price-to-89-with-free-second-band-included</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T15:55:00Z</news:publication_date>
-      <news:title>Fitbit Air discount cuts the price to $89 with free second band included</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/10/Fitbit-Air-metal-mesh-band.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1400</image:loc>
-      <image:title>Fitbit Air discount cuts the price to $89 with free second band included</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T15:34:47Z</news:publication_date>
-      <news:title>Starship’s triumph in Texas this week is a victory for NASA, too</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16-1152x648.jpeg</image:loc>
-      <image:title>Starship’s triumph in Texas this week is a victory for NASA, too</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/pikmin-4-is-one-of-nintendos-best-switch-games-and-its-20-off</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T15:15:42Z</news:publication_date>
-      <news:title>Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/vergepikmin4.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/claude-is-refusing-to-do-a-ton-of-math-now</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T15:13:22Z</news:publication_date>
-      <news:title>Claude is refusing to do a ton of math now</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Claude is refusing to do a ton of math now</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/werwulf-is-robert-eggers-nastiest-nightmare-yet</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T15:00:00Z</news:publication_date>
-      <news:title>Werwulf is Robert Eggers’ nastiest nightmare yet</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/4251_D053_00167_R.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Werwulf is Robert Eggers’ nastiest nightmare yet</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/friends-ai-pendant-is-now-999-per-month</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T14:03:21Z</news:publication_date>
-      <news:title>Friend’s AI pendant is now $999 per month</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Friend’s AI pendant is now $999 per month</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/spotify-could-soon-let-you-clip-and-share-your-favorite-part-of-a-song-or-music-video</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T12:10:02Z</news:publication_date>
-      <news:title>Spotify could soon let you clip and share your favorite part of a song or music video</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2024/12/Spotify-Wrapped-2024-logo-lying-down.jpg</image:loc>
-      <image:title>Spotify could soon let you clip and share your favorite part of a song or music video</image:title>
     </image:image>
   </url>
 </urlset>
