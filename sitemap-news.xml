@@ -3,6 +3,36 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/what-new-google-messages-features-are-rolling-out-december-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T01:15:00Z</news:publication_date>
+      <news:title>What new Google Messages features are rolling out [December 2026]</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Messages-gradient-icon-cover.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>What new Google Messages features are rolling out [December 2026]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/google-antigravity-resets-gemini-quota-as-holiday-surprise</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T00:28:54Z</news:publication_date>
+      <news:title>Google Antigravity resets Gemini quota as holiday surprise</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-holiday-reset.webp?w=1600</image:loc>
+      <image:title>Google Antigravity resets Gemini quota as holiday surprise</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/samsung-galaxy-store-could-soon-use-ai-to-tell-you-what-an-app-does-before-you-download-it</loc>
     <news:news>
       <news:publication>
@@ -1185,21 +1215,6 @@
     <image:image>
       <image:loc>https://www.androidauthority.com/wp-content/uploads/2017/02/nvidia-shield-tv-2017-review-aa-17-of-19-console.jpg</image:loc>
       <image:title>Most of you would buy a new NVIDIA Shield TV tomorrow, with one catch</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/pixel-now-playing-app-rolling-out-tap-to-explore-this-song</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T01:20:04Z</news:publication_date>
-      <news:title>Pixel Now Playing app rolling out ‘Tap to explore this song’</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/03/google-pixel-now-playing-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Pixel Now Playing app rolling out ‘Tap to explore this song’</image:title>
     </image:image>
   </url>
 </urlset>
