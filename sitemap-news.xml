@@ -3,6 +3,81 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/samsung-galaxy-store-could-soon-use-ai-to-tell-you-what-an-app-does-before-you-download-it</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T21:53:04Z</news:publication_date>
+      <news:title>Samsung Galaxy Store could soon use AI to tell you what an app does before you download it</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/11/Galaxy-Store-home-page-on-Samsung-phone-scaled.jpg</image:loc>
+      <image:title>Samsung Galaxy Store could soon use AI to tell you what an app does before you download it</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/how-to-send-an-iphone-app-as-a-last-minute-christmas-gift</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T21:00:12Z</news:publication_date>
+      <news:title>How to Send an iPhone App as a Last-Minute Christmas Gift</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2022/01/iOS-App-Store-General-Feature-Sqaure-Complement.jpg</image:loc>
+      <image:title>How to Send an iPhone App as a Last-Minute Christmas Gift</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/how-to-add-medical-records-and-lab-results-to-apple-health</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T20:04:11Z</news:publication_date>
+      <news:title>How to Add Medical Records and Lab Results to Apple Health</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/12/apple-health-app.jpg</image:loc>
+      <image:title>How to Add Medical Records and Lab Results to Apple Health</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/pebble-adds-support-for-watch-face-plugins-new-calling-and-texting-features-are-next</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T19:54:09Z</news:publication_date>
+      <news:title>Pebble adds support for watch face plugins; new calling and texting features are next</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/06/Pebble-Time-2-in-rain-scaled.jpg</image:loc>
+      <image:title>Pebble adds support for watch face plugins; new calling and texting features are next</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/reviews/apple-tv-quietly-cancels-8-shows-including-sugar-and-dark-matter</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T19:27:50Z</news:publication_date>
+      <news:title>Apple TV Quietly Cancels 8 Shows, Including Sugar and Dark Matter</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/12/apple-tv-sugar.jpg</image:loc>
+      <image:title>Apple TV Quietly Cancels 8 Shows, Including Sugar and Dark Matter</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/celebrate-nature039s-wild-and-wacky-creatures-with-animal-oddballs</loc>
     <news:news>
       <news:publication>
@@ -1125,261 +1200,6 @@
     <image:image>
       <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/03/google-pixel-now-playing-1.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
       <image:title>Pixel Now Playing app rolling out ‘Tap to explore this song’</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:14:44Z</news:publication_date>
-      <news:title>NASA schedules emergency spacewalks for space station due to thermal issue</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg</image:loc>
-      <image:title>NASA schedules emergency spacewalks for space station due to thermal issue</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/reviews/grammarly-settles-lawsuit-from-authors-over-its-ai-expert-review-feature</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T22:54:35Z</news:publication_date>
-      <news:title>Grammarly settles lawsuit from authors over its AI ‘expert review’ feature</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Grammarly settles lawsuit from authors over its AI ‘expert review’ feature</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/how-to-enable-gemini8217s-deeper-google-messages-integration-on-android-u</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T22:39:00Z</news:publication_date>
-      <news:title>How to enable Gemini&amp;#8217;s deeper Google Messages integration on Android [U]</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>How to enable Gemini&amp;#8217;s deeper Google Messages integration on Android [U]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T22:30:19Z</news:publication_date>
-      <news:title>SpaceX just seized the &quot;holy grail&quot; of rocketry on the mudflats of South Texas</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450-1152x648.jpg</image:loc>
-      <image:title>SpaceX just seized the &quot;holy grail&quot; of rocketry on the mudflats of South Texas</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/apple-health039s-36119-lab-test-what-it-gets-right-and-wrong</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T22:24:53Z</news:publication_date>
-      <news:title>Apple Health&amp;#039;s &amp;#36;119 Lab Test: What It Gets Right and Wrong</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2026/12/apple-health-app.jpg</image:loc>
-      <image:title>Apple Health&amp;#039;s &amp;#36;119 Lab Test: What It Gets Right and Wrong</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/galaxy-s27-cases-provide-the-latest-piece-to-samsungs-flagship-puzzle</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T21:42:20Z</news:publication_date>
-      <news:title>Galaxy S27 cases provide the latest piece to Samsung’s flagship puzzle</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/Galaxy-S27-Ultra-case-ARMOR-X-6-hero.jpg</image:loc>
-      <image:title>Galaxy S27 cases provide the latest piece to Samsung’s flagship puzzle</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/too-many-devices-on-your-wi-fi-the-eero-pro-7-is-25-off</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T21:26:37Z</news:publication_date>
-      <news:title>Too many devices on your Wi-Fi? The eero Pro 7 is 25% off</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/Amazon-eero-Pro-7-Featured.jpg</image:loc>
-      <image:title>Too many devices on your Wi-Fi? The eero Pro 7 is 25% off</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/garmin-instinct-3-solar-plunges-to-a-new-low-with-200-off</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T21:15:30Z</news:publication_date>
-      <news:title>Garmin Instinct 3 Solar plunges to a new low with $200 off</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/01/Garmin-Instinct-3-Solar-on-wrist.jpg</image:loc>
-      <image:title>Garmin Instinct 3 Solar plunges to a new low with $200 off</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-and-gm-launch-a-new-gemini-powered-in-car-assistant-with-offline-support</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T21:06:16Z</news:publication_date>
-      <news:title>Google and GM launch a new Gemini-powered in-car assistant with offline support</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/OnStar-AI-Assistant-Featured.jpg</image:loc>
-      <image:title>Google and GM launch a new Gemini-powered in-car assistant with offline support</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/chromecast-with-google-tv-users-say-their-devices-keep-forgetting-volume-control-preferences</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T21:03:15Z</news:publication_date>
-      <news:title>Chromecast with Google TV users say their devices keep forgetting volume control preferences</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2024/05/Chromecast-with-Google-TV-remote-on-hand-stock-photo-2.jpg</image:loc>
-      <image:title>Chromecast with Google TV users say their devices keep forgetting volume control preferences</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T20:54:28Z</news:publication_date>
-      <news:title>Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg</image:loc>
-      <image:title>Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/an-8-year-old-linux-kernel-flaw-gives-attackers-root-access</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T20:30:45Z</news:publication_date>
-      <news:title>An 8-year-old Linux kernel flaw gives attackers root access</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-1152x648.jpg</image:loc>
-      <image:title>An 8-year-old Linux kernel flaw gives attackers root access</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T19:55:05Z</news:publication_date>
-      <news:title>US unseals indictment unmasking two allegedly key ShinyHunters hackers</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-1152x648.jpg</image:loc>
-      <image:title>US unseals indictment unmasking two allegedly key ShinyHunters hackers</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/mathematicians-challenge-openai-to-show-its-receipts</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T19:43:10Z</news:publication_date>
-      <news:title>Mathematicians challenge OpenAI to show its receipts</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Mathematicians challenge OpenAI to show its receipts</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/x-users-are-reporting-issues-with-media-playback-update-working-again</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T19:36:16Z</news:publication_date>
-      <news:title>X users are reporting issues with media playback (Update: Working again)</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2023/09/X-logo-on-smartphone-stock-photo-aka-Twitter-4.jpg</image:loc>
-      <image:title>X users are reporting issues with media playback (Update: Working again)</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/live-action-legend-of-zelda-gets-first-trailer</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T19:30:18Z</news:publication_date>
-      <news:title>Live-action Legend of Zelda gets first trailer</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/zeldaTOP-1152x648-1797955688.jpg</image:loc>
-      <image:title>Live-action Legend of Zelda gets first trailer</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/exclusive-code-drops-baseus-bc2s-clip-on-earbuds-to-2899</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T19:20:43Z</news:publication_date>
-      <news:title>Exclusive code drops Baseus BC2s clip-on earbuds to $28.99</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/Baseus-BC2s-Clip-On-Earbuds-Featured.jpg</image:loc>
-      <image:title>Exclusive code drops Baseus BC2s clip-on earbuds to $28.99</image:title>
     </image:image>
   </url>
 </urlset>
