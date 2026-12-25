@@ -3,6 +3,21 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/got-a-new-iphone-how-to-get-free-temporary-icloud-storage</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T21:00:12Z</news:publication_date>
+      <news:title>Got a New iPhone? How to Get Free Temporary iCloud Storage</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/07/General-iCloud-App-Feature.jpg</image:loc>
+      <image:title>Got a New iPhone? How to Get Free Temporary iCloud Storage</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/android-auto-workaround-brings-the-youtube-app-to-more-cars-gallery</loc>
     <news:news>
       <news:publication>
@@ -675,216 +690,6 @@
     <image:image>
       <image:loc>https://images.macrumors.com/article-new/2024/11/Apple-Logo-Gift-feature.jpg</image:loc>
       <image:title>Apple Offering Free Two-Hour Delivery Until Noon Tomorrow</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/in-memoriam-clint-eastwood</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T23:10:59Z</news:publication_date>
-      <news:title>In Memoriam: Clint Eastwood</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg</image:loc>
-      <image:title>In Memoriam: Clint Eastwood</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/aether-wants-to-bring-android-apps-to-macs-without-relying-on-emulators</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T22:35:31Z</news:publication_date>
-      <news:title>Aether wants to bring Android apps to Macs without relying on emulators</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2023/07/apple-macbook-air-15-inch-launchpad-with-motorola-razr-plus.jpg</image:loc>
-      <image:title>Aether wants to bring Android apps to Macs without relying on emulators</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/spacex-says-it-deliberately-slowed-starlink-in-ukraine-to-prevent-misuse</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T21:40:44Z</news:publication_date>
-      <news:title>SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/tesla-delivers-first-steering-wheel-less-cybercab-to-private-buyer</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T21:09:22Z</news:publication_date>
-      <news:title>Tesla delivers first steering-wheel-less Cybercab to private buyer</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Tesla delivers first steering-wheel-less Cybercab to private buyer</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/roku-is-pushing-fox-streaming-apps-hard-on-home-screen-after-22-billion-acquistion</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T21:06:02Z</news:publication_date>
-      <news:title>Roku is pushing Fox streaming apps hard on home screen after $22 billion acquistion</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/07/roku-updates-discovery.jpg</image:loc>
-      <image:title>Roku is pushing Fox streaming apps hard on home screen after $22 billion acquistion</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T21:00:50Z</news:publication_date>
-      <news:title>Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg</image:loc>
-      <image:title>Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/youtube-users-report-endless-buffering-and-painfully-low-video-quality</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T20:26:01Z</news:publication_date>
-      <news:title>YouTube users report endless buffering and painfully low video quality</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/05/youtube-app-logo-close-up-android-phone-scaled.jpg</image:loc>
-      <image:title>YouTube users report endless buffering and painfully low video quality</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/galaxy-fit-4-retail-leak-shares-images-and-spec-details</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T19:43:53Z</news:publication_date>
-      <news:title>Galaxy Fit 4 retail leak shares images and spec details</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/Samsung-Galaxy-Fit-4-render.jpg</image:loc>
-      <image:title>Galaxy Fit 4 retail leak shares images and spec details</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/motorola8217s-recently-released-ma2-wireless-android-auto-adapter-is-already-discounted</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T19:40:09Z</news:publication_date>
-      <news:title>Motorola&amp;#8217;s recently released MA2 wireless Android Auto adapter is already discounted</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/motorola-ma2-4.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Motorola&amp;#8217;s recently released MA2 wireless Android Auto adapter is already discounted</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/feel-the-bass-for-90-less-with-skullcandy-crusher-540-active</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T19:35:22Z</news:publication_date>
-      <news:title>Feel the bass for $90 less with Skullcandy Crusher 540 Active</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/09/Skullcandy-Crusher-540-Active-Wireless-Headphones-Press-Image.jpg</image:loc>
-      <image:title>Feel the bass for $90 less with Skullcandy Crusher 540 Active</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/lawnchair-the-pixel-launcher-for-everyone-gets-major-update-with-m3e-tablet-038-foldable-support-more</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T19:15:00Z</news:publication_date>
-      <news:title>Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet &amp;#038; foldable support, more</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/lawnchair-launcher-16.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet &amp;#038; foldable support, more</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/gemini-users-report-a-strange-voice-change-when-setting-alarms</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T19:04:34Z</news:publication_date>
-      <news:title>Gemini users report a strange voice change when setting alarms</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/03/Google-Pixel-clock-app-alarms-scaled.jpg</image:loc>
-      <image:title>Gemini users report a strange voice change when setting alarms</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/europe039s-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T19:00:10Z</news:publication_date>
-      <news:title>Europe&amp;#039;s BepiColombo spacecraft finds another obstacle on rocky ride to Mercury</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg</image:loc>
-      <image:title>Europe&amp;#039;s BepiColombo spacecraft finds another obstacle on rocky ride to Mercury</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-kobo-libra-colour-is-a-great-kindle-alternative-thats-30-off-today</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T18:47:35Z</news:publication_date>
-      <news:title>The Kobo Libra Colour is a great Kindle alternative that’s $30 off today</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25382590/S8___LIBRA_HERO_MARK_UPS___EN.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The Kobo Libra Colour is a great Kindle alternative that’s $30 off today</image:title>
     </image:image>
   </url>
 </urlset>
