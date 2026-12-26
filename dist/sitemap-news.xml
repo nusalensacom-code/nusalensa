@@ -3,6 +3,66 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/your-galaxy-phone-has-a-secret-detective-that-tracks-odd-background-behavior-here8217s-how-to-use-it</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T10:00:35Z</news:publication_date>
+      <news:title>Your Galaxy phone has a secret detective that tracks odd background behavior. Here&amp;#8217;s how to use it</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/how-to-use-nice-catch-on-a-galaxy-phone-5.jpg</image:loc>
+      <image:title>Your Galaxy phone has a secret detective that tracks odd background behavior. Here&amp;#8217;s how to use it</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/how-to-collect-christmas-photos-from-iphone-and-android-users</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:00:13Z</news:publication_date>
+      <news:title>How to Collect Christmas Photos From iPhone and Android Users</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/12/icloud-shared-photos-albums.jpeg</image:loc>
+      <image:title>How to Collect Christmas Photos From iPhone and Android Users</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/deal-the-samsung-galaxy-z-fold8-ultra-is-470-off-right-now</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T08:01:02Z</news:publication_date>
+      <news:title>Deal: the Samsung Galaxy Z Fold8 Ultra is £470 off right now</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/deals-uk-galaxy-z-fold8-ultra/gsmarena_00.jpg</image:loc>
+      <image:title>Deal: the Samsung Galaxy Z Fold8 Ultra is £470 off right now</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/tablets/the-honor-tablet-x10-note-is-going-on-sale-before-the-year-ends</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T05:02:01Z</news:publication_date>
+      <news:title>The Honor Tablet X10 Note is going on sale before the year ends</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/honor-tablet-x10-note-pricing/gsmarena_000.jpg</image:loc>
+      <image:title>The Honor Tablet X10 Note is going on sale before the year ends</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/don039t-want-that-apple-gift-you-have-until-january-8-to-return-it</loc>
     <news:news>
       <news:publication>
@@ -558,6 +618,21 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nusalensa.com/technology/4-downsides-of-using-solar-thermal-energy-you-should-know-about</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T17:45:00Z</news:publication_date>
+      <news:title>4 downsides of using solar thermal energy you should know about</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/3-downsides-of-using-solar-thermal-energy-you-should-know-about/l-intro-1797540508.jpg</image:loc>
+      <image:title>4 downsides of using solar thermal energy you should know about</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/pebble-smartwatch-reboot-gets-a-major-update-with-8216find-my-phone8217-dark-mode-more</loc>
     <news:news>
       <news:publication>
@@ -570,6 +645,21 @@
     <image:image>
       <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/01/pebble-time-2-7.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
       <image:title>Pebble smartwatch reboot gets a major update with &amp;#8216;Find My Phone,&amp;#8217; dark mode, more</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/singapore-plans-charges-against-megaspeed</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T16:13:19Z</news:publication_date>
+      <news:title>Singapore plans charges against Megaspeed</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/singapore-plans-charges-against-megaspeed/l-intro-1798128726.jpg</image:loc>
+      <image:title>Singapore plans charges against Megaspeed</image:title>
     </image:image>
   </url>
   <url>
@@ -840,66 +930,6 @@
     <image:image>
       <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
       <image:title>OpenAI resumes testing model that wrote poetry and held a wedding</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/survey-says-google-messages8217-potential-inbox-fix-might-not-go-far-enough-for-your-needs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T10:00:59Z</news:publication_date>
-      <news:title>Survey says Google Messages&amp;#8217; potential inbox fix might not go far enough for your needs</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/11/google-messages-2026-redesign-hero-2-scaled.jpg</image:loc>
-      <image:title>Survey says Google Messages&amp;#8217; potential inbox fix might not go far enough for your needs</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/i-tried-the-new-android-auto-redesign-and-you-should-too-here8217s-how-to-get-it</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T10:00:41Z</news:publication_date>
-      <news:title>I tried the new Android Auto redesign, and you should too. Here&amp;#8217;s how to get it</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/Android-Auto-new-UI-beta-2026-light-theme.jpg</image:loc>
-      <image:title>I tried the new Android Auto redesign, and you should too. Here&amp;#8217;s how to get it</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/t-mobile8217s-app-is-warning-some-customers-against-switching-to-new-t-mix-plans-updated-statement</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T09:48:35Z</news:publication_date>
-      <news:title>T-Mobile&amp;#8217;s app is warning some customers against switching to new T-Mix plans (Updated: Statement)</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/10/t-mobile-logo-pixel-hero-3-scaled.jpg</image:loc>
-      <image:title>T-Mobile&amp;#8217;s app is warning some customers against switching to new T-Mix plans (Updated: Statement)</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/t-mobile-confirms-its-app-advises-against-t-mix-if-it-thinks-you8217re-already-on-the-best-plan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T09:45:05Z</news:publication_date>
-      <news:title>T-Mobile confirms its app advises against T-Mix if it thinks you&amp;#8217;re already on the best plan</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/10/t-mobile-logo-pixel-hero-1-scaled.jpg</image:loc>
-      <image:title>T-Mobile confirms its app advises against T-Mix if it thinks you&amp;#8217;re already on the best plan</image:title>
     </image:image>
   </url>
 </urlset>
