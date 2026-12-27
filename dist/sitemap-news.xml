@@ -3,6 +3,81 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/huawei-nova-17-se-battery-tipped-to-reach-a-new-record-for-the-brand</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T05:32:02Z</news:publication_date>
+      <news:title>Huawei nova 17 SE battery tipped to reach a new record for the brand</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/huawei-nova-17-se-more-details/gsmarena_000.jpg</image:loc>
+      <image:title>Huawei nova 17 SE battery tipped to reach a new record for the brand</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/huawei-watch-6-46mm-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T02:07:02Z</news:publication_date>
+      <news:title>Huawei Watch 6 46mm review</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/huawei-watch-6-review/gsmarena_000.jpg</image:loc>
+      <image:title>Huawei Watch 6 46mm review</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/galaxy-s27-ultra-leak-hints-at-iphone-18-pro-like-colors-february-launch-gallery</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T02:05:00Z</news:publication_date>
+      <news:title>Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?w=1600</image:loc>
+      <image:title>Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/dont-waste-your-money-by-making-the-wrong-pc-upgrades</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T01:30:00Z</news:publication_date>
+      <news:title>Don&apos;t waste your money by making the wrong PC upgrades</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/dont-waste-your-money-by-making-the-wrong-pc-upgrades/l-intro-1797616414.jpg</image:loc>
+      <image:title>Don&apos;t waste your money by making the wrong PC upgrades</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/how-to-block-apps-from-using-mobile-data-on-your-android-phone</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T01:00:00Z</news:publication_date>
+      <news:title>How to block apps from using mobile data on your Android phone</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/how-to-block-apps-from-using-mobile-data-on-your-android-phone/l-intro-1797635585.jpg</image:loc>
+      <image:title>How to block apps from using mobile data on your Android phone</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/stop-using-your-cheap-smart-plugs-they-could-be-a-security-risk</loc>
     <news:news>
       <news:publication>
@@ -975,21 +1050,6 @@
     <image:image>
       <image:loc>https://images.macrumors.com/article-new/2026/11/apple-logo-holiday-feature.jpg</image:loc>
       <image:title>Here&amp;#039;s What MacRumors Readers Got for Christmas 25 Years Ago</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/what-new-google-messages-features-are-rolling-out-december-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T01:15:00Z</news:publication_date>
-      <news:title>What new Google Messages features are rolling out [December 2026]</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Messages-gradient-icon-cover.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>What new Google Messages features are rolling out [December 2026]</image:title>
     </image:image>
   </url>
 </urlset>
