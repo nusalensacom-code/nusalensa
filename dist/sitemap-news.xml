@@ -3,6 +3,156 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/technology/stop-using-your-cheap-smart-plugs-they-could-be-a-security-risk</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T00:30:00Z</news:publication_date>
+      <news:title>Stop using your cheap smart plugs — they could be a security risk</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/stop-using-your-cheap-smart-plugs-they-could-be-a-security-risk/l-intro-1797883452.jpg</image:loc>
+      <image:title>Stop using your cheap smart plugs — they could be a security risk</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/10-devices-that-can-be-powered-by-an-ethernet-cable</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T00:15:00Z</news:publication_date>
+      <news:title>10 devices that can be powered by an Ethernet cable</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/10-devices-that-can-be-powered-by-an-ethernet-cable/l-intro-1797278431.jpg</image:loc>
+      <image:title>10 devices that can be powered by an Ethernet cable</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/is-it-safe-to-leave-led-lights-on-247</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T00:00:00Z</news:publication_date>
+      <news:title>Is it safe to leave LED lights on 24/7?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/is-it-safe-to-leave-led-lights-on-247/l-intro-1797880882.jpg</image:loc>
+      <image:title>Is it safe to leave LED lights on 24/7?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/the-qr-code-iphone-and-android-feature-most-people-probably-overlook</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T23:30:00Z</news:publication_date>
+      <news:title>The QR code iPhone and Android feature most people probably overlook</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/the-qr-code-iphone-and-android-feature-most-people-probably-overlook/l-intro-1797881989.jpg</image:loc>
+      <image:title>The QR code iPhone and Android feature most people probably overlook</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/honor-800-series-tipped-to-include-a-wide-screen-smartphone</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T23:07:03Z</news:publication_date>
+      <news:title>Honor 800 series tipped to include a wide-screen smartphone</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/11/honor-700-pro-ofic/gsmarena_00.jpg</image:loc>
+      <image:title>Honor 800 series tipped to include a wide-screen smartphone</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/google-store-sets-final-pixel-11-038-pixel-watch-5-holiday-sale-ends-sunday</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T22:52:00Z</news:publication_date>
+      <news:title>Google Store sets final Pixel 11 &amp;#038; Pixel Watch 5 holiday sale [Ends Sunday]</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/08/pixel-11-pro-xl-watch-5-canyon-.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
+      <image:title>Google Store sets final Pixel 11 &amp;#038; Pixel Watch 5 holiday sale [Ends Sunday]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/3-things-to-consider-when-buying-a-new-samsung-phone</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T22:30:00Z</news:publication_date>
+      <news:title>3 things to consider when buying a new Samsung phone</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/3-things-to-consider-when-buying-a-new-samsung-phone/l-intro-1797877408.jpg</image:loc>
+      <image:title>3 things to consider when buying a new Samsung phone</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/apple-will-let-you-customize-its-products-heres-how-to-do-it</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T22:00:00Z</news:publication_date>
+      <news:title>Apple will let you customize its products — here&apos;s how to do it</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/apple-will-let-you-customize-its-products-heres-how-to-do-it/l-intro-1797601947.jpg</image:loc>
+      <image:title>Apple will let you customize its products — here&apos;s how to do it</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/the-reason-why-your-playstation-5-has-so-many-firmware-updates</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T21:30:00Z</news:publication_date>
+      <news:title>The reason why your PlayStation 5 has so many firmware updates</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/the-reason-why-your-playstation-5-has-so-many-firmware-updates/l-intro-1797872174.jpg</image:loc>
+      <image:title>The reason why your PlayStation 5 has so many firmware updates</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/heres-how-much-siriusxm-cost-in-2020-vs-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T21:15:00Z</news:publication_date>
+      <news:title>Here&apos;s how much SiriusXM cost in 2020 vs. 2026</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.engadget.com/img/gallery/heres-how-much-siriusxm-cost-in-2020-vs-2026/l-intro-1797267100.jpg</image:loc>
+      <image:title>Here&apos;s how much SiriusXM cost in 2020 vs. 2026</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/technology/what-is-the-most-powerful-handheld-pc-in-2026</loc>
     <news:news>
       <news:publication>
@@ -840,66 +990,6 @@
     <image:image>
       <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Messages-gradient-icon-cover.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
       <image:title>What new Google Messages features are rolling out [December 2026]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/google-antigravity-resets-gemini-quota-as-holiday-surprise</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T00:28:54Z</news:publication_date>
-      <news:title>Google Antigravity resets Gemini quota as holiday surprise</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-holiday-reset.webp?w=1600</image:loc>
-      <image:title>Google Antigravity resets Gemini quota as holiday surprise</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/samsung-galaxy-store-could-soon-use-ai-to-tell-you-what-an-app-does-before-you-download-it</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T21:53:04Z</news:publication_date>
-      <news:title>Samsung Galaxy Store could soon use AI to tell you what an app does before you download it</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/11/Galaxy-Store-home-page-on-Samsung-phone-scaled.jpg</image:loc>
-      <image:title>Samsung Galaxy Store could soon use AI to tell you what an app does before you download it</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/how-to-send-an-iphone-app-as-a-last-minute-christmas-gift</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T21:00:12Z</news:publication_date>
-      <news:title>How to Send an iPhone App as a Last-Minute Christmas Gift</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2022/01/iOS-App-Store-General-Feature-Sqaure-Complement.jpg</image:loc>
-      <image:title>How to Send an iPhone App as a Last-Minute Christmas Gift</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/4-new-tesla-models-making-their-debut-in-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T21:00:00Z</news:publication_date>
-      <news:title>4 new Tesla models making their debut in 2027</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.engadget.com/img/gallery/4-new-tesla-models-making-their-debut-in-2027/l-intro-1798086239.jpg</image:loc>
-      <image:title>4 new Tesla models making their debut in 2027</image:title>
     </image:image>
   </url>
 </urlset>
