@@ -3,6 +3,216 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/apple-homeview039s-ethernet-wall-mount-set-to-launch-on-january-15</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:05:29Z</news:publication_date>
+      <news:title>Apple HomeView&amp;#039;s Ethernet Wall Mount Set to Launch on January 15</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/12/apple-homeview-ethernet-wall-mount.png</image:loc>
+      <image:title>Apple HomeView&amp;#039;s Ethernet Wall Mount Set to Launch on January 15</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/film-technica-our-top-picks-for-the-best-films-of-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:00:15Z</news:publication_date>
+      <news:title>Film Technica: Our top picks for the best films of 2026</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg</image:loc>
+      <image:title>Film Technica: Our top picks for the best films of 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/the-movies-we-couldnt-stop-talking-about-in-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:00:00Z</news:publication_date>
+      <news:title>The movies we couldn’t stop talking about in 2026</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BEST-MOVIES.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>The movies we couldn’t stop talking about in 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/apple-and-epic-have-until-tomorrow-to-submit-50-documents-to-judge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T11:47:30Z</news:publication_date>
+      <news:title>Apple and Epic Have Until Tomorrow to Submit 50 Documents to Judge</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2021/05/app-store-blue-banner-epic-1.jpg</image:loc>
+      <image:title>Apple and Epic Have Until Tomorrow to Submit 50 Documents to Judge</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/anthropic-removes-claude-feature-that-silently-scanned-your-devices</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T11:11:29Z</news:publication_date>
+      <news:title>Anthropic removes Claude feature that silently scanned your devices</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Anthropic removes Claude feature that silently scanned your devices</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/iphone-18e-rumored-to-feature-camera-control</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T11:11:02Z</news:publication_date>
+      <news:title>iPhone 18e Rumored to Feature Camera Control</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2025/12/iPhone-16-Camera-Control.jpg</image:loc>
+      <image:title>iPhone 18e Rumored to Feature Camera Control</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/android8217s-storage-notifications-can-now-double-as-a-checkout-for-google-one-upgrades</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T10:24:32Z</news:publication_date>
+      <news:title>Android&amp;#8217;s storage notifications can now double as a checkout for Google One upgrades</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/08/google-one-storage-manager-on-a-smartphone-screen-scaled.jpg</image:loc>
+      <image:title>Android&amp;#8217;s storage notifications can now double as a checkout for Google One upgrades</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/reviews/i-tested-a-10mb-chrome-alternative-that-blocks-ads-and-uses-less-ram</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T10:01:03Z</news:publication_date>
+      <news:title>I tested a 10MB Chrome alternative that blocks ads and uses less RAM</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/12/Android-phone-in-hand-showing-Via-Browser-homepage-scaled.jpg</image:loc>
+      <image:title>I tested a 10MB Chrome alternative that blocks ads and uses less RAM</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/ultrahuman-disables-blood-oxygen-tracking-on-its-ring-air-and-ring-pro-over-accuracy-concerns</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T09:30:42Z</news:publication_date>
+      <news:title>Ultrahuman disables blood oxygen tracking on its Ring Air and Ring Pro over accuracy concerns</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/11/ultrahuman-ring-pro-review-8.jpg</image:loc>
+      <image:title>Ultrahuman disables blood oxygen tracking on its Ring Air and Ring Pro over accuracy concerns</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/samsung8217s-tips-app-shows-off-one-ui-958217s-text-copying-and-one-tap-framing-tools-before-they-work</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:38:44Z</news:publication_date>
+      <news:title>Samsung&amp;#8217;s Tips app shows off One UI 9.5&amp;#8217;s text copying and one-tap framing tools before they work</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/05/Samsung-Galaxy-S26-Ultra-with-S-Pen-out-in-hand.jpg</image:loc>
+      <image:title>Samsung&amp;#8217;s Tips app shows off One UI 9.5&amp;#8217;s text copying and one-tap framing tools before they work</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/grapheneos-wants-withings-to-literally-pay-for-blocking-its-users</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:20:40Z</news:publication_date>
+      <news:title>GrapheneOS wants Withings to literally pay for blocking its users</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2024/04/Withings-ScanWatch-Nova-Charger-scaled.jpg</image:loc>
+      <image:title>GrapheneOS wants Withings to literally pay for blocking its users</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/galaxy-s27-ultra-may-not-have-a-3x-camera-and-a-new-leak-says-3x-shots-are-a-hot-mess</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:05:11Z</news:publication_date>
+      <news:title>Galaxy S27 Ultra may not have a 3x camera, and a new leak says 3x shots are a hot mess</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/10/Samsung-Galaxy-S26-Ultras-camera-module-zoomed-in.jpg</image:loc>
+      <image:title>Galaxy S27 Ultra may not have a 3x camera, and a new leak says 3x shots are a hot mess</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/samsung8217s-8216origin8217-android-laptops-could-feature-a-dedicated-bixby-button</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T06:49:29Z</news:publication_date>
+      <news:title>Samsung&amp;#8217;s &amp;#8216;Origin&amp;#8217; Android laptops could feature a dedicated Bixby button</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/01/Samsung-Galaxy-Book-6-Ultra-6-of-7.jpg</image:loc>
+      <image:title>Samsung&amp;#8217;s &amp;#8216;Origin&amp;#8217; Android laptops could feature a dedicated Bixby button</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/walmart-is-now-rolling-out-google-pay-support-on-android-and-the-web</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T05:48:23Z</news:publication_date>
+      <news:title>Walmart is now rolling out Google Pay support on Android and the web</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.androidauthority.com/wp-content/uploads/2023/04/Google-Wallet-logo-on-smartphone-next-to-credit-cards-and-cash-Stock-photo-8.jpg</image:loc>
+      <image:title>Walmart is now rolling out Google Pay support on Android and the web</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/dolphins-latest-update-fixes-broken-graphics-and-adds-hotkey-support</loc>
     <news:news>
       <news:publication>
@@ -60,6 +270,21 @@
     <image:image>
       <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/05/Open-AI-ChatGPT-logo-on-phone-stock-photo-8.jpg</image:loc>
       <image:title>ChatGPT could take its Spotify integration a step further with full music playback</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/your-airpods-pro-3-might-be-eating-your-iphone039s-storage</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:43:44Z</news:publication_date>
+      <news:title>Your AirPods Pro 3 Might Be Eating Your iPhone&amp;#039;s Storage</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.macrumors.com/article-new/2026/11/airpods-pro-3-green-.jpeg</image:loc>
+      <image:title>Your AirPods Pro 3 Might Be Eating Your iPhone&amp;#039;s Storage</image:title>
     </image:image>
   </url>
   <url>
@@ -1275,81 +1500,6 @@
     <image:image>
       <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/redmi-turbo-6-specs-leak/gsmarena_000.jpg</image:loc>
       <image:title>Redmi Turbo 6 specs leak</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:00:00Z</news:publication_date>
-      <news:title>Walmart adds Google Pay in apps following tap-to-pay rollout in stores</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://9to5google.com/wp-content/uploads/sites/4/2026/08/Google-Pay-Walmart.jpg?quality=82&amp;#038;strip=all&amp;#038;w=1600</image:loc>
-      <image:title>Walmart adds Google Pay in apps following tap-to-pay rollout in stores</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/how-chinas-evs-became-an-existential-threat-to-the-us</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:00:00Z</news:publication_date>
-      <news:title>How China’s EVs became an existential threat to the US</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>How China’s EVs became an existential threat to the US</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/reviews/ulefone-armor-35-pro-hands-on</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T09:02:03Z</news:publication_date>
-      <news:title>Ulefone Armor 35 Pro hands-on</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/ulefone-armor-35-pro-hands-on/gsmarena_000.jpg</image:loc>
-      <image:title>Ulefone Armor 35 Pro hands-on</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/what-the-original-iphone-rumors-got-right-and-wrong-20-years-ago</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T09:00:12Z</news:publication_date>
-      <news:title>What the Original iPhone Rumors Got Right and Wrong 20 Years Ago</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2026/12/original-iphone-on-white.jpeg</image:loc>
-      <image:title>What the Original iPhone Rumors Got Right and Wrong 20 Years Ago</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/huawei-nova-17-se-battery-tipped-to-reach-a-new-record-for-the-brand</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T05:32:02Z</news:publication_date>
-      <news:title>Huawei nova 17 SE battery tipped to reach a new record for the brand</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/huawei-nova-17-se-more-details/gsmarena_000.jpg</image:loc>
-      <image:title>Huawei nova 17 SE battery tipped to reach a new record for the brand</image:title>
     </image:image>
   </url>
 </urlset>
