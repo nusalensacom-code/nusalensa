@@ -3,6 +3,96 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/technology/snapchat-will-add-a-90-minute-time-limit-for-teens-as-part-of-child-safety-settlement</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T15:23:46Z</news:publication_date>
+      <news:title>Snapchat will add a 90-minute time limit for teens as part of child safety settlement</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Snapchat will add a 90-minute time limit for teens as part of child safety settlement</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/googles-gemini-ai-code-breach-is-being-investigated-by-the-fbi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T14:28:47Z</news:publication_date>
+      <news:title>Google’s Gemini AI code breach is being investigated by the FBI</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Google’s Gemini AI code breach is being investigated by the FBI</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/switchbots-new-ai-art-frame-made-me-rethink-color-e-ink</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T14:00:00Z</news:publication_date>
+      <news:title>SwitchBot’s new AI Art Frame made me rethink color E Ink</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>SwitchBot’s new AI Art Frame made me rethink color E Ink</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/nvidia-funded-an-explosion-of-ai-companies-now-it-might-leave-them-hanging</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T13:00:00Z</news:publication_date>
+      <news:title>Nvidia funded an explosion of AI companies — now it might leave them hanging</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Nvidia funded an explosion of AI companies — now it might leave them hanging</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/the-year-ai-hacked-it-all</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00Z</news:publication_date>
+      <news:title>The year AI hacked it all</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>The year AI hacked it all</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/google-pulls-yet-another-pixel-ai-feature-that-it-hyped-at-launch</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T11:00:48Z</news:publication_date>
+      <news:title>Google pulls yet another Pixel AI feature that it hyped at launch</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Google pulls yet another Pixel AI feature that it hyped at launch</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/google-pixel-sale-brings-boosted-trade-ins-and-12-months-of-google-fi-for-free</loc>
     <news:news>
       <news:publication>
@@ -735,306 +825,6 @@
     <image:image>
       <image:loc>https://www.androidauthority.com/wp-content/uploads/2023/03/Samsung-Galaxy-Buds-2-Pro-vs-Galaxy-Buds-2-cases-USB-C-1-scaled.jpg</image:loc>
       <image:title>Samsung Galaxy Buds Active may arrive without wireless charging support</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/springer-natures-websites-have-been-offline-for-days-after-a-cyberattack</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T15:46:39Z</news:publication_date>
-      <news:title>Springer Nature’s websites have been offline for days after a cyberattack</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Springer Nature’s websites have been offline for days after a cyberattack</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/trump-refuses-to-sign-tougher-ai-export-control-bill-but-will-let-it-become-law</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T15:13:10Z</news:publication_date>
-      <news:title>Trump refuses to sign tougher AI export control bill — but will let it become law</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Trump refuses to sign tougher AI export control bill — but will let it become law</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T15:13:05Z</news:publication_date>
-      <news:title>Big scientific publisher down for five days due to cybersecurity incident</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg</image:loc>
-      <image:title>Big scientific publisher down for five days due to cybersecurity incident</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:00:34Z</news:publication_date>
-      <news:title>Pigeons in mo-cap gear show how attention spreads predator alerts</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg</image:loc>
-      <image:title>Pigeons in mo-cap gear show how attention spreads predator alerts</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/with-the-echo-show-16-amazon-finally-put-a-computer-in-my-kitchen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:00:00Z</news:publication_date>
-      <news:title>With the Echo Show 16, Amazon finally put a computer in my kitchen</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>With the Echo Show 16, Amazon finally put a computer in my kitchen</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/2026-was-the-year-that-ai-changed-security-forever</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T13:00:38Z</news:publication_date>
-      <news:title>2026 was the year that AI changed security forever</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg</image:loc>
-      <image:title>2026 was the year that AI changed security forever</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/im-ready-to-hand-my-inbox-over-to-ai</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T13:00:00Z</news:publication_date>
-      <news:title>I’m ready to hand my inbox over to AI</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>I’m ready to hand my inbox over to AI</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-year-ai-broke-our-faith-in-the-written-world</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:30:00Z</news:publication_date>
-      <news:title>The year AI broke our faith in the written world</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The year AI broke our faith in the written world</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/tv-technica-our-picks-for-best-2026-shows</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:00:05Z</news:publication_date>
-      <news:title>TV Technica: Our picks for best 2026 shows</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-tv-2026-1152x648.jpg</image:loc>
-      <image:title>TV Technica: Our picks for best 2026 shows</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-ai-race-to-where</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:00:00Z</news:publication_date>
-      <news:title>The AI race to where?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The AI race to where?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/the-pixel-tag-is-almost-the-best-android-tracker-around</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:00:00Z</news:publication_date>
-      <news:title>The Pixel Tag is almost the best Android tracker around</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The Pixel Tag is almost the best Android tracker around</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/youtube-music-now-lets-you-pin-your-favorite-playlists-and-albums-to-the-top-of-your-library</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T10:55:11Z</news:publication_date>
-      <news:title>YouTube Music now lets you pin your favorite playlists and albums to the top of your Library</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/04/YouTube-Music-quick-picks-opened-on-Google-Pixel-10a.jpg</image:loc>
-      <image:title>YouTube Music now lets you pin your favorite playlists and albums to the top of your Library</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/rabbit-r1-ends-free-ai-features-and-owners-now-need-a-20-monthly-plan-or-their-own-api-key</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T10:32:27Z</news:publication_date>
-      <news:title>Rabbit R1 ends free AI features, and owners now need a $20 monthly plan or their own API key</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2025/10/Image-of-the-Android-Bot-mascot-on-the-Rabbit-R1.jpg</image:loc>
-      <image:title>Rabbit R1 ends free AI features, and owners now need a $20 monthly plan or their own API key</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/peanuts-native-now-lets-you-turn-over-500-switch-games-into-unofficial-android-ports</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:22:27Z</news:publication_date>
-      <news:title>Peanuts Native now lets you turn over 500 Switch games into unofficial Android ports</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2022/05/Nintendo-Switch-Header-10.jpg</image:loc>
-      <image:title>Peanuts Native now lets you turn over 500 Switch games into unofficial Android ports</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/vivo-y700-pro-max-to-debut-next-week-with-a-12300mah-battery-pro-lite-also-confirmed</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:17:02Z</news:publication_date>
-      <news:title>vivo Y700 Pro Max to debut next week with a 12,300mAh battery, Pro Lite also confirmed</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://fdn.gsmarena.com/imgroot/news/26/12/vivo-y700-pro-max-lite-launch-details/gsmarena_00.jpg</image:loc>
-      <image:title>vivo Y700 Pro Max to debut next week with a 12,300mAh battery, Pro Lite also confirmed</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/galaxy-xcover-8-leak-reveals-a-new-look-faster-chip-and-eight-years-of-updates</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:09:16Z</news:publication_date>
-      <news:title>Galaxy XCover 8 leak reveals a new look, faster chip, and eight years of updates</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2023/01/xcover6-pro-beach-rocks-scaled.jpg</image:loc>
-      <image:title>Galaxy XCover 8 leak reveals a new look, faster chip, and eight years of updates</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/nothing-ceo-calls-on-phone-3a-and-4a-owners-to-help-investigate-overnight-battery-drain</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:05:31Z</news:publication_date>
-      <news:title>Nothing CEO calls on Phone 3a and 4a owners to help investigate overnight battery drain</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/04/Nothing-phone-4a-rear-cameras-scaled.jpg</image:loc>
-      <image:title>Nothing CEO calls on Phone 3a and 4a owners to help investigate overnight battery drain</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/why-your-iphone039s-calendar-may-already-show-week-1-of-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:00:09Z</news:publication_date>
-      <news:title>Why Your iPhone&amp;#039;s Calendar May Already Show Week 1 of 2027</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2022/01/General-Calendar-Feature.jpg</image:loc>
-      <image:title>Why Your iPhone&amp;#039;s Calendar May Already Show Week 1 of 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/samsung8217s-14-inch-8216origin8217-android-laptop-makes-its-first-appearance-in-a-new-leak</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T08:58:54Z</news:publication_date>
-      <news:title>Samsung&amp;#8217;s 14-inch &amp;#8216;Origin&amp;#8217; Android laptop makes its first appearance in a new leak</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/01/Samsung-Galaxy-Book-6-Ultra-2-of-7.jpg</image:loc>
-      <image:title>Samsung&amp;#8217;s 14-inch &amp;#8216;Origin&amp;#8217; Android laptop makes its first appearance in a new leak</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/samsung-announces-huge-200mp-camera-sensor-but-galaxy-s27-ultra-might-miss-out</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T08:33:55Z</news:publication_date>
-      <news:title>Samsung announces huge 200MP camera sensor, but Galaxy S27 Ultra might miss out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.androidauthority.com/wp-content/uploads/2026/10/Samsung-Galaxy-S26-Ultras-camera-module-zoomed-in.jpg</image:loc>
-      <image:title>Samsung announces huge 200MP camera sensor, but Galaxy S27 Ultra might miss out</image:title>
     </image:image>
   </url>
 </urlset>
