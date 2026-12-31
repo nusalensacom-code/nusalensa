@@ -5,8 +5,35 @@
     <link>https://nusalensa.com</link>
     <description>Independent global technology and smartphone information platform providing verified device specs, dual comparisons, and tech news.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 31 Dec 2026 10:25:48 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:12:53 GMT</lastBuildDate>
     <atom:link href="https://nusalensa.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026: a year in art on The Verge</title>
+      <link>https://nusalensa.com/phones/2026-a-year-in-art-on-the-verge</link>
+      <guid isPermaLink="true">https://nusalensa.com/phones/2026-a-year-in-art-on-the-verge</guid>
+      <description>2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nons</description>
+      <category>Smartphones</category>
+      <pubDate>Thu, 31 Dec 2026 13:00:00 GMT</pubDate>
+      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas</title>
+      <link>https://nusalensa.com/technology/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas</link>
+      <guid isPermaLink="true">https://nusalensa.com/technology/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas</guid>
+      <description>At Formula 1&apos;s Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG&apos;s famous 4.0-</description>
+      <category>Technology</category>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>2026’s biggest power play</title>
+      <link>https://nusalensa.com/technology/2026s-biggest-power-play</link>
+      <guid isPermaLink="true">https://nusalensa.com/technology/2026s-biggest-power-play</guid>
+      <description>At the start of the year, Meta&apos;s new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Or</description>
+      <category>Technology</category>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Trump signs ban on prediction market gambling involving war and death</title>
       <link>https://nusalensa.com/technology/trump-signs-ban-on-prediction-market-gambling-involving-war-and-death</link>
@@ -249,33 +276,6 @@
       <category>Smartphones</category>
       <pubDate>Tue, 29 Dec 2026 11:11:29 GMT</pubDate>
       <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>iPhone 18e Rumored to Feature Camera Control</title>
-      <link>https://nusalensa.com/phones/iphone-18e-rumored-to-feature-camera-control</link>
-      <guid isPermaLink="true">https://nusalensa.com/phones/iphone-18e-rumored-to-feature-camera-control</guid>
-      <description>The iPhone 18e could be the first of Apple&apos;s entry-level models to feature the Camera Control button, according to the Chinese leaker known as &quot; Digital Chat St</description>
-      <category>Smartphones</category>
-      <pubDate>Tue, 29 Dec 2026 11:11:02 GMT</pubDate>
-      <enclosure url="https://images.macrumors.com/article-new/2025/12/iPhone-16-Camera-Control.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Android&amp;#8217;s storage notifications can now double as a checkout for Google One upgrades</title>
-      <link>https://nusalensa.com/phones/android8217s-storage-notifications-can-now-double-as-a-checkout-for-google-one-upgrades</link>
-      <guid isPermaLink="true">https://nusalensa.com/phones/android8217s-storage-notifications-can-now-double-as-a-checkout-for-google-one-upgrades</guid>
-      <description>Paying for more Google storage just got easier.</description>
-      <category>Smartphones</category>
-      <pubDate>Tue, 29 Dec 2026 10:24:32 GMT</pubDate>
-      <enclosure url="https://www.androidauthority.com/wp-content/uploads/2026/08/google-one-storage-manager-on-a-smartphone-screen-scaled.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>I tested a 10MB Chrome alternative that blocks ads and uses less RAM</title>
-      <link>https://nusalensa.com/reviews/i-tested-a-10mb-chrome-alternative-that-blocks-ads-and-uses-less-ram</link>
-      <guid isPermaLink="true">https://nusalensa.com/reviews/i-tested-a-10mb-chrome-alternative-that-blocks-ads-and-uses-less-ram</guid>
-      <description>Don&apos;t judge this browser by its size.</description>
-      <category>Reviews</category>
-      <pubDate>Tue, 29 Dec 2026 10:01:03 GMT</pubDate>
-      <enclosure url="https://www.androidauthority.com/wp-content/uploads/2026/12/Android-phone-in-hand-showing-Via-Browser-homepage-scaled.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
