@@ -3,6 +3,81 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nusalensa.com/phones/google-raises-pixel-11-prices-by-up-to-350</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T18:03:32Z</news:publication_date>
+      <news:title>Google raises Pixel 11 prices by up to $350</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Google raises Pixel 11 prices by up to $350</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/phones/anthropic-says-it-unintentionally-sent-chat-and-location-data-to-a-third-party</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T16:56:47Z</news:publication_date>
+      <news:title>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/bela-lugosis-dracula-and-boris-karloffs-frankenstein-are-now-in-the-public-domain</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T14:00:00Z</news:publication_date>
+      <news:title>Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/reviews/what-to-expect-at-ces-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T13:00:00Z</news:publication_date>
+      <news:title>What to expect at CES 2027</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>What to expect at CES 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nusalensa.com/technology/meet-the-new-tech-laws-of-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NusaLensa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T13:00:00Z</news:publication_date>
+      <news:title>Meet the new tech laws of 2027</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
+      <image:title>Meet the new tech laws of 2027</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nusalensa.com/phones/2026-a-year-in-art-on-the-verge</loc>
     <news:news>
       <news:publication>
@@ -375,81 +450,6 @@
     <image:image>
       <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
       <image:title>Claude’s office suite is a logical step toward workplace slopification</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/apple-homeview039s-ethernet-wall-mount-set-to-launch-on-january-15</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:05:29Z</news:publication_date>
-      <news:title>Apple HomeView&amp;#039;s Ethernet Wall Mount Set to Launch on January 15</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2026/12/apple-homeview-ethernet-wall-mount.png</image:loc>
-      <image:title>Apple HomeView&amp;#039;s Ethernet Wall Mount Set to Launch on January 15</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/film-technica-our-top-picks-for-the-best-films-of-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:00:15Z</news:publication_date>
-      <news:title>Film Technica: Our top picks for the best films of 2026</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg</image:loc>
-      <image:title>Film Technica: Our top picks for the best films of 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/technology/the-movies-we-couldnt-stop-talking-about-in-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:00:00Z</news:publication_date>
-      <news:title>The movies we couldn’t stop talking about in 2026</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BEST-MOVIES.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>The movies we couldn’t stop talking about in 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/apple-and-epic-have-until-tomorrow-to-submit-50-documents-to-judge</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T11:47:30Z</news:publication_date>
-      <news:title>Apple and Epic Have Until Tomorrow to Submit 50 Documents to Judge</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.macrumors.com/article-new/2021/05/app-store-blue-banner-epic-1.jpg</image:loc>
-      <image:title>Apple and Epic Have Until Tomorrow to Submit 50 Documents to Judge</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nusalensa.com/phones/anthropic-removes-claude-feature-that-silently-scanned-your-devices</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NusaLensa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T11:11:29Z</news:publication_date>
-      <news:title>Anthropic removes Claude feature that silently scanned your devices</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100</image:loc>
-      <image:title>Anthropic removes Claude feature that silently scanned your devices</image:title>
     </image:image>
   </url>
 </urlset>
